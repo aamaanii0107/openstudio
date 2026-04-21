@@ -18,23 +18,11 @@ Surface=FACE 3 is used as Receiving Surface in calculations and is convex.
 Number of general casting surfaces=1
 ..Surface=FACE 5
 Number of back surfaces=0
-Number of receiving sub surfaces=1
-....Surface=SUB SURFACE 2
-==================================
-Surface=SUB SURFACE 2 is not used as Receiving Surface in calculations.
-Number of general casting surfaces=0
-Number of back surfaces=0
 Number of receiving sub surfaces=0
 ==================================
 Surface=FACE 4 is used as Receiving Surface in calculations and is convex.
 Number of general casting surfaces=1
 ..Surface=FACE 5
-Number of back surfaces=0
-Number of receiving sub surfaces=1
-....Surface=SUB SURFACE 3
-==================================
-Surface=SUB SURFACE 3 is not used as Receiving Surface in calculations.
-Number of general casting surfaces=0
 Number of back surfaces=0
 Number of receiving sub surfaces=0
 ==================================
@@ -52,12 +40,6 @@ Number of back surfaces=0
 Number of receiving sub surfaces=0
 ==================================
 Surface=FACE 6 is used as Receiving Surface in calculations and is convex.
-Number of general casting surfaces=0
-Number of back surfaces=0
-Number of receiving sub surfaces=1
-....Surface=SUB SURFACE 5
-==================================
-Surface=SUB SURFACE 5 is not used as Receiving Surface in calculations.
 Number of general casting surfaces=0
 Number of back surfaces=0
 Number of receiving sub surfaces=0

@@ -1,634 +1,425 @@
-[20:04:06.100163 DEBUG] [openstudio.workflow.OSWorkflow] Removing existing run directory: C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources/run
-[20:04:06.100163 DEBUG] [openstudio.workflow.OSWorkflow] Registering that the workflow has started with the adapter
-[20:04:06.100163 DEBUG] [openstudio.workflow.OSWorkflow] Initialization - selected = true
-[20:04:06.100163 DEBUG] [openstudio.workflow.OSWorkflow] The root_dir for the datapoint is C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources
-[20:04:06.100163 DEBUG] [openstudio.workflow.OSWorkflow] Removing existing generated files directory: C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources/generated_files
-[20:04:06.103806 DEBUG] [openstudio.workflow.OSWorkflow] Creating generated files directory: C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources/generated_files
-[20:04:06.105814 DEBUG] [openstudio.workflow.OSWorkflow] Removing existing reports directory: C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources/reports
-[20:04:06.109174 DEBUG] [openstudio.workflow.OSWorkflow] Finding and loading the seed file
-[20:04:06.118141 INFO] [openstudio.worklow.Util] Loading OSM model
-[20:04:06.118141 INFO] [openstudio.worklow.Util] Reading in OSM model C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/seed_model.osm
-[20:04:06.137319 DEBUG] [openstudio.osversion.VersionTranslator] Starting translation from Version 3.8.0.
-[20:04:06.166527 DEBUG] [openstudio.osversion.VersionTranslator] Initial model has 225 objects.
-[20:04:06.167543 DEBUG] [openstudio.osversion.VersionTranslator] Final model has 225 objects in IDF form.
-[20:04:06.172603 DEBUG] [utilities.idf.Workspace] Workspace::isValid called.
-[20:04:06.215226 DEBUG] [openstudio.osversion.VersionTranslator] Final model has 225 objects in Model form.
-[20:04:06.221430 DEBUG] [openstudio.workflow.OSWorkflow] Initialize the weather file from osw
-[20:04:06.221430 DEBUG] [openstudio.workflow.OSWorkflow] Search for weather file defined by osw Adama-hour.epw
-[20:04:06.240508 WARN] [openstudio.EpwFile] Appears there are no design condition fields in the EPW file 'C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources/files/Adama-hour.epw'
-[20:04:06.240508 DEBUG] [openstudio.EpwFile] No Daylightings Saving start Date
-[20:04:06.309260 INFO] [openstudio.EpwFile] Header start day of the week and actual start day of the week do not match in EPW file 'C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources/files/Adama-hour.epw'. Data will be treated as typical (TMY)
-[20:04:06.354727 DEBUG] [openstudio.workflow.OSWorkflow] OpenStudioMeasures - selected = true
-[20:04:06.354727 INFO] [openstudio.workflow.OSWorkflow] Beginning to execute OpenStudio Measures
-[20:04:06.354727 DEBUG] [openstudio.workflow.OSWorkflow] Finding measures of type ModelMeasure
-[20:04:06.354727 INFO] [openstudio.workflow.OSWorkflow] Finished applying OpenStudio Measures.
-[20:04:06.384779 DEBUG] [openstudio.workflow.OSWorkflow] Translator - selected = true
-[20:04:06.392266 INFO] [openstudio.workflow.OSWorkflow] Beginning the translation to IDF
-[20:04:06.461140 WARN] [openstudio.energyplus.ForwardTranslator] OS_ProgramControl is not currently translated
-[20:04:06.473103 INFO] [openstudio.workflow.OSWorkflow] Successfully translated to IDF
-[20:04:06.473103 DEBUG] [openstudio.workflow.OSWorkflow] EnergyPlusMeasures - selected = true
-[20:04:06.473103 INFO] [openstudio.workflow.OSWorkflow] Beginning to execute EnergyPlus Measures.
-[20:04:06.475108 DEBUG] [openstudio.workflow.OSWorkflow] Finding measures of type EnergyPlusMeasure
-[20:04:06.475108 INFO] [openstudio.workflow.OSWorkflow] Finished applying EnergyPlus Measures.
-[20:04:06.475108 DEBUG] [openstudio.workflow.OSWorkflow] PreProcess - selected = true
-[20:04:06.493495 INFO] [openstudio.workflow.OSWorkflow] Beginning to collect output requests from Reporting measures.
-[20:04:06.493495 DEBUG] [openstudio.workflow.OSWorkflow] Finding measures of type ReportingMeasure
-[20:04:06.493495 DEBUG] [openstudio.workflow.OSWorkflow] Running step 0
-[20:04:06.493495 DEBUG] [openstudio.workflow.OSWorkflow] Find model's weather file and update LastEpwFilePath
-[20:04:06.493495 DEBUG] [openstudio.workflow.OSWorkflow] Search for weather file C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources/files/Adama-hour.epw
-[20:04:06.495502 DEBUG] [openstudio.workflow.OSWorkflow] Creating run directory for measure in 'C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources/run/000_openstudio_results'
-[20:04:06.539848 DEBUG] [openstudio.workflow.OSWorkflow] Found openstudio_results at primaryScriptPath: 'C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources/measures/openstudio_results/measure.rb'
-[20:04:06.539848 DEBUG] [openstudio.workflow.OSWorkflow] Class Name: OpenStudioResults
-[20:04:06.539848 DEBUG] [openstudio.workflow.OSWorkflow] Measure Script Path: C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources/measures/openstudio_results/measure.rb
-[20:04:06.539848 DEBUG] [openstudio.workflow.OSWorkflow] Measure Type: ReportingMeasure
-[20:04:06.539848 DEBUG] [openstudio.workflow.OSWorkflow] Measure Language: Ruby
-[20:04:06.539848 DEBUG] [ApplicationPathHelpers] getOpenStudioModule, szPath = 'C:\openstudioapplication-1.8.0\bin\openstudiolib.dll'
-[20:04:06.539848 DEBUG] [PathHelpers] completeAndNormalize: result = C:/openstudioapplication-1.8.0/bin/openstudiolib.dll
-[20:04:06.539848 DEBUG] [ApplicationPathHelpers] getOpenStudioModule, found 'C:/openstudioapplication-1.8.0/bin/openstudiolib.dll'
-[20:04:09.680514 DEBUG] [ruby] Found system gem bundler 2.4.10, overrides embedded gem
-[20:04:09.683507 DEBUG] [ruby] Found system gem matrix 0.4.2, overrides embedded gem
-[20:04:09.711485 DEBUG] [ruby] Found system gem rexml 3.2.5, overrides embedded gem
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on abbrev '~> 0.1.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on base64 '~> 0.1.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on benchmark '~> 0.2.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on bigdecimal '~> 3.1.3'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on bundler '~> 2.4.10'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on cgi '~> 0.3.6'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on csv '~> 3.2.6'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on date '~> 3.3.3'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on delegate '~> 0.3.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on did_you_mean '~> 1.6.3'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on digest '~> 3.1.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on drb '~> 2.1.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on english '~> 0.7.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on erb '~> 4.0.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on error_highlight '~> 0.5.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on etc '~> 1.4.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on fcntl '~> 1.0.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on fiddle '~> 1.1.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on fileutils '~> 1.7.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on find '~> 0.1.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on forwardable '~> 1.3.3'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on getoptlong '~> 0.2.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on io-nonblock '~> 0.2.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on io-wait '~> 0.3.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on ipaddr '~> 1.2.5'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on json '~> 2.6.3'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on logger '~> 1.5.3'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on mutex_m '~> 0.1.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on net-http '~> 0.3.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on net-protocol '~> 0.2.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on nkf '~> 0.1.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on observer '~> 0.1.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on open-uri '~> 0.3.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on open3 '~> 0.1.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on openssl '~> 3.1.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on optparse '~> 0.3.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on ostruct '~> 0.5.5'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on pathname '~> 0.2.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on pp '~> 0.4.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on prettyprint '~> 0.1.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on pstore '~> 0.1.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on psych '~> 5.0.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on racc '~> 1.6.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on rdoc '~> 6.5.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on resolv '~> 0.2.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on resolv-replace '~> 0.1.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on rinda '~> 0.1.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on ruby2_keywords '~> 0.0.5'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on securerandom '~> 0.2.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on set '~> 1.0.3'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on shellwords '~> 0.1.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on singleton '~> 0.1.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on stringio '~> 3.0.4'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on strscan '~> 3.0.5'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on syntax_suggest '~> 1.0.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on tempfile '~> 0.1.3'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on time '~> 0.2.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on timeout '~> 0.3.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on tmpdir '~> 0.1.3'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on tsort '~> 0.1.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on un '~> 0.2.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on uri '~> 0.12.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on weakref '~> 0.1.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on win32ole '~> 1.8.9'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on yaml '~> 0.2.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on zlib '~> 3.0.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on matrix '~> 0.4.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on minitest '~> 5.14.4'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on net-ftp '~> 0.2.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on net-imap '~> 0.3.4'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on net-pop '~> 0.1.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on net-smtp '~> 0.3.3'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on power_assert '~> 2.0.3'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on prime '~> 0.1.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on rake '~> 13.2.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on rbs '~> 2.8.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on rexml '~> 3.2.5'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on rss '~> 0.2.9'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on test-unit '~> 3.5.7'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on typeprof '~> 0.21.3'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on addressable '~> 2.8.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on ansi '~> 1.5.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on ast '~> 2.4.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on bcl '~> 0.8.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on builder '~> 3.2.4'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on byebug '~> 11.1.3'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on docile '~> 1.4.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on faraday '~> 1.0.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on git '~> 1.12.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on jaro_winkler '~> 1.5.6'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on json-schema '~> 2.7.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on macaddr '~> 1.7.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on mini_portile2 '~> 2.8.6'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on minitar '~> 0.9'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on minitest-reporters '~> 1.4.3'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on msgpack '~> 1.7.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on multipart-post '~> 2.4.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on octokit '~> 4.18.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on oga '~> 3.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on openstudio-extension '~> 0.8.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on openstudio-standards '~> 0.6.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on openstudio-workflow '~> 2.4.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on openstudio_measure_tester '~> 0.4.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on oslg '~> 0.3.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on osut '~> 0.5.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on parallel '~> 1.19.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on parser '~> 3.2.2.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on public_suffix '~> 5.0.5'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on rainbow '~> 3.1.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on rchardet '~> 1.8.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on regexp_parser '~> 2.9.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on rubocop '~> 1.50.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on rubocop-ast '~> 1.30.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on rubocop-checkstyle_formatter '~> 0.6.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on rubocop-performance '~> 1.20.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on ruby-ll '~> 2.1.3'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on ruby-ole '~> 1.2.13.1'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on ruby-progressbar '~> 1.13.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on rubyzip '~> 2.3.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on sawyer '~> 0.8.2'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on simplecov '~> 0.22.0'
-[20:04:09.730753 DEBUG] [ruby] Adding dependency on simplecov-html '~> 0.12.3'
-[20:04:09.741109 DEBUG] [ruby] Adding dependency on simplecov_json_formatter '~> 0.1.4'
-[20:04:09.741109 DEBUG] [ruby] Adding dependency on spreadsheet '~> 1.2.9'
-[20:04:09.741109 DEBUG] [ruby] Adding dependency on sqlite3 '~> 1.7.2'
-[20:04:09.741109 DEBUG] [ruby] Adding dependency on systemu '~> 2.6.5'
-[20:04:09.741109 DEBUG] [ruby] Adding dependency on tbd '~> 3.4.1'
-[20:04:09.741109 DEBUG] [ruby] Adding dependency on topolys '~> 0.6.2'
-[20:04:09.741109 DEBUG] [ruby] Adding dependency on unicode-display_width '~> 2.5.0'
-[20:04:09.741109 DEBUG] [ruby] Adding dependency on uuid '~> 2.3.9'
-[20:04:09.741109 DEBUG] [ruby] Adding dependency on yamler '~> 0.1.0'
-[20:04:09.741109 DEBUG] [ruby] Adding dependency on zliby '~> 0.0.5'
-[20:04:10.028113 DEBUG] [ruby] Processing 132 activation requests
-[20:04:10.335064 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/abbrev-0.1.1.gemspec
-[20:04:10.335064 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/base64-0.1.1.gemspec
-[20:04:10.335064 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/benchmark-0.2.1.gemspec
-[20:04:10.335064 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/bigdecimal-3.1.3.gemspec
-[20:04:10.335064 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/bundler-2.4.10.gemspec
-[20:04:10.335064 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/cgi-0.3.6.gemspec
-[20:04:10.335064 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/csv-3.2.6.gemspec
-[20:04:10.335064 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/date-3.3.3.gemspec
-[20:04:10.335064 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/delegate-0.3.0.gemspec
-[20:04:10.335064 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/did_you_mean-1.6.3.gemspec
-[20:04:10.335064 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/digest-3.1.1.gemspec
-[20:04:10.335064 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/ruby2_keywords-0.0.5.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/drb-2.1.1.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/english-0.7.2.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/erb-4.0.2.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/error_highlight-0.5.1.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/etc-1.4.2.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/fcntl-1.0.2.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/fiddle-1.1.1.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/fileutils-1.7.0.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/find-0.1.1.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/forwardable-1.3.3.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/getoptlong-0.2.0.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/io-nonblock-0.2.0.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/io-wait-0.3.0.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/ipaddr-1.2.5.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/json-2.6.3.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/logger-1.5.3.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/mutex_m-0.1.2.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/uri-0.12.1.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/net-http-0.3.2.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/timeout-0.3.1.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/net-protocol-0.2.1.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/nkf-0.1.2.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/observer-0.1.1.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/time-0.2.2.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/stringio-3.0.4.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/open-uri-0.3.0.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/open3-0.1.2.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/openssl-3.1.0.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/optparse-0.3.1.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/ostruct-0.5.5.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/pathname-0.2.1.gemspec
-[20:04:10.340615 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/prettyprint-0.1.1.gemspec
-[20:04:10.351341 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/pp-0.4.0.gemspec
-[20:04:10.351341 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/pstore-0.1.2.gemspec
-[20:04:10.351341 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/psych-5.0.1.gemspec
-[20:04:10.351341 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/racc-1.6.2.gemspec
-[20:04:10.351341 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/rdoc-6.5.0.gemspec
-[20:04:10.351341 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/resolv-0.2.2.gemspec
-[20:04:10.353346 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/resolv-replace-0.1.1.gemspec
-[20:04:10.353346 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/rinda-0.1.1.gemspec
-[20:04:10.353346 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/securerandom-0.2.2.gemspec
-[20:04:10.353346 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/set-1.0.3.gemspec
-[20:04:10.353346 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/shellwords-0.1.0.gemspec
-[20:04:10.353346 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/singleton-0.1.1.gemspec
-[20:04:10.353346 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/strscan-3.0.5.gemspec
-[20:04:10.355351 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/syntax_suggest-1.0.2.gemspec
-[20:04:10.355351 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/tempfile-0.1.3.gemspec
-[20:04:10.355351 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/tmpdir-0.1.3.gemspec
-[20:04:10.355351 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/tsort-0.1.1.gemspec
-[20:04:10.356358 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/un-0.2.1.gemspec
-[20:04:10.356358 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/weakref-0.1.2.gemspec
-[20:04:10.356358 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/win32ole-1.8.9.gemspec
-[20:04:10.356358 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/yaml-0.2.1.gemspec
-[20:04:10.356358 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/zlib-3.0.0.gemspec
-[20:04:10.356358 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/matrix-0.4.2.gemspec
-[20:04:10.356358 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/minitest-5.14.4.gemspec
-[20:04:10.356358 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/net-ftp-0.2.0.gemspec
-[20:04:10.358498 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/net-imap-0.3.4.gemspec
-[20:04:10.358498 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/net-pop-0.1.2.gemspec
-[20:04:10.358498 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/net-smtp-0.3.3.gemspec
-[20:04:10.358498 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/power_assert-2.0.3.gemspec
-[20:04:10.358498 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/prime-0.1.2.gemspec
-[20:04:10.360503 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/rake-13.2.1.gemspec
-[20:04:10.360503 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/rbs-2.8.2.gemspec
-[20:04:10.360503 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/rexml-3.2.5.gemspec
-[20:04:10.360503 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/rss-0.2.9.gemspec
-[20:04:10.360503 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/test-unit-3.5.7.gemspec
-[20:04:10.360503 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/typeprof-0.21.3.gemspec
-[20:04:10.362509 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/public_suffix-5.0.5.gemspec
-[20:04:10.362509 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/addressable-2.8.1.gemspec
-[20:04:10.362509 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/ansi-1.5.0.gemspec
-[20:04:10.362509 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/ast-2.4.2.gemspec
-[20:04:10.362509 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/zliby-0.0.5.gemspec
-[20:04:10.362509 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/yamler-0.1.0.gemspec
-[20:04:10.362509 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/systemu-2.6.5.gemspec
-[20:04:10.362509 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/macaddr-1.7.2.gemspec
-[20:04:10.362509 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/uuid-2.3.9.gemspec
-[20:04:10.362509 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/ruby-ole-1.2.13.1.gemspec
-[20:04:10.362509 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/spreadsheet-1.2.9.gemspec
-[20:04:10.362509 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/rubyzip-2.3.2.gemspec
-[20:04:10.362509 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/simplecov_json_formatter-0.1.4.gemspec
-[20:04:10.362509 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/simplecov-html-0.12.3.gemspec
-[20:04:10.362509 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/docile-1.4.0.gemspec
-[20:04:10.362509 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/simplecov-0.22.0.gemspec
-[20:04:10.362509 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/unicode-display_width-2.5.0.gemspec
-[20:04:10.362509 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/ruby-progressbar-1.13.0.gemspec
-[20:04:10.362509 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/parser-3.2.2.2.gemspec
-[20:04:10.362509 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/rubocop-ast-1.30.0.gemspec
-[20:04:10.366877 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/regexp_parser-2.9.0.gemspec
-[20:04:10.366877 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/rainbow-3.1.1.gemspec
-[20:04:10.366877 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/parallel-1.19.1.gemspec
-[20:04:10.366877 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/rubocop-1.50.0.gemspec
-[20:04:10.366877 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/rubocop-checkstyle_formatter-0.6.0.gemspec
-[20:04:10.366877 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/rubocop-performance-1.20.0.gemspec
-[20:04:10.368768 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/builder-3.2.4.gemspec
-[20:04:10.368768 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/minitest-reporters-1.4.3.gemspec
-[20:04:10.368768 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/rchardet-1.8.0.gemspec
-[20:04:10.368768 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/git-1.12.0.gemspec
-[20:04:10.368768 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/openstudio_measure_tester-0.4.0.gemspec
-[20:04:10.368768 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/minitar-0.9.gemspec
-[20:04:10.368768 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/multipart-post-2.4.1.gemspec
-[20:04:10.368768 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/faraday-1.0.1.gemspec
-[20:04:10.370772 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/bcl-0.8.0.gemspec
-[20:04:10.370772 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/byebug-11.1.3.gemspec
-[20:04:10.370772 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/jaro_winkler-1.5.6.gemspec
-[20:04:10.370772 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/json-schema-2.7.0.gemspec
-[20:04:10.370772 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/mini_portile2-2.8.6.gemspec
-[20:04:10.370772 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/msgpack-1.7.2.gemspec
-[20:04:10.372281 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/sawyer-0.8.2.gemspec
-[20:04:10.372281 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/octokit-4.18.0.gemspec
-[20:04:10.373078 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/ruby-ll-2.1.3.gemspec
-[20:04:10.373078 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/oga-3.2.gemspec
-[20:04:10.373078 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/openstudio-workflow-2.4.0.gemspec
-[20:04:10.374087 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/openstudio-extension-0.8.0.gemspec
-[20:04:10.374087 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/oslg-0.3.0.gemspec
-[20:04:10.375139 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/osut-0.5.0.gemspec
-[20:04:10.375139 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/topolys-0.6.2.gemspec
-[20:04:10.375139 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/tbd-3.4.1.gemspec
-[20:04:10.377190 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/openstudio-standards-0.6.1.gemspec
-[20:04:10.378247 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/sqlite3-1.7.2.gemspec
-[20:04:15.039323 DEBUG] [openstudio.workflow.OSWorkflow] measure->name()= 'OpenStudio Results'
-[20:04:15.039323 DEBUG] [openstudio.workflow.OSWorkflow] Current step has 0 arguments
-[20:04:15.043072 INFO] [openstudio.standards.standard] Using OpenStudio Standards version 0.6.1 with template 90.1-2013.
-[20:04:15.043072 INFO] [openstudio.standards.standard] Loading OpenStudio Standards data for 90.1-2013
-[20:04:15.043072 DEBUG] [openstudio.standards.standard] Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1
-[20:04:15.051651 DEBUG] [openstudio.standards.standard] Adding hvac_inference from Any.hvac_inference.json
-[20:04:15.051651 DEBUG] [openstudio.standards.standard] Adding size_category from Any.size_category.json
-[20:04:15.051651 DEBUG] [openstudio.standards.standard] Adding climate_zone_sets from ashrae_90_1.climate_zone_sets.json
-[20:04:15.053656 DEBUG] [openstudio.standards.standard] Adding climate_zones from ashrae_90_1.climate_zones.json
-[20:04:15.059100 DEBUG] [openstudio.standards.standard] Adding constructions from ashrae_90_1.constructions.json
-[20:04:15.080927 DEBUG] [openstudio.standards.standard] Adding curves from ashrae_90_1.curves.json
-[20:04:15.080927 DEBUG] [openstudio.standards.standard] Adding entryways from ashrae_90_1.entryways.json
-[20:04:15.080927 DEBUG] [openstudio.standards.standard] Adding fans from ashrae_90_1.fans.json
-[20:04:15.122717 DEBUG] [openstudio.standards.standard] Adding materials from ashrae_90_1.materials.json
-[20:04:15.122717 DEBUG] [openstudio.standards.standard] Adding parking from ashrae_90_1.parking.json
-[20:04:15.472826 DEBUG] [openstudio.standards.standard] Adding schedules from ashrae_90_1.schedules.json
-[20:04:15.472826 DEBUG] [openstudio.standards.standard] Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1/ashrae_90_1_2013
-[20:04:15.480953 DEBUG] [openstudio.standards.standard] Adding boilers from ashrae_90_1_2013.boilers.json
-[20:04:15.483017 DEBUG] [openstudio.standards.standard] Adding chillers from ashrae_90_1_2013.chillers.json
-[20:04:15.493388 DEBUG] [openstudio.standards.standard] Adding construction_properties from ashrae_90_1_2013.construction_properties.json
-[20:04:15.493388 DEBUG] [openstudio.standards.standard] Adding construction_sets from ashrae_90_1_2013.construction_sets.json
-[20:04:15.495393 DEBUG] [openstudio.standards.standard] Adding economizers from ashrae_90_1_2013.economizers.json
-[20:04:15.495393 DEBUG] [openstudio.standards.standard] Adding elevators from ashrae_90_1_2013.elevators.json
-[20:04:15.496903 DEBUG] [openstudio.standards.standard] Adding energy_recovery from ashrae_90_1_2013.energy_recovery.json
-[20:04:15.496903 DEBUG] [openstudio.standards.standard] Adding exterior_lighting from ashrae_90_1_2013.ext_ltg.json
-[20:04:15.498908 DEBUG] [openstudio.standards.standard] Adding furnaces from ashrae_90_1_2013.furnaces.json
-[20:04:15.498908 DEBUG] [openstudio.standards.standard] Adding heat_pumps from ashrae_90_1_2013.heat_pumps.json
-[20:04:15.498908 DEBUG] [openstudio.standards.standard] Adding heat_pumps_heating from ashrae_90_1_2013.heat_pumps_heating.json
-[20:04:15.498908 DEBUG] [openstudio.standards.standard] Adding heat_rejection from ashrae_90_1_2013.heat_rejection.json
-[20:04:15.498908 DEBUG] [openstudio.standards.standard] Adding motors from ashrae_90_1_2013.motors.json
-[20:04:15.504763 DEBUG] [openstudio.standards.standard] Adding prototype_inputs from ashrae_90_1_2013.prototype_inputs.json
-[20:04:15.504763 DEBUG] [openstudio.standards.standard] Adding refrigerated_cases from ashrae_90_1_2013.ref_cases.json
-[20:04:15.504763 DEBUG] [openstudio.standards.standard] Adding refrigeration_system_lineup from ashrae_90_1_2013.ref_lnup.json
-[20:04:15.504763 DEBUG] [openstudio.standards.standard] Adding refrigeration_compressors from ashrae_90_1_2013.refrigeration_compressors.json
-[20:04:15.504763 DEBUG] [openstudio.standards.standard] Adding refrigeration_condenser from ashrae_90_1_2013.refrigeration_condenser.json
-[20:04:15.504763 DEBUG] [openstudio.standards.standard] Adding refrigeration_system from ashrae_90_1_2013.refrigeration_system.json
-[20:04:15.514489 DEBUG] [openstudio.standards.standard] Adding refrigeration_walkins from ashrae_90_1_2013.refrigeration_walkins.json
-[20:04:15.539216 DEBUG] [openstudio.standards.standard] Adding space_types from ashrae_90_1_2013.spc_typ.json
-[20:04:15.540214 DEBUG] [openstudio.standards.standard] Adding unitary_acs from ashrae_90_1_2013.unitary_acs.json
-[20:04:15.541213 DEBUG] [openstudio.standards.standard] Adding water_heaters from ashrae_90_1_2013.water_heaters.json
-[20:04:15.541213 DEBUG] [openstudio.standards.standard] Adding water_source_heat_pumps from ashrae_90_1_2013.water_source_heat_pumps.json
-[20:04:15.541213 DEBUG] [openstudio.standards.standard] Adding water_source_heat_pumps_heating from ashrae_90_1_2013.water_source_heat_pumps_heating.json
-[20:04:15.543206 DEBUG] [openstudio.workflow.OSWorkflow] argumentMap={"air_loops_detail_section": "true", "annual_overview_section": "true", "building_summary_section": "true", "cost_summary_section": "true", "envelope_section_section": "true", "exterior_light_section": "true", "hvac_load_profile": "true", "interior_lighting_section": "true", "measure_warning_section": "true", "monthly_overview_section": "true", "outdoor_air_section": "true", "plant_loops_detail_section": "true", "plug_loads_section": "true", "reg_monthly_details": "false", "schedules_overview_section": "true", "source_energy_section": "true", "space_type_breakdown_section": "true", "space_type_details_section": "true", "units": "IP", "utility_bills_rates_section": "true", "water_use_section": "true", "zone_condition_section": "true", "zone_equipment_detail_section": "true", "zone_summary_section": "true"}
-[20:04:15.543206 DEBUG] [openstudio.workflow.OSWorkflow] Calling measure.energyPlusOutputRequests for 'openstudio_results'
-[20:04:15.543206 INFO] [openstudio.standards.standard] Using OpenStudio Standards version 0.6.1 with template 90.1-2013.
-[20:04:15.543206 INFO] [openstudio.standards.standard] Loading OpenStudio Standards data for 90.1-2013
-[20:04:15.543206 DEBUG] [openstudio.standards.standard] Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1
-[20:04:15.543206 DEBUG] [openstudio.standards.standard] Adding hvac_inference from Any.hvac_inference.json
-[20:04:15.543206 DEBUG] [openstudio.standards.standard] Adding size_category from Any.size_category.json
-[20:04:15.543206 DEBUG] [openstudio.standards.standard] Adding climate_zone_sets from ashrae_90_1.climate_zone_sets.json
-[20:04:15.543206 DEBUG] [openstudio.standards.standard] Adding climate_zones from ashrae_90_1.climate_zones.json
-[20:04:15.559063 DEBUG] [openstudio.standards.standard] Adding constructions from ashrae_90_1.constructions.json
-[20:04:15.572626 DEBUG] [openstudio.standards.standard] Adding curves from ashrae_90_1.curves.json
-[20:04:15.572626 DEBUG] [openstudio.standards.standard] Adding entryways from ashrae_90_1.entryways.json
-[20:04:15.574630 DEBUG] [openstudio.standards.standard] Adding fans from ashrae_90_1.fans.json
-[20:04:15.606939 DEBUG] [openstudio.standards.standard] Adding materials from ashrae_90_1.materials.json
-[20:04:15.606939 DEBUG] [openstudio.standards.standard] Adding parking from ashrae_90_1.parking.json
-[20:04:15.866600 DEBUG] [openstudio.standards.standard] Adding schedules from ashrae_90_1.schedules.json
-[20:04:15.867638 DEBUG] [openstudio.standards.standard] Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1/ashrae_90_1_2013
-[20:04:15.870847 DEBUG] [openstudio.standards.standard] Adding boilers from ashrae_90_1_2013.boilers.json
-[20:04:15.872929 DEBUG] [openstudio.standards.standard] Adding chillers from ashrae_90_1_2013.chillers.json
-[20:04:15.883322 DEBUG] [openstudio.standards.standard] Adding construction_properties from ashrae_90_1_2013.construction_properties.json
-[20:04:15.883322 DEBUG] [openstudio.standards.standard] Adding construction_sets from ashrae_90_1_2013.construction_sets.json
-[20:04:15.883322 DEBUG] [openstudio.standards.standard] Adding economizers from ashrae_90_1_2013.economizers.json
-[20:04:15.886881 DEBUG] [openstudio.standards.standard] Adding elevators from ashrae_90_1_2013.elevators.json
-[20:04:15.886881 DEBUG] [openstudio.standards.standard] Adding energy_recovery from ashrae_90_1_2013.energy_recovery.json
-[20:04:15.886881 DEBUG] [openstudio.standards.standard] Adding exterior_lighting from ashrae_90_1_2013.ext_ltg.json
-[20:04:15.886881 DEBUG] [openstudio.standards.standard] Adding furnaces from ashrae_90_1_2013.furnaces.json
-[20:04:15.886881 DEBUG] [openstudio.standards.standard] Adding heat_pumps from ashrae_90_1_2013.heat_pumps.json
-[20:04:15.886881 DEBUG] [openstudio.standards.standard] Adding heat_pumps_heating from ashrae_90_1_2013.heat_pumps_heating.json
-[20:04:15.886881 DEBUG] [openstudio.standards.standard] Adding heat_rejection from ashrae_90_1_2013.heat_rejection.json
-[20:04:15.886881 DEBUG] [openstudio.standards.standard] Adding motors from ashrae_90_1_2013.motors.json
-[20:04:15.886881 DEBUG] [openstudio.standards.standard] Adding prototype_inputs from ashrae_90_1_2013.prototype_inputs.json
-[20:04:15.886881 DEBUG] [openstudio.standards.standard] Adding refrigerated_cases from ashrae_90_1_2013.ref_cases.json
-[20:04:15.886881 DEBUG] [openstudio.standards.standard] Adding refrigeration_system_lineup from ashrae_90_1_2013.ref_lnup.json
-[20:04:15.886881 DEBUG] [openstudio.standards.standard] Adding refrigeration_compressors from ashrae_90_1_2013.refrigeration_compressors.json
-[20:04:15.886881 DEBUG] [openstudio.standards.standard] Adding refrigeration_condenser from ashrae_90_1_2013.refrigeration_condenser.json
-[20:04:15.886881 DEBUG] [openstudio.standards.standard] Adding refrigeration_system from ashrae_90_1_2013.refrigeration_system.json
-[20:04:15.886881 DEBUG] [openstudio.standards.standard] Adding refrigeration_walkins from ashrae_90_1_2013.refrigeration_walkins.json
-[20:04:15.918852 DEBUG] [openstudio.standards.standard] Adding space_types from ashrae_90_1_2013.spc_typ.json
-[20:04:15.918852 DEBUG] [openstudio.standards.standard] Adding unitary_acs from ashrae_90_1_2013.unitary_acs.json
-[20:04:15.922628 DEBUG] [openstudio.standards.standard] Adding water_heaters from ashrae_90_1_2013.water_heaters.json
-[20:04:15.922628 DEBUG] [openstudio.standards.standard] Adding water_source_heat_pumps from ashrae_90_1_2013.water_source_heat_pumps.json
-[20:04:15.922628 DEBUG] [openstudio.standards.standard] Adding water_source_heat_pumps_heating from ashrae_90_1_2013.water_source_heat_pumps_heating.json
-[20:04:15.928753 DEBUG] [openstudio.workflow.OSWorkflow] Finished measure.energyPlusOutputRequests for 'openstudio_results', 11 output requests added
-[20:04:15.928753 INFO] [openstudio.workflow.OSWorkflow] Finished collecting output requests from Reporting measures.
-[20:04:15.928753 INFO] [openstudio.workflow.OSWorkflow] Running EnergyPlus Preprocess
-[20:04:15.930758 INFO] [openstudio.workflow.OSWorkflow] Finished preprocess job for EnergyPlus simulation
-[20:04:15.950250 DEBUG] [openstudio.workflow.OSWorkflow] Saved final IDF as C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources/run/in.idf
-[20:04:15.950250 DEBUG] [openstudio.workflow.OSWorkflow] EnergyPlus - selected = true
-[20:04:15.950250 DEBUG] [openstudio.OSWorkflow.prepareEnergyPlusDir] Original Directory: C:/openstudioapplication-1.8.0/bin
-[20:04:15.950250 DEBUG] [openstudio.OSWorkflow.prepareEnergyPlusDir] Changing To run directory: C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources/run
-[20:04:15.950250 DEBUG] [ApplicationPathHelpers] getOpenStudioModule, szPath = 'C:\openstudioapplication-1.8.0\bin\openstudiolib.dll'
-[20:04:15.950250 DEBUG] [PathHelpers] completeAndNormalize: result = C:/openstudioapplication-1.8.0/bin/openstudiolib.dll
-[20:04:15.950250 DEBUG] [ApplicationPathHelpers] getOpenStudioModule, found 'C:/openstudioapplication-1.8.0/bin/openstudiolib.dll'
-[20:04:15.950250 DEBUG] [ApplicationPathHelpers] Searching for EnergyPlus in 'C:/openstudioapplication-1.8.0/EnergyPlus/energyplus.exe'
-[20:04:15.950250 DEBUG] [PathHelpers] completeAndNormalize: result = C:/openstudioapplication-1.8.0/EnergyPlus/energyplus.exe
-[20:04:15.950250 DEBUG] [ApplicationPathHelpers] Found EnergyPlus at 'C:/openstudioapplication-1.8.0/EnergyPlus/energyplus.exe'
-[20:04:15.960799 DEBUG] [PathHelpers] completeAndNormalize: result = C:/openstudioapplication-1.8.0/EnergyPlus/energyplus.exe
-[20:04:15.987496 INFO] [openstudio.OSWorkflow.prepareEnergyPlusDir] EnergyPlus executable path is C:/openstudioapplication-1.8.0/EnergyPlus/energyplus.exe
-[20:04:15.987496 INFO] [openstudio.OSWorkflow.prepareEnergyPlusDir] ExpandObjects executable path is C:/openstudioapplication-1.8.0/EnergyPlus/ExpandObjects.exe
-[20:04:15.987496 INFO] [openstudio.workflow.OSWorkflow] Starting simulation in run directory: C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources/run
-[20:04:16.005295 INFO] [openstudio.workflow.OSWorkflow] Running command '"C:/openstudioapplication-1.8.0\EnergyPlus\ExpandObjects.exe"'
-[20:04:16.196821 INFO] [openstudio.workflow.OSWorkflow] Running command '"C:/openstudioapplication-1.8.0\EnergyPlus\energyplus.exe" in.idf'
-[20:04:21.330921 INFO] [openstudio.workflow.OSWorkflow] EnergyPlus returned '0'
-[20:04:21.331919 INFO] [openstudio.workflow.OSWorkflow] EnergyPlus finished with 14 warnings and 0 severe errors
-[20:04:21.333307 INFO] [openstudio.OSWorkflow.prepareEnergyPlusDir] Removing any copied EnergyPlus files
-[20:04:21.335852 DEBUG] [openstudio.OSWorkflow.prepareEnergyPlusDir] Changing Current Directory back to: C:/openstudioapplication-1.8.0/bin
-[20:04:21.337854 DEBUG] [openstudio.workflow.OSWorkflow] ReportingMeasures - selected = true
-[20:04:21.337854 INFO] [openstudio.workflow.OSWorkflow] Beginning to execute Reporting Measures.
-[20:04:21.337854 DEBUG] [openstudio.workflow.OSWorkflow] Finding measures of type ReportingMeasure
-[20:04:21.338851 DEBUG] [openstudio.workflow.OSWorkflow] Running step 0
-[20:04:21.338851 DEBUG] [openstudio.workflow.OSWorkflow] Find model's weather file and update LastEpwFilePath
-[20:04:21.338851 DEBUG] [openstudio.workflow.OSWorkflow] Search for weather file C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources/files/Adama-hour.epw
-[20:04:21.339848 DEBUG] [openstudio.workflow.OSWorkflow] Creating run directory for measure in 'C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources/run/000_openstudio_results'
-[20:04:21.372871 DEBUG] [openstudio.workflow.OSWorkflow] Found openstudio_results at primaryScriptPath: 'C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources/measures/openstudio_results/measure.rb'
-[20:04:21.372871 DEBUG] [openstudio.workflow.OSWorkflow] Class Name: OpenStudioResults
-[20:04:21.372871 DEBUG] [openstudio.workflow.OSWorkflow] Measure Script Path: C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources/measures/openstudio_results/measure.rb
-[20:04:21.372871 DEBUG] [openstudio.workflow.OSWorkflow] Measure Type: ReportingMeasure
-[20:04:21.372871 DEBUG] [openstudio.workflow.OSWorkflow] Measure Language: Ruby
-[20:04:21.387485 DEBUG] [openstudio.workflow.OSWorkflow] measure->name()= 'OpenStudio Results'
-[20:04:21.387485 DEBUG] [openstudio.workflow.OSWorkflow] Current step has 0 arguments
-[20:04:21.387485 INFO] [openstudio.standards.standard] Using OpenStudio Standards version 0.6.1 with template 90.1-2013.
-[20:04:21.387485 INFO] [openstudio.standards.standard] Loading OpenStudio Standards data for 90.1-2013
-[20:04:21.387485 DEBUG] [openstudio.standards.standard] Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1
-[20:04:21.401599 DEBUG] [openstudio.standards.standard] Adding hvac_inference from Any.hvac_inference.json
-[20:04:21.401599 DEBUG] [openstudio.standards.standard] Adding size_category from Any.size_category.json
-[20:04:21.401599 DEBUG] [openstudio.standards.standard] Adding climate_zone_sets from ashrae_90_1.climate_zone_sets.json
-[20:04:21.401599 DEBUG] [openstudio.standards.standard] Adding climate_zones from ashrae_90_1.climate_zones.json
-[20:04:21.405348 DEBUG] [openstudio.standards.standard] Adding constructions from ashrae_90_1.constructions.json
-[20:04:21.422817 DEBUG] [openstudio.standards.standard] Adding curves from ashrae_90_1.curves.json
-[20:04:21.422817 DEBUG] [openstudio.standards.standard] Adding entryways from ashrae_90_1.entryways.json
-[20:04:21.422817 DEBUG] [openstudio.standards.standard] Adding fans from ashrae_90_1.fans.json
-[20:04:21.480954 DEBUG] [openstudio.standards.standard] Adding materials from ashrae_90_1.materials.json
-[20:04:21.480954 DEBUG] [openstudio.standards.standard] Adding parking from ashrae_90_1.parking.json
-[20:04:21.758535 DEBUG] [openstudio.standards.standard] Adding schedules from ashrae_90_1.schedules.json
-[20:04:21.758535 DEBUG] [openstudio.standards.standard] Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1/ashrae_90_1_2013
-[20:04:21.767390 DEBUG] [openstudio.standards.standard] Adding boilers from ashrae_90_1_2013.boilers.json
-[20:04:21.770380 DEBUG] [openstudio.standards.standard] Adding chillers from ashrae_90_1_2013.chillers.json
-[20:04:21.786482 DEBUG] [openstudio.standards.standard] Adding construction_properties from ashrae_90_1_2013.construction_properties.json
-[20:04:21.788645 DEBUG] [openstudio.standards.standard] Adding construction_sets from ashrae_90_1_2013.construction_sets.json
-[20:04:21.788645 DEBUG] [openstudio.standards.standard] Adding economizers from ashrae_90_1_2013.economizers.json
-[20:04:21.789686 DEBUG] [openstudio.standards.standard] Adding elevators from ashrae_90_1_2013.elevators.json
-[20:04:21.791191 DEBUG] [openstudio.standards.standard] Adding energy_recovery from ashrae_90_1_2013.energy_recovery.json
-[20:04:21.791191 DEBUG] [openstudio.standards.standard] Adding exterior_lighting from ashrae_90_1_2013.ext_ltg.json
-[20:04:21.792195 DEBUG] [openstudio.standards.standard] Adding furnaces from ashrae_90_1_2013.furnaces.json
-[20:04:21.793296 DEBUG] [openstudio.standards.standard] Adding heat_pumps from ashrae_90_1_2013.heat_pumps.json
-[20:04:21.793296 DEBUG] [openstudio.standards.standard] Adding heat_pumps_heating from ashrae_90_1_2013.heat_pumps_heating.json
-[20:04:21.793296 DEBUG] [openstudio.standards.standard] Adding heat_rejection from ashrae_90_1_2013.heat_rejection.json
-[20:04:21.793296 DEBUG] [openstudio.standards.standard] Adding motors from ashrae_90_1_2013.motors.json
-[20:04:21.793296 DEBUG] [openstudio.standards.standard] Adding prototype_inputs from ashrae_90_1_2013.prototype_inputs.json
-[20:04:21.798084 DEBUG] [openstudio.standards.standard] Adding refrigerated_cases from ashrae_90_1_2013.ref_cases.json
-[20:04:21.798084 DEBUG] [openstudio.standards.standard] Adding refrigeration_system_lineup from ashrae_90_1_2013.ref_lnup.json
-[20:04:21.798084 DEBUG] [openstudio.standards.standard] Adding refrigeration_compressors from ashrae_90_1_2013.refrigeration_compressors.json
-[20:04:21.800092 DEBUG] [openstudio.standards.standard] Adding refrigeration_condenser from ashrae_90_1_2013.refrigeration_condenser.json
-[20:04:21.800092 DEBUG] [openstudio.standards.standard] Adding refrigeration_system from ashrae_90_1_2013.refrigeration_system.json
-[20:04:21.802096 DEBUG] [openstudio.standards.standard] Adding refrigeration_walkins from ashrae_90_1_2013.refrigeration_walkins.json
-[20:04:21.824766 DEBUG] [openstudio.standards.standard] Adding space_types from ashrae_90_1_2013.spc_typ.json
-[20:04:21.824766 DEBUG] [openstudio.standards.standard] Adding unitary_acs from ashrae_90_1_2013.unitary_acs.json
-[20:04:21.824766 DEBUG] [openstudio.standards.standard] Adding water_heaters from ashrae_90_1_2013.water_heaters.json
-[20:04:21.824766 DEBUG] [openstudio.standards.standard] Adding water_source_heat_pumps from ashrae_90_1_2013.water_source_heat_pumps.json
-[20:04:21.824766 DEBUG] [openstudio.standards.standard] Adding water_source_heat_pumps_heating from ashrae_90_1_2013.water_source_heat_pumps_heating.json
-[20:04:21.835259 DEBUG] [openstudio.workflow.OSWorkflow] argumentMap={"air_loops_detail_section": "true", "annual_overview_section": "true", "building_summary_section": "true", "cost_summary_section": "true", "envelope_section_section": "true", "exterior_light_section": "true", "hvac_load_profile": "true", "interior_lighting_section": "true", "measure_warning_section": "true", "monthly_overview_section": "true", "outdoor_air_section": "true", "plant_loops_detail_section": "true", "plug_loads_section": "true", "reg_monthly_details": "false", "schedules_overview_section": "true", "source_energy_section": "true", "space_type_breakdown_section": "true", "space_type_details_section": "true", "units": "IP", "utility_bills_rates_section": "true", "water_use_section": "true", "zone_condition_section": "true", "zone_equipment_detail_section": "true", "zone_summary_section": "true"}
-[20:04:21.850344 DEBUG] [openstudio.energyplus.SqlFile] Dictionary Built
-[20:04:22.165165 INFO] [openstudio.standards.standard] Using OpenStudio Standards version 0.6.1 with template 90.1-2013.
-[20:04:22.165165 INFO] [openstudio.standards.standard] Loading OpenStudio Standards data for 90.1-2013
-[20:04:22.165165 DEBUG] [openstudio.standards.standard] Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1
-[20:04:22.170914 DEBUG] [openstudio.standards.standard] Adding hvac_inference from Any.hvac_inference.json
-[20:04:22.170914 DEBUG] [openstudio.standards.standard] Adding size_category from Any.size_category.json
-[20:04:22.170914 DEBUG] [openstudio.standards.standard] Adding climate_zone_sets from ashrae_90_1.climate_zone_sets.json
-[20:04:22.170914 DEBUG] [openstudio.standards.standard] Adding climate_zones from ashrae_90_1.climate_zones.json
-[20:04:22.172916 DEBUG] [openstudio.standards.standard] Adding constructions from ashrae_90_1.constructions.json
-[20:04:22.188732 DEBUG] [openstudio.standards.standard] Adding curves from ashrae_90_1.curves.json
-[20:04:22.188732 DEBUG] [openstudio.standards.standard] Adding entryways from ashrae_90_1.entryways.json
-[20:04:22.188732 DEBUG] [openstudio.standards.standard] Adding fans from ashrae_90_1.fans.json
-[20:04:22.223021 DEBUG] [openstudio.standards.standard] Adding materials from ashrae_90_1.materials.json
-[20:04:22.223021 DEBUG] [openstudio.standards.standard] Adding parking from ashrae_90_1.parking.json
-[20:04:22.471521 DEBUG] [openstudio.standards.standard] Adding schedules from ashrae_90_1.schedules.json
-[20:04:22.473028 DEBUG] [openstudio.standards.standard] Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1/ashrae_90_1_2013
-[20:04:22.477032 DEBUG] [openstudio.standards.standard] Adding boilers from ashrae_90_1_2013.boilers.json
-[20:04:22.477032 DEBUG] [openstudio.standards.standard] Adding chillers from ashrae_90_1_2013.chillers.json
-[20:04:22.481681 DEBUG] [openstudio.standards.standard] Adding construction_properties from ashrae_90_1_2013.construction_properties.json
-[20:04:22.481681 DEBUG] [openstudio.standards.standard] Adding construction_sets from ashrae_90_1_2013.construction_sets.json
-[20:04:22.481681 DEBUG] [openstudio.standards.standard] Adding economizers from ashrae_90_1_2013.economizers.json
-[20:04:22.491713 DEBUG] [openstudio.standards.standard] Adding elevators from ashrae_90_1_2013.elevators.json
-[20:04:22.491713 DEBUG] [openstudio.standards.standard] Adding energy_recovery from ashrae_90_1_2013.energy_recovery.json
-[20:04:22.491713 DEBUG] [openstudio.standards.standard] Adding exterior_lighting from ashrae_90_1_2013.ext_ltg.json
-[20:04:22.491713 DEBUG] [openstudio.standards.standard] Adding furnaces from ashrae_90_1_2013.furnaces.json
-[20:04:22.491713 DEBUG] [openstudio.standards.standard] Adding heat_pumps from ashrae_90_1_2013.heat_pumps.json
-[20:04:22.491713 DEBUG] [openstudio.standards.standard] Adding heat_pumps_heating from ashrae_90_1_2013.heat_pumps_heating.json
-[20:04:22.491713 DEBUG] [openstudio.standards.standard] Adding heat_rejection from ashrae_90_1_2013.heat_rejection.json
-[20:04:22.491713 DEBUG] [openstudio.standards.standard] Adding motors from ashrae_90_1_2013.motors.json
-[20:04:22.496749 DEBUG] [openstudio.standards.standard] Adding prototype_inputs from ashrae_90_1_2013.prototype_inputs.json
-[20:04:22.496749 DEBUG] [openstudio.standards.standard] Adding refrigerated_cases from ashrae_90_1_2013.ref_cases.json
-[20:04:22.496749 DEBUG] [openstudio.standards.standard] Adding refrigeration_system_lineup from ashrae_90_1_2013.ref_lnup.json
-[20:04:22.496749 DEBUG] [openstudio.standards.standard] Adding refrigeration_compressors from ashrae_90_1_2013.refrigeration_compressors.json
-[20:04:22.496749 DEBUG] [openstudio.standards.standard] Adding refrigeration_condenser from ashrae_90_1_2013.refrigeration_condenser.json
-[20:04:22.496749 DEBUG] [openstudio.standards.standard] Adding refrigeration_system from ashrae_90_1_2013.refrigeration_system.json
-[20:04:22.496749 DEBUG] [openstudio.standards.standard] Adding refrigeration_walkins from ashrae_90_1_2013.refrigeration_walkins.json
-[20:04:22.523305 DEBUG] [openstudio.standards.standard] Adding space_types from ashrae_90_1_2013.spc_typ.json
-[20:04:22.528794 DEBUG] [openstudio.standards.standard] Adding unitary_acs from ashrae_90_1_2013.unitary_acs.json
-[20:04:22.529977 DEBUG] [openstudio.standards.standard] Adding water_heaters from ashrae_90_1_2013.water_heaters.json
-[20:04:22.529977 DEBUG] [openstudio.standards.standard] Adding water_source_heat_pumps from ashrae_90_1_2013.water_source_heat_pumps.json
-[20:04:22.529977 DEBUG] [openstudio.standards.standard] Adding water_source_heat_pumps_heating from ashrae_90_1_2013.water_source_heat_pumps_heating.json
-[20:04:22.533010 INFO] [openstudio.measure.OSRunner] Gathering data from EnergyPlus SQL file and OSM model. Will report in IP Units
-[20:04:27.722860 INFO] [openstudio.standards.standard] Using OpenStudio Standards version 0.6.1 with template 90.1-2013.
-[20:04:27.722860 INFO] [openstudio.standards.standard] Loading OpenStudio Standards data for 90.1-2013
-[20:04:27.722860 DEBUG] [openstudio.standards.standard] Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1
-[20:04:27.722860 DEBUG] [openstudio.standards.standard] Adding hvac_inference from Any.hvac_inference.json
-[20:04:27.731881 DEBUG] [openstudio.standards.standard] Adding size_category from Any.size_category.json
-[20:04:27.731881 DEBUG] [openstudio.standards.standard] Adding climate_zone_sets from ashrae_90_1.climate_zone_sets.json
-[20:04:27.731881 DEBUG] [openstudio.standards.standard] Adding climate_zones from ashrae_90_1.climate_zones.json
-[20:04:27.731881 DEBUG] [openstudio.standards.standard] Adding constructions from ashrae_90_1.constructions.json
-[20:04:27.747721 DEBUG] [openstudio.standards.standard] Adding curves from ashrae_90_1.curves.json
-[20:04:27.747721 DEBUG] [openstudio.standards.standard] Adding entryways from ashrae_90_1.entryways.json
-[20:04:27.747721 DEBUG] [openstudio.standards.standard] Adding fans from ashrae_90_1.fans.json
-[20:04:27.787430 DEBUG] [openstudio.standards.standard] Adding materials from ashrae_90_1.materials.json
-[20:04:27.787430 DEBUG] [openstudio.standards.standard] Adding parking from ashrae_90_1.parking.json
-[20:04:28.007039 DEBUG] [openstudio.standards.standard] Adding schedules from ashrae_90_1.schedules.json
-[20:04:28.009134 DEBUG] [openstudio.standards.standard] Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1/ashrae_90_1_2013
-[20:04:28.012292 DEBUG] [openstudio.standards.standard] Adding boilers from ashrae_90_1_2013.boilers.json
-[20:04:28.012292 DEBUG] [openstudio.standards.standard] Adding chillers from ashrae_90_1_2013.chillers.json
-[20:04:28.022762 DEBUG] [openstudio.standards.standard] Adding construction_properties from ashrae_90_1_2013.construction_properties.json
-[20:04:28.022762 DEBUG] [openstudio.standards.standard] Adding construction_sets from ashrae_90_1_2013.construction_sets.json
-[20:04:28.022762 DEBUG] [openstudio.standards.standard] Adding economizers from ashrae_90_1_2013.economizers.json
-[20:04:28.028283 DEBUG] [openstudio.standards.standard] Adding elevators from ashrae_90_1_2013.elevators.json
-[20:04:28.028283 DEBUG] [openstudio.standards.standard] Adding energy_recovery from ashrae_90_1_2013.energy_recovery.json
-[20:04:28.028283 DEBUG] [openstudio.standards.standard] Adding exterior_lighting from ashrae_90_1_2013.ext_ltg.json
-[20:04:28.028283 DEBUG] [openstudio.standards.standard] Adding furnaces from ashrae_90_1_2013.furnaces.json
-[20:04:28.028283 DEBUG] [openstudio.standards.standard] Adding heat_pumps from ashrae_90_1_2013.heat_pumps.json
-[20:04:28.028283 DEBUG] [openstudio.standards.standard] Adding heat_pumps_heating from ashrae_90_1_2013.heat_pumps_heating.json
-[20:04:28.028283 DEBUG] [openstudio.standards.standard] Adding heat_rejection from ashrae_90_1_2013.heat_rejection.json
-[20:04:28.028283 DEBUG] [openstudio.standards.standard] Adding motors from ashrae_90_1_2013.motors.json
-[20:04:28.028283 DEBUG] [openstudio.standards.standard] Adding prototype_inputs from ashrae_90_1_2013.prototype_inputs.json
-[20:04:28.033429 DEBUG] [openstudio.standards.standard] Adding refrigerated_cases from ashrae_90_1_2013.ref_cases.json
-[20:04:28.033429 DEBUG] [openstudio.standards.standard] Adding refrigeration_system_lineup from ashrae_90_1_2013.ref_lnup.json
-[20:04:28.033429 DEBUG] [openstudio.standards.standard] Adding refrigeration_compressors from ashrae_90_1_2013.refrigeration_compressors.json
-[20:04:28.033429 DEBUG] [openstudio.standards.standard] Adding refrigeration_condenser from ashrae_90_1_2013.refrigeration_condenser.json
-[20:04:28.033429 DEBUG] [openstudio.standards.standard] Adding refrigeration_system from ashrae_90_1_2013.refrigeration_system.json
-[20:04:28.033429 DEBUG] [openstudio.standards.standard] Adding refrigeration_walkins from ashrae_90_1_2013.refrigeration_walkins.json
-[20:04:28.044222 DEBUG] [openstudio.standards.standard] Adding space_types from ashrae_90_1_2013.spc_typ.json
-[20:04:28.044222 DEBUG] [openstudio.standards.standard] Adding unitary_acs from ashrae_90_1_2013.unitary_acs.json
-[20:04:28.044222 DEBUG] [openstudio.standards.standard] Adding water_heaters from ashrae_90_1_2013.water_heaters.json
-[20:04:28.044222 DEBUG] [openstudio.standards.standard] Adding water_source_heat_pumps from ashrae_90_1_2013.water_source_heat_pumps.json
-[20:04:28.044222 DEBUG] [openstudio.standards.standard] Adding water_source_heat_pumps_heating from ashrae_90_1_2013.water_source_heat_pumps_heating.json
-[20:04:28.060157 INFO] [openstudio.standards.standard] Using OpenStudio Standards version 0.6.1 with template 90.1-2013.
-[20:04:28.060157 INFO] [openstudio.standards.standard] Loading OpenStudio Standards data for 90.1-2013
-[20:04:28.060157 DEBUG] [openstudio.standards.standard] Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1
-[20:04:28.073100 DEBUG] [openstudio.standards.standard] Adding hvac_inference from Any.hvac_inference.json
-[20:04:28.073100 DEBUG] [openstudio.standards.standard] Adding size_category from Any.size_category.json
-[20:04:28.073100 DEBUG] [openstudio.standards.standard] Adding climate_zone_sets from ashrae_90_1.climate_zone_sets.json
-[20:04:28.073100 DEBUG] [openstudio.standards.standard] Adding climate_zones from ashrae_90_1.climate_zones.json
-[20:04:28.076277 DEBUG] [openstudio.standards.standard] Adding constructions from ashrae_90_1.constructions.json
-[20:04:28.094097 DEBUG] [openstudio.standards.standard] Adding curves from ashrae_90_1.curves.json
-[20:04:28.094097 DEBUG] [openstudio.standards.standard] Adding entryways from ashrae_90_1.entryways.json
-[20:04:28.094097 DEBUG] [openstudio.standards.standard] Adding fans from ashrae_90_1.fans.json
-[20:04:28.123228 DEBUG] [openstudio.standards.standard] Adding materials from ashrae_90_1.materials.json
-[20:04:28.123228 DEBUG] [openstudio.standards.standard] Adding parking from ashrae_90_1.parking.json
-[20:04:28.391963 DEBUG] [openstudio.standards.standard] Adding schedules from ashrae_90_1.schedules.json
-[20:04:28.393968 DEBUG] [openstudio.standards.standard] Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1/ashrae_90_1_2013
-[20:04:28.397977 DEBUG] [openstudio.standards.standard] Adding boilers from ashrae_90_1_2013.boilers.json
-[20:04:28.399981 DEBUG] [openstudio.standards.standard] Adding chillers from ashrae_90_1_2013.chillers.json
-[20:04:28.405766 DEBUG] [openstudio.standards.standard] Adding construction_properties from ashrae_90_1_2013.construction_properties.json
-[20:04:28.405766 DEBUG] [openstudio.standards.standard] Adding construction_sets from ashrae_90_1_2013.construction_sets.json
-[20:04:28.405766 DEBUG] [openstudio.standards.standard] Adding economizers from ashrae_90_1_2013.economizers.json
-[20:04:28.405766 DEBUG] [openstudio.standards.standard] Adding elevators from ashrae_90_1_2013.elevators.json
-[20:04:28.405766 DEBUG] [openstudio.standards.standard] Adding energy_recovery from ashrae_90_1_2013.energy_recovery.json
-[20:04:28.405766 DEBUG] [openstudio.standards.standard] Adding exterior_lighting from ashrae_90_1_2013.ext_ltg.json
-[20:04:28.405766 DEBUG] [openstudio.standards.standard] Adding furnaces from ashrae_90_1_2013.furnaces.json
-[20:04:28.405766 DEBUG] [openstudio.standards.standard] Adding heat_pumps from ashrae_90_1_2013.heat_pumps.json
-[20:04:28.405766 DEBUG] [openstudio.standards.standard] Adding heat_pumps_heating from ashrae_90_1_2013.heat_pumps_heating.json
-[20:04:28.405766 DEBUG] [openstudio.standards.standard] Adding heat_rejection from ashrae_90_1_2013.heat_rejection.json
-[20:04:28.405766 DEBUG] [openstudio.standards.standard] Adding motors from ashrae_90_1_2013.motors.json
-[20:04:28.419610 DEBUG] [openstudio.standards.standard] Adding prototype_inputs from ashrae_90_1_2013.prototype_inputs.json
-[20:04:28.422802 DEBUG] [openstudio.standards.standard] Adding refrigerated_cases from ashrae_90_1_2013.ref_cases.json
-[20:04:28.422802 DEBUG] [openstudio.standards.standard] Adding refrigeration_system_lineup from ashrae_90_1_2013.ref_lnup.json
-[20:04:28.422802 DEBUG] [openstudio.standards.standard] Adding refrigeration_compressors from ashrae_90_1_2013.refrigeration_compressors.json
-[20:04:28.422802 DEBUG] [openstudio.standards.standard] Adding refrigeration_condenser from ashrae_90_1_2013.refrigeration_condenser.json
-[20:04:28.422802 DEBUG] [openstudio.standards.standard] Adding refrigeration_system from ashrae_90_1_2013.refrigeration_system.json
-[20:04:28.422802 DEBUG] [openstudio.standards.standard] Adding refrigeration_walkins from ashrae_90_1_2013.refrigeration_walkins.json
-[20:04:28.449866 DEBUG] [openstudio.standards.standard] Adding space_types from ashrae_90_1_2013.spc_typ.json
-[20:04:28.449866 DEBUG] [openstudio.standards.standard] Adding unitary_acs from ashrae_90_1_2013.unitary_acs.json
-[20:04:28.449866 DEBUG] [openstudio.standards.standard] Adding water_heaters from ashrae_90_1_2013.water_heaters.json
-[20:04:28.449866 DEBUG] [openstudio.standards.standard] Adding water_source_heat_pumps from ashrae_90_1_2013.water_source_heat_pumps.json
-[20:04:28.449866 DEBUG] [openstudio.standards.standard] Adding water_source_heat_pumps_heating from ashrae_90_1_2013.water_source_heat_pumps_heating.json
-[20:04:28.829342 DEBUG] [openstudio.energyplus.SqlFile] Making time series for envPeriod = 'RUN PERIOD 1', reportingFrequency = 'Monthly', timeSeriesName = 'Site Outdoor Air Drybulb Temperature', keyValue = 'Environment'
-[20:04:28.829342 DEBUG] [openstudio.energyplus.SqlFile] RUN PERIOD 1
-[20:04:28.829342 DEBUG] [openstudio.energyplus.SqlFile] Site Outdoor Air Drybulb Temperature
-[20:04:28.829342 DEBUG] [openstudio.energyplus.SqlFile] SQL Query:
-SELECT dt.VariableValue, Time.Year, Time.Month, Time.Day, Time.Interval FROM ReportVariableData dt INNER JOIN Time ON Time.timeIndex = dt.TimeIndex WHERE  dt.ReportVariableDataDictionaryIndex=7 AND Time.EnvironmentPeriodIndex = 1Return Code:
-100
-[20:04:28.829342 DEBUG] [openstudio.energyplus.SqlFile] Time series found
-[20:04:28.831429 DEBUG] [openstudio.energyplus.SqlFile] Making time series for envPeriod = 'RUN PERIOD 1', reportingFrequency = 'Hourly', timeSeriesName = 'Zone Air Temperature', keyValue = 'THERMAL ZONE 1'
-[20:04:28.831429 DEBUG] [openstudio.energyplus.SqlFile] RUN PERIOD 1
-[20:04:28.831429 DEBUG] [openstudio.energyplus.SqlFile] Zone Air Temperature
-[20:04:28.832490 DEBUG] [openstudio.energyplus.SqlFile] SQL Query:
-SELECT dt.VariableValue, Time.Year, Time.Month, Time.Day, Time.Interval FROM ReportVariableData dt INNER JOIN Time ON Time.timeIndex = dt.TimeIndex WHERE  dt.ReportVariableDataDictionaryIndex=251 AND Time.EnvironmentPeriodIndex = 1Return Code:
-100
-[20:04:28.850736 DEBUG] [openstudio.energyplus.SqlFile] Time series found
-[20:04:28.902160 DEBUG] [openstudio.energyplus.SqlFile] Making time series for envPeriod = 'RUN PERIOD 1', reportingFrequency = 'Hourly', timeSeriesName = 'Zone Air Relative Humidity', keyValue = 'THERMAL ZONE 1'
-[20:04:28.902160 DEBUG] [openstudio.energyplus.SqlFile] RUN PERIOD 1
-[20:04:28.902160 DEBUG] [openstudio.energyplus.SqlFile] Zone Air Relative Humidity
-[20:04:28.902160 DEBUG] [openstudio.energyplus.SqlFile] SQL Query:
-SELECT dt.VariableValue, Time.Year, Time.Month, Time.Day, Time.Interval FROM ReportVariableData dt INNER JOIN Time ON Time.timeIndex = dt.TimeIndex WHERE  dt.ReportVariableDataDictionaryIndex=252 AND Time.EnvironmentPeriodIndex = 1Return Code:
-100
-[20:04:28.922940 DEBUG] [openstudio.energyplus.SqlFile] Time series found
-[20:04:29.607425 INFO] [openstudio.measure.OSRunner] Generated report with 22 sections to ./report.html.
-[20:04:29.607425 DEBUG] [openstudio.workflow.OSWorkflow] Step Result: Success
-[20:04:29.607425 INFO] [openstudio.workflow.OSWorkflow] Finished applying Reporting Measures.
-[20:04:29.646173 DEBUG] [openstudio.workflow.OSWorkflow] PostProcess - selected = true
-[20:04:29.646173 INFO] [openstudio.workflow.OSWorkflow] Gathering reports
-[20:04:29.647170 INFO] [openstudio.workflow.Util] Run directory: C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources/run
-[20:04:29.648673 INFO] [openstudio.workflow.Util] Reports directoryC:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources
-[20:04:29.648673 INFO] [openstudio.workflow.Util] Saving EnergyPlus HTML report to C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources/reports/eplustbl.html
-[20:04:29.693527 INFO] [openstudio.workflow.Util] Saving report C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources/run/000_openstudio_results/report.html to C:/Users/hp/AppData/Local/Temp/osmodel-9dbb-0aa0-3efd-bf85-1776343911-0/resources/reports/openstudio_results_report.html
-[20:04:29.701857 INFO] [openstudio.workflow.OSWorkflow] Finished gathering reports
-[20:04:29.701857 DEBUG] [openstudio.workflow.OSWorkflow] Cleanup - selected = true
-[20:04:29.701857 INFO] [openstudio.workflow.OSWorkflow] Beginning cleanup of the run directory
-[20:04:29.707897 INFO] [openstudio.workflow.OSWorkflow] Finished cleanup of the run directory
+[15:51:43.584008 DEBUG] [openstudio.workflow.OSWorkflow] Removing existing run directory: C:/Users/hp/AppData/Local/Temp/osmodel-326a-b8f7-70ff-71b4-1776770145-0/resources/run
+[15:51:43.584008 DEBUG] [openstudio.workflow.OSWorkflow] Registering that the workflow has started with the adapter
+[15:51:43.584008 DEBUG] [openstudio.workflow.OSWorkflow] Initialization - selected = true
+[15:51:43.584008 DEBUG] [openstudio.workflow.OSWorkflow] The root_dir for the datapoint is C:/Users/hp/AppData/Local/Temp/osmodel-326a-b8f7-70ff-71b4-1776770145-0/resources
+[15:51:43.584008 DEBUG] [openstudio.workflow.OSWorkflow] Removing existing generated files directory: C:/Users/hp/AppData/Local/Temp/osmodel-326a-b8f7-70ff-71b4-1776770145-0/resources/generated_files
+[15:51:43.584008 DEBUG] [openstudio.workflow.OSWorkflow] Creating generated files directory: C:/Users/hp/AppData/Local/Temp/osmodel-326a-b8f7-70ff-71b4-1776770145-0/resources/generated_files
+[15:51:43.593208 DEBUG] [openstudio.workflow.OSWorkflow] Removing existing reports directory: C:/Users/hp/AppData/Local/Temp/osmodel-326a-b8f7-70ff-71b4-1776770145-0/resources/reports
+[15:51:43.593208 DEBUG] [openstudio.workflow.OSWorkflow] Finding and loading the seed file
+[15:51:43.604269 INFO] [openstudio.worklow.Util] Loading OSM model
+[15:51:43.604269 INFO] [openstudio.worklow.Util] Reading in OSM model C:/Users/hp/AppData/Local/Temp/osmodel-326a-b8f7-70ff-71b4-1776770145-0/seed_model.osm
+[15:51:43.619067 DEBUG] [openstudio.osversion.VersionTranslator] Starting translation from Version 3.8.0.
+[15:51:43.668414 DEBUG] [openstudio.osversion.VersionTranslator] Initial model has 484 objects.
+[15:51:43.668414 DEBUG] [openstudio.osversion.VersionTranslator] Final model has 484 objects in IDF form.
+[15:51:43.685172 DEBUG] [utilities.idf.Workspace] Workspace::isValid called.
+[15:51:43.751536 DEBUG] [openstudio.osversion.VersionTranslator] Final model has 484 objects in Model form.
+[15:51:43.751536 DEBUG] [openstudio.workflow.OSWorkflow] Initialize the weather file from osw
+[15:51:43.751536 DEBUG] [openstudio.workflow.OSWorkflow] Search for weather file defined by osw Adama-hour.epw
+[15:51:43.767948 WARN] [openstudio.EpwFile] Appears there are no design condition fields in the EPW file 'C:/Users/hp/AppData/Local/Temp/osmodel-326a-b8f7-70ff-71b4-1776770145-0/resources/files/Adama-hour.epw'
+[15:51:43.767948 DEBUG] [openstudio.EpwFile] No Daylightings Saving start Date
+[15:51:43.835267 INFO] [openstudio.EpwFile] Header start day of the week and actual start day of the week do not match in EPW file 'C:/Users/hp/AppData/Local/Temp/osmodel-326a-b8f7-70ff-71b4-1776770145-0/resources/files/Adama-hour.epw'. Data will be treated as typical (TMY)
+[15:51:43.885206 DEBUG] [openstudio.workflow.OSWorkflow] OpenStudioMeasures - selected = true
+[15:51:43.885206 INFO] [openstudio.workflow.OSWorkflow] Beginning to execute OpenStudio Measures
+[15:51:43.885206 DEBUG] [openstudio.workflow.OSWorkflow] Finding measures of type ModelMeasure
+[15:51:43.885206 INFO] [openstudio.workflow.OSWorkflow] Finished applying OpenStudio Measures.
+[15:51:43.936133 DEBUG] [openstudio.workflow.OSWorkflow] Translator - selected = true
+[15:51:43.955143 INFO] [openstudio.workflow.OSWorkflow] Beginning the translation to IDF
+[15:51:44.087097 WARN] [openstudio.energyplus.ForwardTranslator] OS_ProgramControl is not currently translated
+[15:51:44.147060 INFO] [openstudio.workflow.OSWorkflow] Successfully translated to IDF
+[15:51:44.147060 DEBUG] [openstudio.workflow.OSWorkflow] EnergyPlusMeasures - selected = true
+[15:51:44.147060 INFO] [openstudio.workflow.OSWorkflow] Beginning to execute EnergyPlus Measures.
+[15:51:44.147060 DEBUG] [openstudio.workflow.OSWorkflow] Finding measures of type EnergyPlusMeasure
+[15:51:44.147060 INFO] [openstudio.workflow.OSWorkflow] Finished applying EnergyPlus Measures.
+[15:51:44.150814 DEBUG] [openstudio.workflow.OSWorkflow] PreProcess - selected = true
+[15:51:44.234745 INFO] [openstudio.workflow.OSWorkflow] Beginning to collect output requests from Reporting measures.
+[15:51:44.234745 DEBUG] [openstudio.workflow.OSWorkflow] Finding measures of type ReportingMeasure
+[15:51:44.235252 DEBUG] [openstudio.workflow.OSWorkflow] Running step 0
+[15:51:44.235252 DEBUG] [openstudio.workflow.OSWorkflow] Find model's weather file and update LastEpwFilePath
+[15:51:44.235252 DEBUG] [openstudio.workflow.OSWorkflow] Search for weather file C:/Users/hp/AppData/Local/Temp/osmodel-326a-b8f7-70ff-71b4-1776770145-0/resources/files/Adama-hour.epw
+[15:51:44.235252 DEBUG] [openstudio.workflow.OSWorkflow] Creating run directory for measure in 'C:/Users/hp/AppData/Local/Temp/osmodel-326a-b8f7-70ff-71b4-1776770145-0/resources/run/000_openstudio_results'
+[15:51:44.298910 DEBUG] [openstudio.workflow.OSWorkflow] Found openstudio_results at primaryScriptPath: 'C:/Users/hp/AppData/Local/Temp/osmodel-326a-b8f7-70ff-71b4-1776770145-0/resources/measures/openstudio_results/measure.rb'
+[15:51:44.298910 DEBUG] [openstudio.workflow.OSWorkflow] Class Name: OpenStudioResults
+[15:51:44.298910 DEBUG] [openstudio.workflow.OSWorkflow] Measure Script Path: C:/Users/hp/AppData/Local/Temp/osmodel-326a-b8f7-70ff-71b4-1776770145-0/resources/measures/openstudio_results/measure.rb
+[15:51:44.298910 DEBUG] [openstudio.workflow.OSWorkflow] Measure Type: ReportingMeasure
+[15:51:44.299918 DEBUG] [openstudio.workflow.OSWorkflow] Measure Language: Ruby
+[15:51:44.299918 DEBUG] [ApplicationPathHelpers] getOpenStudioModule, szPath = 'C:\openstudioapplication-1.8.0\bin\openstudiolib.dll'
+[15:51:44.300967 DEBUG] [PathHelpers] completeAndNormalize: result = C:/openstudioapplication-1.8.0/bin/openstudiolib.dll
+[15:51:44.301657 DEBUG] [ApplicationPathHelpers] getOpenStudioModule, found 'C:/openstudioapplication-1.8.0/bin/openstudiolib.dll'
+[15:51:44.926060 DEBUG] [ruby] Found system gem bundler 2.4.10, overrides embedded gem
+[15:51:44.939057 DEBUG] [ruby] Found system gem matrix 0.4.2, overrides embedded gem
+[15:51:44.967647 DEBUG] [ruby] Found system gem rexml 3.2.5, overrides embedded gem
+[15:51:45.009273 DEBUG] [ruby] Adding dependency on abbrev '~> 0.1.1'
+[15:51:45.009273 DEBUG] [ruby] Adding dependency on base64 '~> 0.1.1'
+[15:51:45.009273 DEBUG] [ruby] Adding dependency on benchmark '~> 0.2.1'
+[15:51:45.009273 DEBUG] [ruby] Adding dependency on bigdecimal '~> 3.1.3'
+[15:51:45.009273 DEBUG] [ruby] Adding dependency on bundler '~> 2.4.10'
+[15:51:45.009273 DEBUG] [ruby] Adding dependency on cgi '~> 0.3.6'
+[15:51:45.009273 DEBUG] [ruby] Adding dependency on csv '~> 3.2.6'
+[15:51:45.009273 DEBUG] [ruby] Adding dependency on date '~> 3.3.3'
+[15:51:45.009273 DEBUG] [ruby] Adding dependency on delegate '~> 0.3.0'
+[15:51:45.009273 DEBUG] [ruby] Adding dependency on did_you_mean '~> 1.6.3'
+[15:51:45.009273 DEBUG] [ruby] Adding dependency on digest '~> 3.1.1'
+[15:51:45.010570 DEBUG] [ruby] Adding dependency on drb '~> 2.1.1'
+[15:51:45.010570 DEBUG] [ruby] Adding dependency on english '~> 0.7.2'
+[15:51:45.010570 DEBUG] [ruby] Adding dependency on erb '~> 4.0.2'
+[15:51:45.010570 DEBUG] [ruby] Adding dependency on error_highlight '~> 0.5.1'
+[15:51:45.010570 DEBUG] [ruby] Adding dependency on etc '~> 1.4.2'
+[15:51:45.010570 DEBUG] [ruby] Adding dependency on fcntl '~> 1.0.2'
+[15:51:45.010570 DEBUG] [ruby] Adding dependency on fiddle '~> 1.1.1'
+[15:51:45.010570 DEBUG] [ruby] Adding dependency on fileutils '~> 1.7.0'
+[15:51:45.010570 DEBUG] [ruby] Adding dependency on find '~> 0.1.1'
+[15:51:45.010570 DEBUG] [ruby] Adding dependency on forwardable '~> 1.3.3'
+[15:51:45.010570 DEBUG] [ruby] Adding dependency on getoptlong '~> 0.2.0'
+[15:51:45.010570 DEBUG] [ruby] Adding dependency on io-nonblock '~> 0.2.0'
+[15:51:45.010570 DEBUG] [ruby] Adding dependency on io-wait '~> 0.3.0'
+[15:51:45.010570 DEBUG] [ruby] Adding dependency on ipaddr '~> 1.2.5'
+[15:51:45.010570 DEBUG] [ruby] Adding dependency on json '~> 2.6.3'
+[15:51:45.010570 DEBUG] [ruby] Adding dependency on logger '~> 1.5.3'
+[15:51:45.011668 DEBUG] [ruby] Adding dependency on mutex_m '~> 0.1.2'
+[15:51:45.011668 DEBUG] [ruby] Adding dependency on net-http '~> 0.3.2'
+[15:51:45.011668 DEBUG] [ruby] Adding dependency on net-protocol '~> 0.2.1'
+[15:51:45.011668 DEBUG] [ruby] Adding dependency on nkf '~> 0.1.2'
+[15:51:45.011668 DEBUG] [ruby] Adding dependency on observer '~> 0.1.1'
+[15:51:45.011668 DEBUG] [ruby] Adding dependency on open-uri '~> 0.3.0'
+[15:51:45.011668 DEBUG] [ruby] Adding dependency on open3 '~> 0.1.2'
+[15:51:45.011668 DEBUG] [ruby] Adding dependency on openssl '~> 3.1.0'
+[15:51:45.011668 DEBUG] [ruby] Adding dependency on optparse '~> 0.3.1'
+[15:51:45.011668 DEBUG] [ruby] Adding dependency on ostruct '~> 0.5.5'
+[15:51:45.011668 DEBUG] [ruby] Adding dependency on pathname '~> 0.2.1'
+[15:51:45.011668 DEBUG] [ruby] Adding dependency on pp '~> 0.4.0'
+[15:51:45.011668 DEBUG] [ruby] Adding dependency on prettyprint '~> 0.1.1'
+[15:51:45.011668 DEBUG] [ruby] Adding dependency on pstore '~> 0.1.2'
+[15:51:45.012717 DEBUG] [ruby] Adding dependency on psych '~> 5.0.1'
+[15:51:45.012717 DEBUG] [ruby] Adding dependency on racc '~> 1.6.2'
+[15:51:45.012717 DEBUG] [ruby] Adding dependency on rdoc '~> 6.5.0'
+[15:51:45.012717 DEBUG] [ruby] Adding dependency on resolv '~> 0.2.2'
+[15:51:45.012717 DEBUG] [ruby] Adding dependency on resolv-replace '~> 0.1.1'
+[15:51:45.012717 DEBUG] [ruby] Adding dependency on rinda '~> 0.1.1'
+[15:51:45.012717 DEBUG] [ruby] Adding dependency on ruby2_keywords '~> 0.0.5'
+[15:51:45.012717 DEBUG] [ruby] Adding dependency on securerandom '~> 0.2.2'
+[15:51:45.012717 DEBUG] [ruby] Adding dependency on set '~> 1.0.3'
+[15:51:45.012717 DEBUG] [ruby] Adding dependency on shellwords '~> 0.1.0'
+[15:51:45.012717 DEBUG] [ruby] Adding dependency on singleton '~> 0.1.1'
+[15:51:45.012717 DEBUG] [ruby] Adding dependency on stringio '~> 3.0.4'
+[15:51:45.012717 DEBUG] [ruby] Adding dependency on strscan '~> 3.0.5'
+[15:51:45.012717 DEBUG] [ruby] Adding dependency on syntax_suggest '~> 1.0.2'
+[15:51:45.013727 DEBUG] [ruby] Adding dependency on tempfile '~> 0.1.3'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on time '~> 0.2.2'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on timeout '~> 0.3.1'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on tmpdir '~> 0.1.3'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on tsort '~> 0.1.1'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on un '~> 0.2.1'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on uri '~> 0.12.1'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on weakref '~> 0.1.2'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on win32ole '~> 1.8.9'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on yaml '~> 0.2.1'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on zlib '~> 3.0.0'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on matrix '~> 0.4.2'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on minitest '~> 5.14.4'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on net-ftp '~> 0.2.0'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on net-imap '~> 0.3.4'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on net-pop '~> 0.1.2'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on net-smtp '~> 0.3.3'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on power_assert '~> 2.0.3'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on prime '~> 0.1.2'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on rake '~> 13.2.1'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on rbs '~> 2.8.2'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on rexml '~> 3.2.5'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on rss '~> 0.2.9'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on test-unit '~> 3.5.7'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on typeprof '~> 0.21.3'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on addressable '~> 2.8.1'
+[15:51:45.017480 DEBUG] [ruby] Adding dependency on ansi '~> 1.5.0'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on ast '~> 2.4.2'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on bcl '~> 0.8.0'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on builder '~> 3.2.4'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on byebug '~> 11.1.3'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on docile '~> 1.4.0'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on faraday '~> 1.0.1'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on git '~> 1.12.0'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on jaro_winkler '~> 1.5.6'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on json-schema '~> 2.7.0'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on macaddr '~> 1.7.2'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on mini_portile2 '~> 2.8.6'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on minitar '~> 0.9'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on minitest-reporters '~> 1.4.3'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on msgpack '~> 1.7.2'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on multipart-post '~> 2.4.1'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on octokit '~> 4.18.0'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on oga '~> 3.2'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on openstudio-extension '~> 0.8.0'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on openstudio-standards '~> 0.6.1'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on openstudio-workflow '~> 2.4.0'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on openstudio_measure_tester '~> 0.4.0'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on oslg '~> 0.3.0'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on osut '~> 0.5.0'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on parallel '~> 1.19.1'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on parser '~> 3.2.2.2'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on public_suffix '~> 5.0.5'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on rainbow '~> 3.1.1'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on rchardet '~> 1.8.0'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on regexp_parser '~> 2.9.0'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on rubocop '~> 1.50.0'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on rubocop-ast '~> 1.30.0'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on rubocop-checkstyle_formatter '~> 0.6.0'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on rubocop-performance '~> 1.20.0'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on ruby-ll '~> 2.1.3'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on ruby-ole '~> 1.2.13.1'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on ruby-progressbar '~> 1.13.0'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on rubyzip '~> 2.3.2'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on sawyer '~> 0.8.2'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on simplecov '~> 0.22.0'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on simplecov-html '~> 0.12.3'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on simplecov_json_formatter '~> 0.1.4'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on spreadsheet '~> 1.2.9'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on sqlite3 '~> 1.7.2'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on systemu '~> 2.6.5'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on tbd '~> 3.4.1'
+[15:51:45.019484 DEBUG] [ruby] Adding dependency on topolys '~> 0.6.2'
+[15:51:45.023188 DEBUG] [ruby] Adding dependency on unicode-display_width '~> 2.5.0'
+[15:51:45.023188 DEBUG] [ruby] Adding dependency on uuid '~> 2.3.9'
+[15:51:45.023188 DEBUG] [ruby] Adding dependency on yamler '~> 0.1.0'
+[15:51:45.023188 DEBUG] [ruby] Adding dependency on zliby '~> 0.0.5'
+[15:51:45.286957 DEBUG] [ruby] Processing 132 activation requests
+[15:51:45.561567 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/abbrev-0.1.1.gemspec
+[15:51:45.562567 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/base64-0.1.1.gemspec
+[15:51:45.562567 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/benchmark-0.2.1.gemspec
+[15:51:45.562567 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/bigdecimal-3.1.3.gemspec
+[15:51:45.562567 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/bundler-2.4.10.gemspec
+[15:51:45.563657 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/cgi-0.3.6.gemspec
+[15:51:45.563657 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/csv-3.2.6.gemspec
+[15:51:45.564655 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/date-3.3.3.gemspec
+[15:51:45.565641 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/delegate-0.3.0.gemspec
+[15:51:45.565641 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/did_you_mean-1.6.3.gemspec
+[15:51:45.565641 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/digest-3.1.1.gemspec
+[15:51:45.565641 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/ruby2_keywords-0.0.5.gemspec
+[15:51:45.565641 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/drb-2.1.1.gemspec
+[15:51:45.565641 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/english-0.7.2.gemspec
+[15:51:45.568446 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/erb-4.0.2.gemspec
+[15:51:45.568446 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/error_highlight-0.5.1.gemspec
+[15:51:45.570452 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/etc-1.4.2.gemspec
+[15:51:45.570452 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/fcntl-1.0.2.gemspec
+[15:51:45.570452 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/fiddle-1.1.1.gemspec
+[15:51:45.570452 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/fileutils-1.7.0.gemspec
+[15:51:45.572457 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/find-0.1.1.gemspec
+[15:51:45.572457 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/forwardable-1.3.3.gemspec
+[15:51:45.572457 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/getoptlong-0.2.0.gemspec
+[15:51:45.572457 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/io-nonblock-0.2.0.gemspec
+[15:51:45.572457 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/io-wait-0.3.0.gemspec
+[15:51:45.572457 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/ipaddr-1.2.5.gemspec
+[15:51:45.572457 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/json-2.6.3.gemspec
+[15:51:45.574463 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/logger-1.5.3.gemspec
+[15:51:45.574463 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/mutex_m-0.1.2.gemspec
+[15:51:45.574463 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/uri-0.12.1.gemspec
+[15:51:45.574463 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/net-http-0.3.2.gemspec
+[15:51:45.574463 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/timeout-0.3.1.gemspec
+[15:51:45.574463 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/net-protocol-0.2.1.gemspec
+[15:51:45.576468 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/nkf-0.1.2.gemspec
+[15:51:45.576468 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/observer-0.1.1.gemspec
+[15:51:45.576468 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/time-0.2.2.gemspec
+[15:51:45.576468 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/stringio-3.0.4.gemspec
+[15:51:45.576468 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/open-uri-0.3.0.gemspec
+[15:51:45.576468 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/open3-0.1.2.gemspec
+[15:51:45.576468 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/openssl-3.1.0.gemspec
+[15:51:45.578473 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/optparse-0.3.1.gemspec
+[15:51:45.578473 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/ostruct-0.5.5.gemspec
+[15:51:45.578473 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/pathname-0.2.1.gemspec
+[15:51:45.578473 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/prettyprint-0.1.1.gemspec
+[15:51:45.578473 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/pp-0.4.0.gemspec
+[15:51:45.578473 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/pstore-0.1.2.gemspec
+[15:51:45.578473 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/psych-5.0.1.gemspec
+[15:51:45.580903 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/racc-1.6.2.gemspec
+[15:51:45.581905 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/rdoc-6.5.0.gemspec
+[15:51:45.581905 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/resolv-0.2.2.gemspec
+[15:51:45.581905 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/resolv-replace-0.1.1.gemspec
+[15:51:45.583119 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/rinda-0.1.1.gemspec
+[15:51:45.583119 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/securerandom-0.2.2.gemspec
+[15:51:45.583119 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/set-1.0.3.gemspec
+[15:51:45.583119 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/shellwords-0.1.0.gemspec
+[15:51:45.583119 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/singleton-0.1.1.gemspec
+[15:51:45.584194 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/strscan-3.0.5.gemspec
+[15:51:45.584194 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/syntax_suggest-1.0.2.gemspec
+[15:51:45.584194 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/tempfile-0.1.3.gemspec
+[15:51:45.584194 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/tmpdir-0.1.3.gemspec
+[15:51:45.584194 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/tsort-0.1.1.gemspec
+[15:51:45.585209 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/un-0.2.1.gemspec
+[15:51:45.585209 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/weakref-0.1.2.gemspec
+[15:51:45.585209 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/win32ole-1.8.9.gemspec
+[15:51:45.585209 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/yaml-0.2.1.gemspec
+[15:51:45.585209 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/specifications/zlib-3.0.0.gemspec
+[15:51:45.586217 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/matrix-0.4.2.gemspec
+[15:51:45.586217 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/minitest-5.14.4.gemspec
+[15:51:45.586217 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/net-ftp-0.2.0.gemspec
+[15:51:45.588247 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/net-imap-0.3.4.gemspec
+[15:51:45.588247 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/net-pop-0.1.2.gemspec
+[15:51:45.588247 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/net-smtp-0.3.3.gemspec
+[15:51:45.588247 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/power_assert-2.0.3.gemspec
+[15:51:45.588247 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/prime-0.1.2.gemspec
+[15:51:45.589453 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/rake-13.2.1.gemspec
+[15:51:45.589453 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/rbs-2.8.2.gemspec
+[15:51:45.589453 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/rexml-3.2.5.gemspec
+[15:51:45.589453 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/rss-0.2.9.gemspec
+[15:51:45.590458 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/test-unit-3.5.7.gemspec
+[15:51:45.590458 DEBUG] [ruby] Activating gem :/ruby/gems/3.2.0/specifications/typeprof-0.21.3.gemspec
+[15:51:45.590458 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/public_suffix-5.0.5.gemspec
+[15:51:45.590458 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/addressable-2.8.1.gemspec
+[15:51:45.591458 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/ansi-1.5.0.gemspec
+[15:51:45.591458 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/ast-2.4.2.gemspec
+[15:51:45.591458 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/zliby-0.0.5.gemspec
+[15:51:45.591458 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/yamler-0.1.0.gemspec
+[15:51:45.591458 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/systemu-2.6.5.gemspec
+[15:51:45.592533 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/macaddr-1.7.2.gemspec
+[15:51:45.592533 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/uuid-2.3.9.gemspec
+[15:51:45.592533 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/ruby-ole-1.2.13.1.gemspec
+[15:51:45.592533 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/spreadsheet-1.2.9.gemspec
+[15:51:45.593539 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/rubyzip-2.3.2.gemspec
+[15:51:45.593539 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/simplecov_json_formatter-0.1.4.gemspec
+[15:51:45.593539 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/simplecov-html-0.12.3.gemspec
+[15:51:45.593539 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/docile-1.4.0.gemspec
+[15:51:45.594537 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/simplecov-0.22.0.gemspec
+[15:51:45.594537 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/unicode-display_width-2.5.0.gemspec
+[15:51:45.594537 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/ruby-progressbar-1.13.0.gemspec
+[15:51:45.594537 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/parser-3.2.2.2.gemspec
+[15:51:45.595535 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/rubocop-ast-1.30.0.gemspec
+[15:51:45.595535 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/regexp_parser-2.9.0.gemspec
+[15:51:45.595535 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/rainbow-3.1.1.gemspec
+[15:51:45.595535 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/parallel-1.19.1.gemspec
+[15:51:45.596531 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/rubocop-1.50.0.gemspec
+[15:51:45.596531 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/rubocop-checkstyle_formatter-0.6.0.gemspec
+[15:51:45.596531 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/rubocop-performance-1.20.0.gemspec
+[15:51:45.596531 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/builder-3.2.4.gemspec
+[15:51:45.596531 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/minitest-reporters-1.4.3.gemspec
+[15:51:45.597720 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/rchardet-1.8.0.gemspec
+[15:51:45.597720 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/git-1.12.0.gemspec
+[15:51:45.598908 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/openstudio_measure_tester-0.4.0.gemspec
+[15:51:45.598908 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/minitar-0.9.gemspec
+[15:51:45.599938 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/multipart-post-2.4.1.gemspec
+[15:51:45.599938 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/faraday-1.0.1.gemspec
+[15:51:45.599938 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/bcl-0.8.0.gemspec
+[15:51:45.601079 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/byebug-11.1.3.gemspec
+[15:51:45.601079 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/jaro_winkler-1.5.6.gemspec
+[15:51:45.601079 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/json-schema-2.7.0.gemspec
+[15:51:45.601079 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/mini_portile2-2.8.6.gemspec
+[15:51:45.602389 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/msgpack-1.7.2.gemspec
+[15:51:45.602389 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/sawyer-0.8.2.gemspec
+[15:51:45.603386 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/octokit-4.18.0.gemspec
+[15:51:45.604383 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/ruby-ll-2.1.3.gemspec
+[15:51:45.604383 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/oga-3.2.gemspec
+[15:51:45.605380 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/openstudio-workflow-2.4.0.gemspec
+[15:51:45.605380 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/openstudio-extension-0.8.0.gemspec
+[15:51:45.605380 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/oslg-0.3.0.gemspec
+[15:51:45.605380 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/osut-0.5.0.gemspec
+[15:51:45.606888 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/topolys-0.6.2.gemspec
+[15:51:45.606888 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/tbd-3.4.1.gemspec
+[15:51:45.609451 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/openstudio-standards-0.6.1.gemspec
+[15:51:45.609451 DEBUG] [ruby] Activating gem :/ruby/3.2.0/specifications/sqlite3-1.7.2.gemspec
+[15:51:51.644658 DEBUG] [openstudio.workflow.OSWorkflow] measure->name()= 'OpenStudio Results'
+[15:51:51.644658 DEBUG] [openstudio.workflow.OSWorkflow] Current step has 0 arguments
+[15:51:51.644658 INFO] [openstudio.standards.standard] Using OpenStudio Standards version 0.6.1 with template 90.1-2013.
+[15:51:51.644658 INFO] [openstudio.standards.standard] Loading OpenStudio Standards data for 90.1-2013
+[15:51:51.644658 DEBUG] [openstudio.standards.standard] Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1
+[15:51:51.654072 DEBUG] [openstudio.standards.standard] Adding hvac_inference from Any.hvac_inference.json
+[15:51:51.654072 DEBUG] [openstudio.standards.standard] Adding size_category from Any.size_category.json
+[15:51:51.654072 DEBUG] [openstudio.standards.standard] Adding climate_zone_sets from ashrae_90_1.climate_zone_sets.json
+[15:51:51.654072 DEBUG] [openstudio.standards.standard] Adding climate_zones from ashrae_90_1.climate_zones.json
+[15:51:51.661762 DEBUG] [openstudio.standards.standard] Adding constructions from ashrae_90_1.constructions.json
+[15:51:51.674072 DEBUG] [openstudio.standards.standard] Adding curves from ashrae_90_1.curves.json
+[15:51:51.677306 DEBUG] [openstudio.standards.standard] Adding entryways from ashrae_90_1.entryways.json
+[15:51:51.677306 DEBUG] [openstudio.standards.standard] Adding fans from ashrae_90_1.fans.json
+[15:51:51.712093 DEBUG] [openstudio.standards.standard] Adding materials from ashrae_90_1.materials.json
+[15:51:51.712093 DEBUG] [openstudio.standards.standard] Adding parking from ashrae_90_1.parking.json
+[15:51:52.143183 DEBUG] [openstudio.standards.standard] Adding schedules from ashrae_90_1.schedules.json
+[15:51:52.144719 DEBUG] [openstudio.standards.standard] Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1/ashrae_90_1_2013
+[15:51:52.144719 DEBUG] [openstudio.standards.standard] Adding boilers from ashrae_90_1_2013.boilers.json
+[15:51:52.144719 DEBUG] [openstudio.standards.standard] Adding chillers from ashrae_90_1_2013.chillers.json
+[15:51:52.161579 DEBUG] [openstudio.standards.standard] Adding construction_properties from ashrae_90_1_2013.construction_properties.json
+[15:51:52.161579 DEBUG] [openstudio.standards.standard] Adding construction_sets from ashrae_90_1_2013.construction_sets.json
+[15:51:52.161579 DEBUG] [openstudio.standards.standard] Adding economizers from ashrae_90_1_2013.economizers.json
+[15:51:52.161579 DEBUG] [openstudio.standards.standard] Adding elevators from ashrae_90_1_2013.elevators.json
+[15:51:52.167071 DEBUG] [openstudio.standards.standard] Adding energy_recovery from ashrae_90_1_2013.energy_recovery.json
+[15:51:52.167071 DEBUG] [openstudio.standards.standard] Adding exterior_lighting from ashrae_90_1_2013.ext_ltg.json
+[15:51:52.167071 DEBUG] [openstudio.standards.standard] Adding furnaces from ashrae_90_1_2013.furnaces.json
+[15:51:52.167071 DEBUG] [openstudio.standards.standard] Adding heat_pumps from ashrae_90_1_2013.heat_pumps.json
+[15:51:52.167071 DEBUG] [openstudio.standards.standard] Adding heat_pumps_heating from ashrae_90_1_2013.heat_pumps_heating.json
+[15:51:52.167071 DEBUG] [openstudio.standards.standard] Adding heat_rejection from ashrae_90_1_2013.heat_rejection.json
+[15:51:52.167071 DEBUG] [openstudio.standards.standard] Adding motors from ashrae_90_1_2013.motors.json
+[15:51:52.167071 DEBUG] [openstudio.standards.standard] Adding prototype_inputs from ashrae_90_1_2013.prototype_inputs.json
+[15:51:52.167071 DEBUG] [openstudio.standards.standard] Adding refrigerated_cases from ashrae_90_1_2013.ref_cases.json
+[15:51:52.167071 DEBUG] [openstudio.standards.standard] Adding refrigeration_system_lineup from ashrae_90_1_2013.ref_lnup.json
+[15:51:52.167071 DEBUG] [openstudio.standards.standard] Adding refrigeration_compressors from ashrae_90_1_2013.refrigeration_compressors.json
+[15:51:52.176481 DEBUG] [openstudio.standards.standard] Adding refrigeration_condenser from ashrae_90_1_2013.refrigeration_condenser.json
+[15:51:52.176989 DEBUG] [openstudio.standards.standard] Adding refrigeration_system from ashrae_90_1_2013.refrigeration_system.json
+[15:51:52.178140 DEBUG] [openstudio.standards.standard] Adding refrigeration_walkins from ashrae_90_1_2013.refrigeration_walkins.json
+[15:51:52.203391 DEBUG] [openstudio.standards.standard] Adding space_types from ashrae_90_1_2013.spc_typ.json
+[15:51:52.203391 DEBUG] [openstudio.standards.standard] Adding unitary_acs from ashrae_90_1_2013.unitary_acs.json
+[15:51:52.203391 DEBUG] [openstudio.standards.standard] Adding water_heaters from ashrae_90_1_2013.water_heaters.json
+[15:51:52.203391 DEBUG] [openstudio.standards.standard] Adding water_source_heat_pumps from ashrae_90_1_2013.water_source_heat_pumps.json
+[15:51:52.203391 DEBUG] [openstudio.standards.standard] Adding water_source_heat_pumps_heating from ashrae_90_1_2013.water_source_heat_pumps_heating.json
+[15:51:52.211219 DEBUG] [openstudio.workflow.OSWorkflow] argumentMap={"air_loops_detail_section": "true", "annual_overview_section": "true", "building_summary_section": "true", "cost_summary_section": "true", "envelope_section_section": "true", "exterior_light_section": "true", "hvac_load_profile": "true", "interior_lighting_section": "true", "measure_warning_section": "true", "monthly_overview_section": "true", "outdoor_air_section": "true", "plant_loops_detail_section": "true", "plug_loads_section": "true", "reg_monthly_details": "false", "schedules_overview_section": "true", "source_energy_section": "true", "space_type_breakdown_section": "true", "space_type_details_section": "true", "units": "IP", "utility_bills_rates_section": "true", "water_use_section": "true", "zone_condition_section": "true", "zone_equipment_detail_section": "true", "zone_summary_section": "true"}
+[15:51:52.211219 DEBUG] [openstudio.workflow.OSWorkflow] Calling measure.energyPlusOutputRequests for 'openstudio_results'
+[15:51:52.211219 INFO] [openstudio.standards.standard] Using OpenStudio Standards version 0.6.1 with template 90.1-2013.
+[15:51:52.211219 INFO] [openstudio.standards.standard] Loading OpenStudio Standards data for 90.1-2013
+[15:51:52.211219 DEBUG] [openstudio.standards.standard] Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1
+[15:51:52.221668 DEBUG] [openstudio.standards.standard] Adding hvac_inference from Any.hvac_inference.json
+[15:51:52.223684 DEBUG] [openstudio.standards.standard] Adding size_category from Any.size_category.json
+[15:51:52.223684 DEBUG] [openstudio.standards.standard] Adding climate_zone_sets from ashrae_90_1.climate_zone_sets.json
+[15:51:52.223684 DEBUG] [openstudio.standards.standard] Adding climate_zones from ashrae_90_1.climate_zones.json
+[15:51:52.228350 DEBUG] [openstudio.standards.standard] Adding constructions from ashrae_90_1.constructions.json
+[15:51:52.245740 DEBUG] [openstudio.standards.standard] Adding curves from ashrae_90_1.curves.json
+[15:51:52.245740 DEBUG] [openstudio.standards.standard] Adding entryways from ashrae_90_1.entryways.json
+[15:51:52.245740 DEBUG] [openstudio.standards.standard] Adding fans from ashrae_90_1.fans.json
+[15:51:52.294511 DEBUG] [openstudio.standards.standard] Adding materials from ashrae_90_1.materials.json
+[15:51:52.294511 DEBUG] [openstudio.standards.standard] Adding parking from ashrae_90_1.parking.json
+[15:51:52.543700 DEBUG] [openstudio.standards.standard] Adding schedules from ashrae_90_1.schedules.json
+[15:51:52.552707 DEBUG] [openstudio.standards.standard] Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1/ashrae_90_1_2013
+[15:51:52.552707 DEBUG] [openstudio.standards.standard] Adding boilers from ashrae_90_1_2013.boilers.json
+[15:51:52.552707 DEBUG] [openstudio.standards.standard] Adding chillers from ashrae_90_1_2013.chillers.json
+[15:51:52.565102 DEBUG] [openstudio.standards.standard] Adding construction_properties from ashrae_90_1_2013.construction_properties.json
+[15:51:52.567106 DEBUG] [openstudio.standards.standard] Adding construction_sets from ashrae_90_1_2013.construction_sets.json
+[15:51:52.567106 DEBUG] [openstudio.standards.standard] Adding economizers from ashrae_90_1_2013.economizers.json
+[15:51:52.567106 DEBUG] [openstudio.standards.standard] Adding elevators from ashrae_90_1_2013.elevators.json
+[15:51:52.569110 DEBUG] [openstudio.standards.standard] Adding energy_recovery from ashrae_90_1_2013.energy_recovery.json
+[15:51:52.569110 DEBUG] [openstudio.standards.standard] Adding exterior_lighting from ashrae_90_1_2013.ext_ltg.json
+[15:51:52.569110 DEBUG] [openstudio.standards.standard] Adding furnaces from ashrae_90_1_2013.furnaces.json
+[15:51:52.569110 DEBUG] [openstudio.standards.standard] Adding heat_pumps from ashrae_90_1_2013.heat_pumps.json
+[15:51:52.570621 DEBUG] [openstudio.standards.standard] Adding heat_pumps_heating from ashrae_90_1_2013.heat_pumps_heating.json
+[15:51:52.570621 DEBUG] [openstudio.standards.standard] Adding heat_rejection from ashrae_90_1_2013.heat_rejection.json
+[15:51:52.570621 DEBUG] [openstudio.standards.standard] Adding motors from ashrae_90_1_2013.motors.json
+[15:51:52.570621 DEBUG] [openstudio.standards.standard] Adding prototype_inputs from ashrae_90_1_2013.prototype_inputs.json
+[15:51:52.570621 DEBUG] [openstudio.standards.standard] Adding refrigerated_cases from ashrae_90_1_2013.ref_cases.json
+[15:51:52.570621 DEBUG] [openstudio.standards.standard] Adding refrigeration_system_lineup from ashrae_90_1_2013.ref_lnup.json
+[15:51:52.570621 DEBUG] [openstudio.standards.standard] Adding refrigeration_compressors from ashrae_90_1_2013.refrigeration_compressors.json
+[15:51:52.570621 DEBUG] [openstudio.standards.standard] Adding refrigeration_condenser from ashrae_90_1_2013.refrigeration_condenser.json
+[15:51:52.576180 DEBUG] [openstudio.standards.standard] Adding refrigeration_system from ashrae_90_1_2013.refrigeration_system.json
+[15:51:52.577065 DEBUG] [openstudio.standards.standard] Adding refrigeration_walkins from ashrae_90_1_2013.refrigeration_walkins.json
+[15:51:52.593620 DEBUG] [openstudio.standards.standard] Adding space_types from ashrae_90_1_2013.spc_typ.json
+[15:51:52.593620 DEBUG] [openstudio.standards.standard] Adding unitary_acs from ashrae_90_1_2013.unitary_acs.json
+[15:51:52.593620 DEBUG] [openstudio.standards.standard] Adding water_heaters from ashrae_90_1_2013.water_heaters.json
+[15:51:52.593620 DEBUG] [openstudio.standards.standard] Adding water_source_heat_pumps from ashrae_90_1_2013.water_source_heat_pumps.json
+[15:51:52.593620 DEBUG] [openstudio.standards.standard] Adding water_source_heat_pumps_heating from ashrae_90_1_2013.water_source_heat_pumps_heating.json
+[15:51:52.608599 DEBUG] [openstudio.workflow.OSWorkflow] Finished measure.energyPlusOutputRequests for 'openstudio_results', 11 output requests added
+[15:51:52.608599 INFO] [openstudio.workflow.OSWorkflow] Finished collecting output requests from Reporting measures.
+[15:51:52.608599 INFO] [openstudio.workflow.OSWorkflow] Running EnergyPlus Preprocess
+[15:51:52.610458 INFO] [openstudio.workflow.OSWorkflow] Finished preprocess job for EnergyPlus simulation
+[15:51:52.627414 DEBUG] [openstudio.workflow.OSWorkflow] Saved final IDF as C:/Users/hp/AppData/Local/Temp/osmodel-326a-b8f7-70ff-71b4-1776770145-0/resources/run/in.idf
+[15:51:52.627414 DEBUG] [openstudio.workflow.OSWorkflow] EnergyPlus - selected = true
+[15:51:52.627414 DEBUG] [openstudio.OSWorkflow.prepareEnergyPlusDir] Original Directory: C:/openstudioapplication-1.8.0/bin
+[15:51:52.627414 DEBUG] [openstudio.OSWorkflow.prepareEnergyPlusDir] Changing To run directory: C:/Users/hp/AppData/Local/Temp/osmodel-326a-b8f7-70ff-71b4-1776770145-0/resources/run
+[15:51:52.627414 DEBUG] [ApplicationPathHelpers] getOpenStudioModule, szPath = 'C:\openstudioapplication-1.8.0\bin\openstudiolib.dll'
+[15:51:52.636909 DEBUG] [PathHelpers] completeAndNormalize: result = C:/openstudioapplication-1.8.0/bin/openstudiolib.dll
+[15:51:52.636909 DEBUG] [ApplicationPathHelpers] getOpenStudioModule, found 'C:/openstudioapplication-1.8.0/bin/openstudiolib.dll'
+[15:51:52.636909 DEBUG] [ApplicationPathHelpers] Searching for EnergyPlus in 'C:/openstudioapplication-1.8.0/EnergyPlus/energyplus.exe'
+[15:51:52.636909 DEBUG] [PathHelpers] completeAndNormalize: result = C:/openstudioapplication-1.8.0/EnergyPlus/energyplus.exe
+[15:51:52.636909 DEBUG] [ApplicationPathHelpers] Found EnergyPlus at 'C:/openstudioapplication-1.8.0/EnergyPlus/energyplus.exe'
+[15:51:52.636909 DEBUG] [PathHelpers] completeAndNormalize: result = C:/openstudioapplication-1.8.0/EnergyPlus/energyplus.exe
+[15:51:52.660721 INFO] [openstudio.OSWorkflow.prepareEnergyPlusDir] EnergyPlus executable path is C:/openstudioapplication-1.8.0/EnergyPlus/energyplus.exe
+[15:51:52.660721 INFO] [openstudio.OSWorkflow.prepareEnergyPlusDir] ExpandObjects executable path is C:/openstudioapplication-1.8.0/EnergyPlus/ExpandObjects.exe
+[15:51:52.661473 INFO] [openstudio.workflow.OSWorkflow] Starting simulation in run directory: C:/Users/hp/AppData/Local/Temp/osmodel-326a-b8f7-70ff-71b4-1776770145-0/resources/run
+[15:51:52.694782 INFO] [openstudio.workflow.OSWorkflow] Running command '"C:/openstudioapplication-1.8.0\EnergyPlus\ExpandObjects.exe"'
+[15:51:52.860799 INFO] [openstudio.workflow.OSWorkflow] Running command '"C:/openstudioapplication-1.8.0\EnergyPlus\energyplus.exe" in.idf'
+[15:51:53.502865 INFO] [openstudio.workflow.OSWorkflow] EnergyPlus returned '1'
+[15:51:53.502865 WARN] [openstudio.workflow.OSWorkflow] EnergyPlus returned a non-zero exit code (1). Check the stdout-energyplus log
+[15:51:53.502865 INFO] [openstudio.OSWorkflow.prepareEnergyPlusDir] Removing any copied EnergyPlus files
+[15:51:53.509285 DEBUG] [openstudio.OSWorkflow.prepareEnergyPlusDir] Changing Current Directory back to: C:/openstudioapplication-1.8.0/bin
+[15:51:53.509285 FATAL] [openstudio.workflow.OSWorkflow] EnergyPlus Terminated with a Fatal Error. Check eplusout.err log.
+[15:51:53.509285 ERROR] [openstudio.workflow.OSWorkflow] Found error in state 'EnergyPlus' with message: 'D:\OSN\Openstudio\src\workflow\RunEnergyPlus.cpp@311 : EnergyPlus Terminated with a Fatal Error. Check eplusout.err log.'
