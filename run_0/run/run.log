@@ -1,2 +1,2 @@
-[15:28:09.653472 WARN] [openstudio.EpwFile] Appears there are no design condition fields in the EPW file 'C:/Users/hp/Desktop/Thesis_Batch_Test/run_0/weather.epw'
-[15:28:09.781504 WARN] [openstudio.energyplus.ForwardTranslator] OS_ProgramControl is not currently translated
+[13:12:18.426495 WARN] [openstudio.EpwFile] Appears there are no design condition fields in the EPW file 'C:/Users/hp/Desktop/Thesis_Batch_Test/run_0/weather.epw'
+[13:12:18.575167 WARN] [openstudio.energyplus.ForwardTranslator] OS_ProgramControl is not currently translated

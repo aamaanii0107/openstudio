@@ -1,4 +1,4 @@
 {
-    "seed_file": "in.osm",
-    "weather_file": "weather.epw"
+  "seed_file": "in.osm",
+  "weather_file": "weather.epw"
 }

@@ -1,6 +1,6 @@
 id,orientation_deg,annual_eui_kWh_m2,climate_city,base_model
-sim_0,0,0.0,Adama,Small
-sim_90,90,0.0,Adama,Small
-sim_180,180,0.0,Adama,Small
-sim_270,270,0.0,Adama,Small
-sim_45,45,0.0,Adama,Small
+sim_0,0,134.21,Adama,Small
+sim_90,90,138.39,Adama,Small
+sim_180,180,137.21,Adama,Small
+sim_270,270,129.98,Adama,Small
+sim_45,45,133.86,Adama,Small

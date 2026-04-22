@@ -44,10 +44,17 @@ OS:Facility,
 
 OS:SimulationControl,
   {bbaf64ad-a210-4aa2-b0f1-8ad343ebea7b}, !- Handle
-  No,                                     !- Do Zone Sizing Calculation
+  Yes,                                    !- Do Zone Sizing Calculation
   ,                                       !- Do System Sizing Calculation
   ,                                       !- Do Plant Sizing Calculation
-  No;                                     !- Run Simulation for Sizing Periods
+  Yes,                                    !- Run Simulation for Sizing Periods
+  ,                                       !- Run Simulation for Weather File Run Periods
+  ,                                       !- Loads Convergence Tolerance Value {W}
+  ,                                       !- Temperature Convergence Tolerance Value {deltaC}
+  ,                                       !- Solar Distribution
+  ,                                       !- Maximum Number of Warmup Days
+  ,                                       !- Minimum Number of Warmup Days
+  Yes;                                    !- Do HVAC Sizing Simulation for Sizing Periods
 
 OS:Sizing:Parameters,
   {44bdc511-16fd-4a55-8bed-301566459306}, !- Handle
@@ -814,8 +821,8 @@ OS:ThermalZone,
   ,                                       !- Fraction of Zone Controlled by Secondary Daylighting Control
   ,                                       !- Illuminance Map Name
   {b18c7ba7-b994-4370-8358-be04310fd8ec}, !- Group Rendering Name
-  ,                                       !- Thermostat Name
-  Yes;                                    !- Use Ideal Air Loads
+  {35c725d2-db9e-4ee7-aef9-cd59b13e743c}, !- Thermostat Name
+  No;                                     !- Use Ideal Air Loads
 
 OS:Node,
   {50fe590a-1cce-4d5d-8654-175c57a6ae4c}, !- Handle
@@ -832,7 +839,8 @@ OS:Connection,
 
 OS:PortList,
   {bfe8bdc8-2b4b-4fdd-8c1c-f2210708739e}, !- Handle
-  {91d00148-8637-4704-a339-bf1532246fa9}; !- HVAC Component
+  {91d00148-8637-4704-a339-bf1532246fa9}, !- HVAC Component
+  {7031808d-7adb-4cb1-a83b-e7ae23ac3816}; !- Port 1
 
 OS:PortList,
   {c91ea8bd-3ae9-4042-b1b0-f448822b92cc}, !- Handle
@@ -840,7 +848,8 @@ OS:PortList,
 
 OS:PortList,
   {02f36994-3fc0-483f-a688-aaf512fc1c81}, !- Handle
-  {91d00148-8637-4704-a339-bf1532246fa9}; !- HVAC Component
+  {91d00148-8637-4704-a339-bf1532246fa9}, !- HVAC Component
+  {9ba8900d-9307-4b58-8e98-a56ae8cb2407}; !- Port 1
 
 OS:Sizing:Zone,
   {37125ecc-c504-4291-b3f5-4b78fbb929a0}, !- Handle
@@ -880,7 +889,13 @@ OS:Sizing:Zone,
 OS:ZoneHVAC:EquipmentList,
   {f9a59423-a933-49fc-94be-f6ccdb39e4bf}, !- Handle
   Zone HVAC Equipment List 1,             !- Name
-  {91d00148-8637-4704-a339-bf1532246fa9}; !- Thermal Zone
+  {91d00148-8637-4704-a339-bf1532246fa9}, !- Thermal Zone
+  ,                                       !- Load Distribution Scheme
+  {fdf415fb-c0c1-4fb0-8fb6-b67457d4673e}, !- Zone Equipment 1
+  1,                                      !- Zone Equipment Cooling Sequence 1
+  1,                                      !- Zone Equipment Heating or No-Load Sequence 1
+  ,                                       !- Zone Equipment Sequential Cooling Fraction Schedule Name 1
+  ;                                       !- Zone Equipment Sequential Heating Fraction Schedule Name 1
 
 OS:Rendering:Color,
   {b18c7ba7-b994-4370-8358-be04310fd8ec}, !- Handle
@@ -1023,7 +1038,7 @@ OS:WeatherFile,
   39.27,                                  !- Longitude {deg}
   3,                                      !- Time Zone {hr}
   1712,                                   !- Elevation {m}
-  C:/Users/hp/AppData/Local/Temp/osmodel-326a-b8f7-70ff-71b4-1776770145-0/resources/files/Adama-hour.epw, !- Url
+  C:/Users/hp/AppData/Local/Temp/osmodel-b4b6-ca31-bb43-509e-1776845362-0/resources/files/Adama-hour.epw, !- Url
   222B132A,                               !- Checksum
   ,                                       !- Start Date Actual Year
   Sunday;                                 !- Start Day of Week
@@ -2369,141 +2384,244 @@ OS:Schedule:Day,
   0,                                      !- Minute 1
   6.7;                                    !- Value Until Time 1
 
+OS:ScheduleTypeLimits,
+  {42d7c1b4-2a8c-43ba-8457-95209a4f1f56}, !- Handle
+  Temperature,                            !- Name
+  ,                                       !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  Temperature;                            !- Unit Type
+
+! Always On Discrete
+OS:Schedule:Constant,
+  {973a8e3b-47c9-4a14-b28a-5262d421a64a}, !- Handle
+  Always On Discrete hvac_library,        !- Name
+  {03b02887-7f5c-4421-92d2-a0606961f8da}, !- Schedule Type Limits Name
+  1;                                      !- Value
+
+! Always OnOff Discrete Schedule Type Limits
+OS:ScheduleTypeLimits,
+  {03b02887-7f5c-4421-92d2-a0606961f8da}, !- Handle
+  OnOff hvac_library,                     !- Name
+  0,                                      !- Lower Limit Value
+  1,                                      !- Upper Limit Value
+  Discrete,                               !- Numeric Type
+  Availability;                           !- Unit Type
+
+OS:Connection,
+  {56f5c7a6-3cdf-43d2-adad-60a6288a15a0}, !- Handle
+  ,                                       !- Source Object
+  3,                                      !- Outlet Port
+  {bfe8bdc8-2b4b-4fdd-8c1c-f2210708739e}, !- Target Object
+  2;                                      !- Inlet Port
+
+OS:Connection,
+  {3cf73fd5-fefe-4a13-9b84-c15bd1636fd9}, !- Handle
+  {02f36994-3fc0-483f-a688-aaf512fc1c81}, !- Source Object
+  2,                                      !- Outlet Port
+  ,                                       !- Target Object
+  2;                                      !- Inlet Port
+
+OS:SizingPeriod:DesignDay,
+  {d11a86d1-4380-4beb-b264-d49a55711f7f}, !- Handle
+  Sizing Period Design Day 1,             !- Name
+  31,                                     !- Maximum Dry-Bulb Temperature {C}
+  14,                                     !- Daily Dry-Bulb Temperature Range {deltaC}
+  83700,                                  !- Barometric Pressure {Pa}
+  5.3,                                    !- Wind Speed {m/s}
+  67.5,                                   !- Wind Direction {deg}
+  1,                                      !- Sky Clearness
+  ,                                       !- Rain Indicator
+  ,                                       !- Snow Indicator
+  ,                                       !- Day of Month
+  ,                                       !- Month
+  ,                                       !- Day Type
+  Yes,                                    !- Daylight Saving Time Indicator
+  ,                                       !- Humidity Condition Type
+  ,                                       !- Humidity Condition Day Schedule Name
+  19,                                     !- Wetbulb or DewPoint at Maximum Dry-Bulb {C}
+  ,                                       !- Humidity Ratio at Maximum Dry-Bulb {kgWater/kgDryAir}
+  ,                                       !- Enthalpy at Maximum Dry-Bulb {J/kg}
+  ,                                       !- Dry-Bulb Temperature Range Modifier Type
+  ,                                       !- Dry-Bulb Temperature Range Modifier Day Schedule Name
+  ,                                       !- Solar Model Indicator
+  ,                                       !- Beam Solar Day Schedule Name
+  ,                                       !- Diffuse Solar Day Schedule Name
+  0.45,                                   !- ASHRAE Clear Sky Optical Depth for Beam Irradiance {dimensionless}
+  1.95,                                   !- ASHRAE Clear Sky Optical Depth for Diffuse Irradiance {dimensionless}
+  4;                                      !- Daily Wet-Bulb Temperature Range {deltaC}
+
+OS:SizingPeriod:DesignDay,
+  {8791ebf8-0455-4ff1-87f5-321a00070b6c}, !- Handle
+  Sizing Period Design Day 2,             !- Name
+  28,                                     !- Maximum Dry-Bulb Temperature {C}
+  16,                                     !- Daily Dry-Bulb Temperature Range {deltaC}
+  84000,                                  !- Barometric Pressure {Pa}
+  7.2,                                    !- Wind Speed {m/s}
+  90,                                     !- Wind Direction {deg}
+  1,                                      !- Sky Clearness
+  ,                                       !- Rain Indicator
+  ,                                       !- Snow Indicator
+  ,                                       !- Day of Month
+  ,                                       !- Month
+  WinterDesignDay,                        !- Day Type
+  ,                                       !- Daylight Saving Time Indicator
+  ,                                       !- Humidity Condition Type
+  ,                                       !- Humidity Condition Day Schedule Name
+  15,                                     !- Wetbulb or DewPoint at Maximum Dry-Bulb {C}
+  ,                                       !- Humidity Ratio at Maximum Dry-Bulb {kgWater/kgDryAir}
+  ,                                       !- Enthalpy at Maximum Dry-Bulb {J/kg}
+  ,                                       !- Dry-Bulb Temperature Range Modifier Type
+  ,                                       !- Dry-Bulb Temperature Range Modifier Day Schedule Name
+  ,                                       !- Solar Model Indicator
+  ,                                       !- Beam Solar Day Schedule Name
+  ,                                       !- Diffuse Solar Day Schedule Name
+  0.38,                                   !- ASHRAE Clear Sky Optical Depth for Beam Irradiance {dimensionless}
+  2.15,                                   !- ASHRAE Clear Sky Optical Depth for Diffuse Irradiance {dimensionless}
+  5;                                      !- Daily Wet-Bulb Temperature Range {deltaC}
+
+OS:Connection,
+  {5fd839ec-9372-4215-a6a3-5f9f193d6150}, !- Handle
+  ,                                       !- Source Object
+  3,                                      !- Outlet Port
+  {bfe8bdc8-2b4b-4fdd-8c1c-f2210708739e}, !- Target Object
+  2;                                      !- Inlet Port
+
+OS:Connection,
+  {7b583935-fb69-4237-b012-1b586b4b50fc}, !- Handle
+  {02f36994-3fc0-483f-a688-aaf512fc1c81}, !- Source Object
+  2,                                      !- Outlet Port
+  ,                                       !- Target Object
+  2;                                      !- Inlet Port
+
 OS:AirLoopHVAC,
-  {535cc3d2-d9f9-4ac9-a2f5-2e15bd092560}, !- Handle
-  VAV with Reheat,                        !- Name
+  {12e1f922-33dd-47a6-a8ac-8de2cb5ef593}, !- Handle
+  Packaged Rooftop Air Conditioner,       !- Name
   ,                                       !- Controller List Name
   {917cf037-e176-4200-9859-07d460793534}, !- Availability Schedule
-  {42c53655-aec0-4f0f-b018-9ad3f19d25a7}, !- Availability Manager List Name
+  {3617feb2-f897-4f2b-933d-5303db192769}, !- Availability Manager List Name
   autosize,                               !- Design Supply Air Flow Rate {m3/s}
   1,                                      !- Design Return Air Flow Fraction of Supply Air Flow
   ,                                       !- Branch List Name
   ,                                       !- Connector List Name
-  {2587b91e-f127-498b-b371-02ceea0e09b9}, !- Supply Side Inlet Node Name
-  {d7b3b043-77ad-4adf-a66e-2ea71225ddf4}, !- Demand Side Outlet Node Name
-  {350c0621-959e-4b71-8f79-cbdcd67854fd}, !- Demand Side Inlet Node A
-  {d8057d6d-846d-403c-9de2-0a0f0e2ffff9}, !- Supply Side Outlet Node A
+  {edbbd1de-6a0e-40a1-b89d-32dc5be479d3}, !- Supply Side Inlet Node Name
+  {a213079f-6ca4-4a9f-ab6f-ad56d2c6dacf}, !- Demand Side Outlet Node Name
+  {7a866c83-7b26-4b40-a261-0e4edae5d42b}, !- Demand Side Inlet Node A
+  {35cd4bc1-52a9-4012-af92-b4202aa16f0e}, !- Supply Side Outlet Node A
   ,                                       !- Demand Side Inlet Node B
   ,                                       !- Supply Side Outlet Node B
   ,                                       !- Return Air Bypass Flow Temperature Setpoint Schedule Name
-  {70324a58-e03e-4815-a03d-346016629264}, !- Demand Mixer Name
-  {c293b32a-792b-4e7d-89a9-83e1230e476e}, !- Demand Splitter A Name
+  {6c06c80c-6be3-4654-8a98-36c22462ebfb}, !- Demand Mixer Name
+  {e7db4bff-676c-4335-963c-97113a1345a5}, !- Demand Splitter A Name
   ,                                       !- Demand Splitter B Name
   ;                                       !- Supply Splitter Name
 
 OS:Node,
-  {d8d0c401-cbed-4187-a067-7b62d07f817b}, !- Handle
+  {4cd6fa0c-aaf0-4714-b036-271cc767b1ed}, !- Handle
   Node 2,                                 !- Name
-  {2587b91e-f127-498b-b371-02ceea0e09b9}, !- Inlet Port
-  {5656207b-d97e-451e-b75e-4adf2694ad28}; !- Outlet Port
+  {edbbd1de-6a0e-40a1-b89d-32dc5be479d3}, !- Inlet Port
+  {b42acafe-96fc-49db-9e8c-9310b860f328}; !- Outlet Port
 
 OS:Node,
-  {de9fdf63-79b0-4299-a793-3ae26ecfbbd4}, !- Handle
+  {6a86a71f-3bec-4f57-8f56-986ab7ccb514}, !- Handle
   Node 3,                                 !- Name
-  {579264b8-4b15-43ae-b17c-0990d3a55c5c}, !- Inlet Port
-  {d8057d6d-846d-403c-9de2-0a0f0e2ffff9}; !- Outlet Port
+  {a56aac74-59be-4764-bf86-388305c601f7}, !- Inlet Port
+  {35cd4bc1-52a9-4012-af92-b4202aa16f0e}; !- Outlet Port
 
 OS:Connection,
-  {2587b91e-f127-498b-b371-02ceea0e09b9}, !- Handle
-  {535cc3d2-d9f9-4ac9-a2f5-2e15bd092560}, !- Source Object
+  {edbbd1de-6a0e-40a1-b89d-32dc5be479d3}, !- Handle
+  {12e1f922-33dd-47a6-a8ac-8de2cb5ef593}, !- Source Object
   9,                                      !- Outlet Port
-  {d8d0c401-cbed-4187-a067-7b62d07f817b}, !- Target Object
+  {4cd6fa0c-aaf0-4714-b036-271cc767b1ed}, !- Target Object
   2;                                      !- Inlet Port
 
 OS:Connection,
-  {d8057d6d-846d-403c-9de2-0a0f0e2ffff9}, !- Handle
-  {de9fdf63-79b0-4299-a793-3ae26ecfbbd4}, !- Source Object
+  {35cd4bc1-52a9-4012-af92-b4202aa16f0e}, !- Handle
+  {6a86a71f-3bec-4f57-8f56-986ab7ccb514}, !- Source Object
   3,                                      !- Outlet Port
-  {535cc3d2-d9f9-4ac9-a2f5-2e15bd092560}, !- Target Object
+  {12e1f922-33dd-47a6-a8ac-8de2cb5ef593}, !- Target Object
   12;                                     !- Inlet Port
 
 OS:Node,
-  {3f183323-a4b5-4e25-a5f4-920d7e3752c3}, !- Handle
+  {f82520a4-cf7e-4055-9009-48d18d7b6db4}, !- Handle
   Node 4,                                 !- Name
-  {350c0621-959e-4b71-8f79-cbdcd67854fd}, !- Inlet Port
-  {ec5facc7-69a8-4471-8859-26a2853480b3}; !- Outlet Port
+  {7a866c83-7b26-4b40-a261-0e4edae5d42b}, !- Inlet Port
+  {1b9aab85-ddd9-40c0-b62e-17b86ead68ff}; !- Outlet Port
 
 OS:Node,
-  {a0d3f778-9ebd-41e6-9be5-9b467c1d3c7b}, !- Handle
+  {3f085993-0909-42b9-ad9f-edc7096b8b8b}, !- Handle
   Node 5,                                 !- Name
-  {a0ea0767-b195-4124-92c2-fb7736bf1629}, !- Inlet Port
-  {d7b3b043-77ad-4adf-a66e-2ea71225ddf4}; !- Outlet Port
+  {d5edc4ce-3ee2-4653-bc6b-745a8ebdd0f2}, !- Inlet Port
+  {a213079f-6ca4-4a9f-ab6f-ad56d2c6dacf}; !- Outlet Port
 
 OS:Node,
-  {1cc41b14-e365-4bca-a91b-d193d68ab83a}, !- Handle
+  {f6a87b98-e4fa-40d4-b534-52effe033cfa}, !- Handle
   Node 6,                                 !- Name
-  {77b70b86-f06e-40ff-898f-2998f34434e2}, !- Inlet Port
-  {8b185da1-d9c5-452a-b421-00b71a30faa0}; !- Outlet Port
+  {df7fd2a0-40e1-4dd3-a2d6-1fd97316ca45}, !- Inlet Port
+  {7031808d-7adb-4cb1-a83b-e7ae23ac3816}; !- Outlet Port
 
 OS:Connection,
-  {350c0621-959e-4b71-8f79-cbdcd67854fd}, !- Handle
-  {535cc3d2-d9f9-4ac9-a2f5-2e15bd092560}, !- Source Object
+  {7a866c83-7b26-4b40-a261-0e4edae5d42b}, !- Handle
+  {12e1f922-33dd-47a6-a8ac-8de2cb5ef593}, !- Source Object
   11,                                     !- Outlet Port
-  {3f183323-a4b5-4e25-a5f4-920d7e3752c3}, !- Target Object
+  {f82520a4-cf7e-4055-9009-48d18d7b6db4}, !- Target Object
   2;                                      !- Inlet Port
 
 OS:Connection,
-  {d7b3b043-77ad-4adf-a66e-2ea71225ddf4}, !- Handle
-  {a0d3f778-9ebd-41e6-9be5-9b467c1d3c7b}, !- Source Object
+  {a213079f-6ca4-4a9f-ab6f-ad56d2c6dacf}, !- Handle
+  {3f085993-0909-42b9-ad9f-edc7096b8b8b}, !- Source Object
   3,                                      !- Outlet Port
-  {535cc3d2-d9f9-4ac9-a2f5-2e15bd092560}, !- Target Object
+  {12e1f922-33dd-47a6-a8ac-8de2cb5ef593}, !- Target Object
   10;                                     !- Inlet Port
 
 OS:AirLoopHVAC:ZoneSplitter,
-  {c293b32a-792b-4e7d-89a9-83e1230e476e}, !- Handle
+  {e7db4bff-676c-4335-963c-97113a1345a5}, !- Handle
   Air Loop HVAC Zone Splitter 1,          !- Name
-  {ec5facc7-69a8-4471-8859-26a2853480b3}, !- Inlet Node Name
-  {af7fcd70-c9e8-481f-ad34-4530f3408538}; !- Outlet Node Name 1
+  {1b9aab85-ddd9-40c0-b62e-17b86ead68ff}, !- Inlet Node Name
+  {b4336839-202a-440f-9c10-4fecfc040efd}; !- Outlet Node Name 1
 
 OS:AirLoopHVAC:ZoneMixer,
-  {70324a58-e03e-4815-a03d-346016629264}, !- Handle
+  {6c06c80c-6be3-4654-8a98-36c22462ebfb}, !- Handle
   Air Loop HVAC Zone Mixer 1,             !- Name
-  {a0ea0767-b195-4124-92c2-fb7736bf1629}, !- Outlet Node Name
-  {8b185da1-d9c5-452a-b421-00b71a30faa0}; !- Inlet Node Name 1
+  {d5edc4ce-3ee2-4653-bc6b-745a8ebdd0f2}, !- Outlet Node Name
+  {f613378c-5b04-445f-aa38-05ffd5dc8474}; !- Inlet Node Name 1
 
 OS:Connection,
-  {ec5facc7-69a8-4471-8859-26a2853480b3}, !- Handle
-  {3f183323-a4b5-4e25-a5f4-920d7e3752c3}, !- Source Object
+  {1b9aab85-ddd9-40c0-b62e-17b86ead68ff}, !- Handle
+  {f82520a4-cf7e-4055-9009-48d18d7b6db4}, !- Source Object
   3,                                      !- Outlet Port
-  {c293b32a-792b-4e7d-89a9-83e1230e476e}, !- Target Object
+  {e7db4bff-676c-4335-963c-97113a1345a5}, !- Target Object
   2;                                      !- Inlet Port
 
 OS:Connection,
-  {8b185da1-d9c5-452a-b421-00b71a30faa0}, !- Handle
-  {1cc41b14-e365-4bca-a91b-d193d68ab83a}, !- Source Object
-  3,                                      !- Outlet Port
-  {70324a58-e03e-4815-a03d-346016629264}, !- Target Object
-  3;                                      !- Inlet Port
-
-OS:Connection,
-  {a0ea0767-b195-4124-92c2-fb7736bf1629}, !- Handle
-  {70324a58-e03e-4815-a03d-346016629264}, !- Source Object
+  {d5edc4ce-3ee2-4653-bc6b-745a8ebdd0f2}, !- Handle
+  {6c06c80c-6be3-4654-8a98-36c22462ebfb}, !- Source Object
   2,                                      !- Outlet Port
-  {a0d3f778-9ebd-41e6-9be5-9b467c1d3c7b}, !- Target Object
+  {3f085993-0909-42b9-ad9f-edc7096b8b8b}, !- Target Object
   2;                                      !- Inlet Port
 
 OS:Sizing:System,
-  {404ff31a-49f3-4932-b7fb-ace522827e25}, !- Handle
-  {535cc3d2-d9f9-4ac9-a2f5-2e15bd092560}, !- AirLoop Name
-  ,                                       !- Type of Load to Size On
-  ,                                       !- Design Outdoor Air Flow Rate {m3/s}
-  0.3,                                    !- Central Heating Maximum System Air Flow Ratio
+  {708817f9-4d51-45bd-9f09-07fc0c002179}, !- Handle
+  {12e1f922-33dd-47a6-a8ac-8de2cb5ef593}, !- AirLoop Name
+  Sensible,                               !- Type of Load to Size On
+  Autosize,                               !- Design Outdoor Air Flow Rate {m3/s}
+  1,                                      !- Central Heating Maximum System Air Flow Ratio
   7,                                      !- Preheat Design Temperature {C}
   0.008,                                  !- Preheat Design Humidity Ratio {kg-H2O/kg-Air}
   12.8,                                   !- Precool Design Temperature {C}
   0.008,                                  !- Precool Design Humidity Ratio {kg-H2O/kg-Air}
   12.8,                                   !- Central Cooling Design Supply Air Temperature {C}
-  12.8,                                   !- Central Heating Design Supply Air Temperature {C}
-  ,                                       !- Sizing Option
-  Yes,                                    !- 100% Outdoor Air in Cooling
-  Yes,                                    !- 100% Outdoor Air in Heating
+  40,                                     !- Central Heating Design Supply Air Temperature {C}
+  NonCoincident,                          !- Sizing Option
+  No,                                     !- 100% Outdoor Air in Cooling
+  No,                                     !- 100% Outdoor Air in Heating
   0.0085,                                 !- Central Cooling Design Supply Air Humidity Ratio {kg-H2O/kg-Air}
-  ,                                       !- Central Heating Design Supply Air Humidity Ratio {kg-H2O/kg-Air}
-  ,                                       !- Cooling Design Air Flow Method
-  ,                                       !- Cooling Design Air Flow Rate {m3/s}
-  ,                                       !- Heating Design Air Flow Method
-  ,                                       !- Heating Design Air Flow Rate {m3/s}
-  ,                                       !- System Outdoor Air Method
+  0.008,                                  !- Central Heating Design Supply Air Humidity Ratio {kg-H2O/kg-Air}
+  DesignDay,                              !- Cooling Design Air Flow Method
+  0,                                      !- Cooling Design Air Flow Rate {m3/s}
+  DesignDay,                              !- Heating Design Air Flow Method
+  0,                                      !- Heating Design Air Flow Rate {m3/s}
+  ZoneSum,                                !- System Outdoor Air Method
   1,                                      !- Zone Maximum Outdoor Air Fraction {dimensionless}
   0.0099676501,                           !- Cooling Supply Air Flow Rate Per Floor Area {m3/s-m2}
   1,                                      !- Cooling Fraction of Autosized Cooling Supply Air Flow Rate
@@ -2524,83 +2642,137 @@ OS:Sizing:System,
   autosize;                               !- Occupant Diversity
 
 OS:AvailabilityManagerAssignmentList,
-  {42c53655-aec0-4f0f-b018-9ad3f19d25a7}, !- Handle
+  {3617feb2-f897-4f2b-933d-5303db192769}, !- Handle
   Air Loop HVAC 1 AvailabilityManagerAssignmentList; !- Name
 
-OS:Fan:VariableVolume,
-  {0b7a8990-b907-4b53-a82e-3c32bb551b18}, !- Handle
-  Fan Variable Volume 1,                  !- Name
+OS:Fan:ConstantVolume,
+  {0bbb0946-e5e3-4a55-a791-9d3ff842ab31}, !- Handle
+  Fan Constant Volume 1,                  !- Name
   {917cf037-e176-4200-9859-07d460793534}, !- Availability Schedule Name
-  0.6045,                                 !- Fan Total Efficiency
+  ,                                       !- Fan Total Efficiency
   500,                                    !- Pressure Rise {Pa}
-  Autosize,                               !- Maximum Flow Rate {m3/s}
-  FixedFlowRate,                          !- Fan Power Minimum Flow Rate Input Method
-  0,                                      !- Fan Power Minimum Flow Fraction
-  0,                                      !- Fan Power Minimum Air Flow Rate {m3/s}
-  0.93,                                   !- Motor Efficiency
-  1,                                      !- Motor In Airstream Fraction
-  0.040759894,                            !- Fan Power Coefficient 1
-  0.08804497,                             !- Fan Power Coefficient 2
-  -0.07292612,                            !- Fan Power Coefficient 3
-  0.943739823,                            !- Fan Power Coefficient 4
-  0,                                      !- Fan Power Coefficient 5
-  {37220bb7-f3ea-43b9-a0bb-cfcd9d297863}, !- Air Inlet Node Name
-  {579264b8-4b15-43ae-b17c-0990d3a55c5c}, !- Air Outlet Node Name
+  AutoSize,                               !- Maximum Flow Rate {m3/s}
+  ,                                       !- Motor Efficiency
+  ,                                       !- Motor In Airstream Fraction
+  {6b374b6f-cf10-41d6-93e8-65de31311c49}, !- Air Inlet Node Name
+  {a56aac74-59be-4764-bf86-388305c601f7}, !- Air Outlet Node Name
   ;                                       !- End-Use Subcategory
 
-OS:Coil:Heating:Water,
-  {fae587e1-1e7a-4135-87f2-658fb4de85e5}, !- Handle
-  Coil Heating Water 1,                   !- Name
+OS:Coil:Heating:Gas,
+  {8033f342-17f5-4e71-b18b-9fcdfb76adf5}, !- Handle
+  Coil Heating Gas 1,                     !- Name
   {917cf037-e176-4200-9859-07d460793534}, !- Availability Schedule Name
-  ,                                       !- U-Factor Times Area Value {W/K}
-  ,                                       !- Maximum Water Flow Rate {m3/s}
-  {a386f4a6-9276-41aa-b486-4edf94806911}, !- Water Inlet Node Name
-  {bd711752-29de-45cb-ab50-ed1bbe538fab}, !- Water Outlet Node Name
-  {239879f1-1f94-4685-8f80-c65232182deb}, !- Air Inlet Node Name
-  {304ce496-aeff-4d66-bd22-25dba237c33b}, !- Air Outlet Node Name
-  ,                                       !- Performance Input Method
-  ,                                       !- Rated Capacity {W}
-  ,                                       !- Rated Inlet Water Temperature {C}
-  ,                                       !- Rated Inlet Air Temperature {C}
-  ,                                       !- Rated Outlet Water Temperature {C}
-  ,                                       !- Rated Outlet Air Temperature {C}
-  ;                                       !- Rated Ratio for Air and Water Convection
+  0.8,                                    !- Gas Burner Efficiency
+  AutoSize,                               !- Nominal Capacity {W}
+  {63b6ee00-4087-4fd6-8c55-dcd2d8077566}, !- Air Inlet Node Name
+  {31b55639-9444-4a61-9c76-47cdd8daf500}, !- Air Outlet Node Name
+  ,                                       !- Temperature Setpoint Node Name
+  0,                                      !- On Cycle Parasitic Electric Load {W}
+  ,                                       !- Part Load Fraction Correlation Curve Name
+  0,                                      !- Off Cycle Parasitic Gas Load {W}
+  NaturalGas;                             !- Fuel Type
 
-OS:Coil:Cooling:Water,
-  {26c4e592-41d3-479d-82ac-08499a41c7aa}, !- Handle
-  Coil Cooling Water 1,                   !- Name
+OS:Coil:Cooling:DX:SingleSpeed,
+  {36a15175-9c40-4255-b74b-9758c8c7ebf9}, !- Handle
+  Coil Cooling DX Single Speed 1,         !- Name
   {917cf037-e176-4200-9859-07d460793534}, !- Availability Schedule Name
-  ,                                       !- Design Water Flow Rate {m3/s}
-  ,                                       !- Design Air Flow Rate {m3/s}
-  ,                                       !- Design Inlet Water Temperature {C}
-  ,                                       !- Design Inlet Air Temperature {C}
-  ,                                       !- Design Outlet Air Temperature {C}
-  ,                                       !- Design Inlet Air Humidity Ratio {kg-H2O/kg-air}
-  ,                                       !- Design Outlet Air Humidity Ratio {kg-H2O/kg-air}
-  {a742a8f2-92b5-4f34-bb59-f910b1f94d86}, !- Water Inlet Node Name
-  {71fffa9a-fe06-44c7-abb2-7c5a26efad13}, !- Water Outlet Node Name
-  {bc081acd-1545-48e1-ade1-c1293f8fb217}, !- Air Inlet Node Name
-  {72ee1b8c-23a7-428a-af66-255fa16e678f}, !- Air Outlet Node Name
-  ,                                       !- Type of Analysis
-  ;                                       !- Heat Exchanger Configuration
+  autosize,                               !- Rated Total Cooling Capacity {W}
+  autosize,                               !- Rated Sensible Heat Ratio
+  3,                                      !- Rated COP {W/W}
+  autosize,                               !- Rated Air Flow Rate {m3/s}
+  773.3,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
+  934.4,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
+  {79fabf81-f736-47e2-a482-3c13d0b4bedf}, !- Air Inlet Node Name
+  {01c19ea7-63d6-4831-a091-ba07bd793a0f}, !- Air Outlet Node Name
+  {f9183274-b910-4c0d-8ff6-db43a05f896d}, !- Total Cooling Capacity Function of Temperature Curve Name
+  {f460d57a-f6bd-40eb-befb-a9f63bbf7335}, !- Total Cooling Capacity Function of Flow Fraction Curve Name
+  {9a3031db-7ef6-4c47-a093-158adb690885}, !- Energy Input Ratio Function of Temperature Curve Name
+  {f1d71842-785f-46c3-8d9e-e8e7571f5603}, !- Energy Input Ratio Function of Flow Fraction Curve Name
+  {bde58c9e-06a3-427e-ac7e-08ba2ab0775a}, !- Part Load Fraction Correlation Curve Name
+  -25,                                    !- Minimum Outdoor Dry-Bulb Temperature for Compressor Operation {C}
+  0,                                      !- Nominal Time for Condensate Removal to Begin {s}
+  0,                                      !- Ratio of Initial Moisture Evaporation Rate and Steady State Latent Capacity {dimensionless}
+  0,                                      !- Maximum Cycling Rate {cycles/hr}
+  0,                                      !- Latent Capacity Time Constant {s}
+  ,                                       !- Condenser Air Inlet Node Name
+  AirCooled,                              !- Condenser Type
+  0.9,                                    !- Evaporative Condenser Effectiveness {dimensionless}
+  autosize,                               !- Evaporative Condenser Air Flow Rate {m3/s}
+  autosize,                               !- Evaporative Condenser Pump Rated Power Consumption {W}
+  0,                                      !- Crankcase Heater Capacity {W}
+  ,                                       !- Crankcase Heater Capacity Function of Temperature Curve Name
+  10,                                     !- Maximum Outdoor Dry-Bulb Temperature for Crankcase Heater Operation {C}
+  ,                                       !- Supply Water Storage Tank Name
+  ,                                       !- Condensate Collection Water Storage Tank Name
+  0,                                      !- Basin Heater Capacity {W/K}
+  2;                                      !- Basin Heater Setpoint Temperature {C}
 
-OS:SetpointManager:Scheduled,
-  {3b7cf4fa-a178-400c-b4cd-b247cfbfcb55}, !- Handle
-  Setpoint Manager Scheduled 1,           !- Name
-  Temperature,                            !- Control Variable
-  {aab3cb94-4230-411e-b853-67f6b42bf1e7}, !- Schedule Name
-  {de9fdf63-79b0-4299-a793-3ae26ecfbbd4}; !- Setpoint Node or NodeList Name
+OS:Curve:Biquadratic,
+  {f9183274-b910-4c0d-8ff6-db43a05f896d}, !- Handle
+  Curve Biquadratic 1,                    !- Name
+  0.942587793,                            !- Coefficient1 Constant
+  0.009543347,                            !- Coefficient2 x
+  0.00068377,                             !- Coefficient3 x**2
+  -0.011042676,                           !- Coefficient4 y
+  5.249e-06,                              !- Coefficient5 y**2
+  -9.72e-06,                              !- Coefficient6 x*y
+  17,                                     !- Minimum Value of x
+  22,                                     !- Maximum Value of x
+  13,                                     !- Minimum Value of y
+  46;                                     !- Maximum Value of y
 
-OS:ScheduleTypeLimits,
-  {42d7c1b4-2a8c-43ba-8457-95209a4f1f56}, !- Handle
-  Temperature,                            !- Name
-  ,                                       !- Lower Limit Value
-  ,                                       !- Upper Limit Value
-  Continuous,                             !- Numeric Type
-  Temperature;                            !- Unit Type
+OS:Curve:Quadratic,
+  {f460d57a-f6bd-40eb-befb-a9f63bbf7335}, !- Handle
+  Curve Quadratic 1,                      !- Name
+  0.8,                                    !- Coefficient1 Constant
+  0.2,                                    !- Coefficient2 x
+  0,                                      !- Coefficient3 x**2
+  0.5,                                    !- Minimum Value of x
+  1.5;                                    !- Maximum Value of x
+
+OS:Curve:Biquadratic,
+  {9a3031db-7ef6-4c47-a093-158adb690885}, !- Handle
+  Curve Biquadratic 2,                    !- Name
+  0.342414409,                            !- Coefficient1 Constant
+  0.034885008,                            !- Coefficient2 x
+  -0.0006237,                             !- Coefficient3 x**2
+  0.004977216,                            !- Coefficient4 y
+  0.000437951,                            !- Coefficient5 y**2
+  -0.000728028,                           !- Coefficient6 x*y
+  17,                                     !- Minimum Value of x
+  22,                                     !- Maximum Value of x
+  13,                                     !- Minimum Value of y
+  46;                                     !- Maximum Value of y
+
+OS:Curve:Quadratic,
+  {f1d71842-785f-46c3-8d9e-e8e7571f5603}, !- Handle
+  Curve Quadratic 2,                      !- Name
+  1.1552,                                 !- Coefficient1 Constant
+  -0.1808,                                !- Coefficient2 x
+  0.0256,                                 !- Coefficient3 x**2
+  0.5,                                    !- Minimum Value of x
+  1.5;                                    !- Maximum Value of x
+
+OS:Curve:Quadratic,
+  {bde58c9e-06a3-427e-ac7e-08ba2ab0775a}, !- Handle
+  Curve Quadratic 3,                      !- Name
+  0.85,                                   !- Coefficient1 Constant
+  0.15,                                   !- Coefficient2 x
+  0,                                      !- Coefficient3 x**2
+  0,                                      !- Minimum Value of x
+  1;                                      !- Maximum Value of x
+
+OS:SetpointManager:SingleZone:Reheat,
+  {7f9ecffe-8947-40ef-bfff-17bbdc266791}, !- Handle
+  Setpoint Manager Single Zone Reheat 1,  !- Name
+  12,                                     !- Minimum Supply Air Temperature {C}
+  15,                                     !- Maximum Supply Air Temperature {C}
+  {91d00148-8637-4704-a339-bf1532246fa9}, !- Control Zone Name
+  {6a86a71f-3bec-4f57-8f56-986ab7ccb514}, !- Setpoint Node or NodeList Name
+  Temperature;                            !- Control Variable
 
 OS:Controller:OutdoorAir,
-  {b3b12c44-a620-4e38-98d8-1f7bff6c9eda}, !- Handle
+  {a5229c3d-47d9-434d-ae53-294175a1318c}, !- Handle
   Controller Outdoor Air 1,               !- Name
   ,                                       !- Relief Air Outlet Node Name
   ,                                       !- Return Air Node Name
@@ -2620,7 +2792,7 @@ OS:Controller:OutdoorAir,
   ,                                       !- Minimum Outdoor Air Schedule Name
   ,                                       !- Minimum Fraction of Outdoor Air Schedule Name
   ,                                       !- Maximum Fraction of Outdoor Air Schedule Name
-  {3337bbfb-5c78-4cfb-9ab7-85d41ca02d1f}, !- Controller Mechanical Ventilation
+  {46f1e289-c676-4b05-bfb4-f8c7711de6b8}, !- Controller Mechanical Ventilation
   ,                                       !- Time of Day Economizer Control Schedule Name
   No,                                     !- High Humidity Control
   ,                                       !- Humidistat Control Zone Name
@@ -2630,1815 +2802,416 @@ OS:Controller:OutdoorAir,
   InterlockedWithMechanicalCooling;       !- Economizer Operation Staging
 
 OS:Controller:MechanicalVentilation,
-  {3337bbfb-5c78-4cfb-9ab7-85d41ca02d1f}, !- Handle
+  {46f1e289-c676-4b05-bfb4-f8c7711de6b8}, !- Handle
   Controller Mechanical Ventilation 1,    !- Name
   {917cf037-e176-4200-9859-07d460793534}, !- Availability Schedule
   ,                                       !- Demand Controlled Ventilation
   ;                                       !- System Outdoor Air Method
 
 OS:AirLoopHVAC:OutdoorAirSystem,
-  {b684b7e5-6aee-4e22-807d-4381eb54efeb}, !- Handle
+  {34f25639-3213-4d2e-882a-622a49ed7afc}, !- Handle
   Air Loop HVAC Outdoor Air System 1,     !- Name
-  {b3b12c44-a620-4e38-98d8-1f7bff6c9eda}, !- Controller Name
+  {a5229c3d-47d9-434d-ae53-294175a1318c}, !- Controller Name
   ,                                       !- Outdoor Air Equipment List Name
   ,                                       !- Availability Manager List Name
-  {15db8e36-0a29-45f4-b043-9603ffa8f2e5}, !- Mixed Air Node Name
-  {098dfd65-2146-4976-8daf-d31861c3ea99}, !- Outdoor Air Stream Node Name
-  {cad5dd65-67a7-428a-a8a8-e8d656be6ced}, !- Relief Air Stream Node Name
-  {5656207b-d97e-451e-b75e-4adf2694ad28}; !- Return Air Stream Node Name
+  {6c6b373c-37f3-47f0-a170-d670eeae9571}, !- Mixed Air Node Name
+  {fc941f34-3d30-423a-9771-2444d5a15735}, !- Outdoor Air Stream Node Name
+  {20b2416e-9934-4b86-a8c6-7f8c3701d0dc}, !- Relief Air Stream Node Name
+  {b42acafe-96fc-49db-9e8c-9310b860f328}; !- Return Air Stream Node Name
 
 OS:Node,
-  {f39dc7c6-3e7e-4887-82ea-0ba840ce62a7}, !- Handle
+  {fd811516-768a-4a51-a178-1c55fcb6c274}, !- Handle
   Outboard OA Node,                       !- Name
   ,                                       !- Inlet Port
-  {098dfd65-2146-4976-8daf-d31861c3ea99}; !- Outlet Port
+  {fc941f34-3d30-423a-9771-2444d5a15735}; !- Outlet Port
 
 OS:Connection,
-  {098dfd65-2146-4976-8daf-d31861c3ea99}, !- Handle
-  {f39dc7c6-3e7e-4887-82ea-0ba840ce62a7}, !- Source Object
+  {fc941f34-3d30-423a-9771-2444d5a15735}, !- Handle
+  {fd811516-768a-4a51-a178-1c55fcb6c274}, !- Source Object
   3,                                      !- Outlet Port
-  {b684b7e5-6aee-4e22-807d-4381eb54efeb}, !- Target Object
+  {34f25639-3213-4d2e-882a-622a49ed7afc}, !- Target Object
   6;                                      !- Inlet Port
 
 OS:Node,
-  {91acb86d-1d29-47ee-be72-0bdbf1706d8b}, !- Handle
+  {fe378201-a6bc-4f39-9acf-2e90847fb2b3}, !- Handle
   Relief Node,                            !- Name
-  {cad5dd65-67a7-428a-a8a8-e8d656be6ced}, !- Inlet Port
+  {20b2416e-9934-4b86-a8c6-7f8c3701d0dc}, !- Inlet Port
   ;                                       !- Outlet Port
 
 OS:Connection,
-  {cad5dd65-67a7-428a-a8a8-e8d656be6ced}, !- Handle
-  {b684b7e5-6aee-4e22-807d-4381eb54efeb}, !- Source Object
+  {20b2416e-9934-4b86-a8c6-7f8c3701d0dc}, !- Handle
+  {34f25639-3213-4d2e-882a-622a49ed7afc}, !- Source Object
   7,                                      !- Outlet Port
-  {91acb86d-1d29-47ee-be72-0bdbf1706d8b}, !- Target Object
+  {fe378201-a6bc-4f39-9acf-2e90847fb2b3}, !- Target Object
   2;                                      !- Inlet Port
 
 OS:Connection,
-  {5656207b-d97e-451e-b75e-4adf2694ad28}, !- Handle
-  {d8d0c401-cbed-4187-a067-7b62d07f817b}, !- Source Object
+  {b42acafe-96fc-49db-9e8c-9310b860f328}, !- Handle
+  {4cd6fa0c-aaf0-4714-b036-271cc767b1ed}, !- Source Object
   3,                                      !- Outlet Port
-  {b684b7e5-6aee-4e22-807d-4381eb54efeb}, !- Target Object
+  {34f25639-3213-4d2e-882a-622a49ed7afc}, !- Target Object
   8;                                      !- Inlet Port
 
 OS:Node,
-  {9832c47e-a257-4e27-8131-870b9fc706b6}, !- Handle
+  {83cd050c-182e-4a37-8a56-c7eb8f448048}, !- Handle
   Node 7,                                 !- Name
-  {15db8e36-0a29-45f4-b043-9603ffa8f2e5}, !- Inlet Port
-  {bc081acd-1545-48e1-ade1-c1293f8fb217}; !- Outlet Port
+  {6c6b373c-37f3-47f0-a170-d670eeae9571}, !- Inlet Port
+  {79fabf81-f736-47e2-a482-3c13d0b4bedf}; !- Outlet Port
 
 OS:Connection,
-  {15db8e36-0a29-45f4-b043-9603ffa8f2e5}, !- Handle
-  {b684b7e5-6aee-4e22-807d-4381eb54efeb}, !- Source Object
+  {6c6b373c-37f3-47f0-a170-d670eeae9571}, !- Handle
+  {34f25639-3213-4d2e-882a-622a49ed7afc}, !- Source Object
   5,                                      !- Outlet Port
-  {9832c47e-a257-4e27-8131-870b9fc706b6}, !- Target Object
+  {83cd050c-182e-4a37-8a56-c7eb8f448048}, !- Target Object
   2;                                      !- Inlet Port
 
 OS:Connection,
-  {bc081acd-1545-48e1-ade1-c1293f8fb217}, !- Handle
-  {9832c47e-a257-4e27-8131-870b9fc706b6}, !- Source Object
+  {79fabf81-f736-47e2-a482-3c13d0b4bedf}, !- Handle
+  {83cd050c-182e-4a37-8a56-c7eb8f448048}, !- Source Object
   3,                                      !- Outlet Port
-  {26c4e592-41d3-479d-82ac-08499a41c7aa}, !- Target Object
-  12;                                     !- Inlet Port
+  {36a15175-9c40-4255-b74b-9758c8c7ebf9}, !- Target Object
+  9;                                      !- Inlet Port
 
 OS:Node,
-  {f6b876b3-9bd6-466d-843e-b84228e7aa24}, !- Handle
+  {82877c04-e8d8-43e4-856f-b484bc016369}, !- Handle
   Node 8,                                 !- Name
-  {72ee1b8c-23a7-428a-af66-255fa16e678f}, !- Inlet Port
-  {239879f1-1f94-4685-8f80-c65232182deb}; !- Outlet Port
+  {01c19ea7-63d6-4831-a091-ba07bd793a0f}, !- Inlet Port
+  {63b6ee00-4087-4fd6-8c55-dcd2d8077566}; !- Outlet Port
 
 OS:Connection,
-  {72ee1b8c-23a7-428a-af66-255fa16e678f}, !- Handle
-  {26c4e592-41d3-479d-82ac-08499a41c7aa}, !- Source Object
-  13,                                     !- Outlet Port
-  {f6b876b3-9bd6-466d-843e-b84228e7aa24}, !- Target Object
+  {01c19ea7-63d6-4831-a091-ba07bd793a0f}, !- Handle
+  {36a15175-9c40-4255-b74b-9758c8c7ebf9}, !- Source Object
+  10,                                     !- Outlet Port
+  {82877c04-e8d8-43e4-856f-b484bc016369}, !- Target Object
   2;                                      !- Inlet Port
 
 OS:Connection,
-  {239879f1-1f94-4685-8f80-c65232182deb}, !- Handle
-  {f6b876b3-9bd6-466d-843e-b84228e7aa24}, !- Source Object
+  {63b6ee00-4087-4fd6-8c55-dcd2d8077566}, !- Handle
+  {82877c04-e8d8-43e4-856f-b484bc016369}, !- Source Object
   3,                                      !- Outlet Port
-  {fae587e1-1e7a-4135-87f2-658fb4de85e5}, !- Target Object
-  7;                                      !- Inlet Port
+  {8033f342-17f5-4e71-b18b-9fcdfb76adf5}, !- Target Object
+  5;                                      !- Inlet Port
 
 OS:Node,
-  {ec93ff02-fe1f-4b71-91b6-13d662c90b73}, !- Handle
+  {aeeba767-99ff-4c1d-901c-7606790d1618}, !- Handle
   Node 9,                                 !- Name
-  {304ce496-aeff-4d66-bd22-25dba237c33b}, !- Inlet Port
-  {37220bb7-f3ea-43b9-a0bb-cfcd9d297863}; !- Outlet Port
+  {31b55639-9444-4a61-9c76-47cdd8daf500}, !- Inlet Port
+  {6b374b6f-cf10-41d6-93e8-65de31311c49}; !- Outlet Port
 
 OS:Connection,
-  {304ce496-aeff-4d66-bd22-25dba237c33b}, !- Handle
-  {fae587e1-1e7a-4135-87f2-658fb4de85e5}, !- Source Object
-  8,                                      !- Outlet Port
-  {ec93ff02-fe1f-4b71-91b6-13d662c90b73}, !- Target Object
+  {31b55639-9444-4a61-9c76-47cdd8daf500}, !- Handle
+  {8033f342-17f5-4e71-b18b-9fcdfb76adf5}, !- Source Object
+  6,                                      !- Outlet Port
+  {aeeba767-99ff-4c1d-901c-7606790d1618}, !- Target Object
   2;                                      !- Inlet Port
 
 OS:Connection,
-  {37220bb7-f3ea-43b9-a0bb-cfcd9d297863}, !- Handle
-  {ec93ff02-fe1f-4b71-91b6-13d662c90b73}, !- Source Object
+  {6b374b6f-cf10-41d6-93e8-65de31311c49}, !- Handle
+  {aeeba767-99ff-4c1d-901c-7606790d1618}, !- Source Object
   3,                                      !- Outlet Port
-  {0b7a8990-b907-4b53-a82e-3c32bb551b18}, !- Target Object
-  16;                                     !- Inlet Port
+  {0bbb0946-e5e3-4a55-a791-9d3ff842ab31}, !- Target Object
+  8;                                      !- Inlet Port
 
 OS:Connection,
-  {579264b8-4b15-43ae-b17c-0990d3a55c5c}, !- Handle
-  {0b7a8990-b907-4b53-a82e-3c32bb551b18}, !- Source Object
-  17,                                     !- Outlet Port
-  {de9fdf63-79b0-4299-a793-3ae26ecfbbd4}, !- Target Object
+  {a56aac74-59be-4764-bf86-388305c601f7}, !- Handle
+  {0bbb0946-e5e3-4a55-a791-9d3ff842ab31}, !- Source Object
+  9,                                      !- Outlet Port
+  {6a86a71f-3bec-4f57-8f56-986ab7ccb514}, !- Target Object
   2;                                      !- Inlet Port
 
-OS:PlantLoop,
-  {82544fd5-6955-4a6d-9afd-82463e5e41ec}, !- Handle
-  Hot Water Loop,                         !- Name
-  Water,                                  !- Fluid Type
-  0,                                      !- Glycol Concentration
-  ,                                       !- User Defined Fluid Type
-  ,                                       !- Plant Equipment Operation Heating Load
-  ,                                       !- Plant Equipment Operation Cooling Load
-  ,                                       !- Primary Plant Equipment Operation Scheme
-  {964d7b38-d96b-4d18-8cab-fc94fb67ff81}, !- Loop Temperature Setpoint Node Name
-  ,                                       !- Maximum Loop Temperature {C}
-  ,                                       !- Minimum Loop Temperature {C}
-  ,                                       !- Maximum Loop Flow Rate {m3/s}
-  ,                                       !- Minimum Loop Flow Rate {m3/s}
-  Autocalculate,                          !- Plant Loop Volume {m3}
-  {079a753d-fa88-49e4-a96a-316aadaea424}, !- Plant Side Inlet Node Name
-  {b70b1468-33ab-4307-924a-5cb90581c421}, !- Plant Side Outlet Node Name
-  ,                                       !- Plant Side Branch List Name
-  {4cc1564f-2b5c-4fe1-bdbb-8d86930c9689}, !- Demand Side Inlet Node Name
-  {f66f8c91-e4bf-4fa4-a1b6-312e71c1060b}, !- Demand Side Outlet Node Name
-  ,                                       !- Demand Side Branch List Name
-  ,                                       !- Demand Side Connector List Name
-  Optimal,                                !- Load Distribution Scheme
-  {b57c1537-a004-435b-a4cb-846bab316cd8}, !- Availability Manager List Name
-  ,                                       !- Plant Loop Demand Calculation Scheme
-  ,                                       !- Common Pipe Simulation
-  ,                                       !- Pressure Simulation Type
-  ,                                       !- Plant Equipment Operation Heating Load Schedule
-  ,                                       !- Plant Equipment Operation Cooling Load Schedule
-  ,                                       !- Primary Plant Equipment Operation Scheme Schedule
-  ,                                       !- Component Setpoint Operation Scheme Schedule
-  {a9f059a2-23d4-431e-a460-f957ceb9a775}, !- Demand Mixer Name
-  {72cc8ea8-a833-4929-9c13-444e6faea709}, !- Demand Splitter Name
-  {8b161cba-ba57-44f7-95c8-888049679510}, !- Supply Mixer Name
-  {283b765b-0a8e-4292-8b70-2446df35b002}; !- Supply Splitter Name
+OS:AirTerminal:SingleDuct:ConstantVolume:NoReheat,
+  {fdf415fb-c0c1-4fb0-8fb6-b67457d4673e}, !- Handle
+  Air Terminal Single Duct Constant Volume No Reheat 1, !- Name
+  {917cf037-e176-4200-9859-07d460793534}, !- Availability Schedule Name
+  {caab61aa-583a-440f-a9c8-4c80e9ae6cda}, !- Air Inlet Node Name
+  {df7fd2a0-40e1-4dd3-a2d6-1fd97316ca45}, !- Air Outlet Node Name
+  AutoSize;                               !- Maximum Air Flow Rate {m3/s}
 
 OS:Node,
-  {62287315-cca9-4d49-8e50-93dfc2e913bb}, !- Handle
+  {4b33b8e7-967e-4ce7-95a0-9e35d021bc50}, !- Handle
   Node 10,                                !- Name
-  {079a753d-fa88-49e4-a96a-316aadaea424}, !- Inlet Port
-  {4c0967bb-1b53-4ac0-8b38-4f8af2c4dcb8}; !- Outlet Port
+  {b4336839-202a-440f-9c10-4fecfc040efd}, !- Inlet Port
+  {caab61aa-583a-440f-a9c8-4c80e9ae6cda}; !- Outlet Port
+
+OS:Connection,
+  {b4336839-202a-440f-9c10-4fecfc040efd}, !- Handle
+  {e7db4bff-676c-4335-963c-97113a1345a5}, !- Source Object
+  3,                                      !- Outlet Port
+  {4b33b8e7-967e-4ce7-95a0-9e35d021bc50}, !- Target Object
+  2;                                      !- Inlet Port
+
+OS:Connection,
+  {caab61aa-583a-440f-a9c8-4c80e9ae6cda}, !- Handle
+  {4b33b8e7-967e-4ce7-95a0-9e35d021bc50}, !- Source Object
+  3,                                      !- Outlet Port
+  {fdf415fb-c0c1-4fb0-8fb6-b67457d4673e}, !- Target Object
+  3;                                      !- Inlet Port
+
+OS:Connection,
+  {df7fd2a0-40e1-4dd3-a2d6-1fd97316ca45}, !- Handle
+  {fdf415fb-c0c1-4fb0-8fb6-b67457d4673e}, !- Source Object
+  4,                                      !- Outlet Port
+  {f6a87b98-e4fa-40d4-b534-52effe033cfa}, !- Target Object
+  2;                                      !- Inlet Port
 
 OS:Node,
-  {964d7b38-d96b-4d18-8cab-fc94fb67ff81}, !- Handle
+  {a43fd0dc-9397-47b3-a98a-7fb4f8b7b2a1}, !- Handle
   Node 11,                                !- Name
-  {9fa91583-d1fc-4e3a-a214-fc2116cb89f2}, !- Inlet Port
-  {b70b1468-33ab-4307-924a-5cb90581c421}; !- Outlet Port
-
-OS:Node,
-  {8219eaad-37ca-48de-9e9a-d8d107b65c30}, !- Handle
-  Node 12,                                !- Name
-  {c3442fa1-ad5c-4812-9ded-bd6dd9ebe9fc}, !- Inlet Port
-  {d04629b5-50d2-4da0-9c62-764fb32d1c37}; !- Outlet Port
-
-OS:Connector:Mixer,
-  {8b161cba-ba57-44f7-95c8-888049679510}, !- Handle
-  Connector Mixer 1,                      !- Name
-  {098c7114-576c-4ef4-9e46-776aba2768a7}, !- Outlet Branch Name
-  {035562a5-2fda-4942-8d06-0827c78c32c5}, !- Inlet Branch Name 1
-  {70253cce-a410-40ee-b0ae-ddc50fe635de}; !- Inlet Branch Name 2
-
-OS:Connector:Splitter,
-  {283b765b-0a8e-4292-8b70-2446df35b002}, !- Handle
-  Connector Splitter 1,                   !- Name
-  {72e6d29a-6b3a-4343-b86c-416807a7f672}, !- Inlet Branch Name
-  {c3442fa1-ad5c-4812-9ded-bd6dd9ebe9fc}, !- Outlet Branch Name 1
-  {b8f2ca35-ed7c-4f8f-9407-e86cffdc0cda}; !- Outlet Branch Name 2
+  {9ba8900d-9307-4b58-8e98-a56ae8cb2407}, !- Inlet Port
+  {f613378c-5b04-445f-aa38-05ffd5dc8474}; !- Outlet Port
 
 OS:Connection,
-  {079a753d-fa88-49e4-a96a-316aadaea424}, !- Handle
-  {82544fd5-6955-4a6d-9afd-82463e5e41ec}, !- Source Object
-  14,                                     !- Outlet Port
-  {62287315-cca9-4d49-8e50-93dfc2e913bb}, !- Target Object
+  {7031808d-7adb-4cb1-a83b-e7ae23ac3816}, !- Handle
+  {f6a87b98-e4fa-40d4-b534-52effe033cfa}, !- Source Object
+  3,                                      !- Outlet Port
+  {bfe8bdc8-2b4b-4fdd-8c1c-f2210708739e}, !- Target Object
   2;                                      !- Inlet Port
 
 OS:Connection,
-  {c3442fa1-ad5c-4812-9ded-bd6dd9ebe9fc}, !- Handle
-  {283b765b-0a8e-4292-8b70-2446df35b002}, !- Source Object
-  3,                                      !- Outlet Port
-  {8219eaad-37ca-48de-9e9a-d8d107b65c30}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {b70b1468-33ab-4307-924a-5cb90581c421}, !- Handle
-  {964d7b38-d96b-4d18-8cab-fc94fb67ff81}, !- Source Object
-  3,                                      !- Outlet Port
-  {82544fd5-6955-4a6d-9afd-82463e5e41ec}, !- Target Object
-  15;                                     !- Inlet Port
-
-OS:Node,
-  {75c5573d-623b-4b40-ba5f-7411f53e96fa}, !- Handle
-  Node 13,                                !- Name
-  {4cc1564f-2b5c-4fe1-bdbb-8d86930c9689}, !- Inlet Port
-  {2ab78a35-f0f8-48ad-aa8b-1e87e1aa69dc}; !- Outlet Port
-
-OS:Node,
-  {f4deb7c8-2892-4543-93b1-f4e43fb6a5c8}, !- Handle
-  Node 14,                                !- Name
-  {402e280e-7366-4a2b-af13-eaa74b4abb8a}, !- Inlet Port
-  {f66f8c91-e4bf-4fa4-a1b6-312e71c1060b}; !- Outlet Port
-
-OS:Node,
-  {df22cd02-a8c2-49a1-b397-7d2637e8e646}, !- Handle
-  Node 15,                                !- Name
-  {1f4eae59-100f-4848-a75b-5c47d01adad7}, !- Inlet Port
-  {1278e5da-b62e-48c1-bff2-4872ee571504}; !- Outlet Port
-
-OS:Connector:Mixer,
-  {a9f059a2-23d4-431e-a460-f957ceb9a775}, !- Handle
-  Connector Mixer 2,                      !- Name
-  {16372263-000c-4a15-81b4-aa7af2d2335c}, !- Outlet Branch Name
-  {ad08a645-610c-477b-93ab-1aa89a9a91ff}, !- Inlet Branch Name 1
-  {157662cc-4bd4-42c1-bd6e-68d725005bea}, !- Inlet Branch Name 2
-  {e2b33cff-44ab-4fdc-a336-a45c1a8a3f03}; !- Inlet Branch Name 3
-
-OS:Connector:Splitter,
-  {72cc8ea8-a833-4929-9c13-444e6faea709}, !- Handle
-  Connector Splitter 2,                   !- Name
-  {15f8043c-6f85-4c1b-b52c-0b9301710ef4}, !- Inlet Branch Name
-  {1f4eae59-100f-4848-a75b-5c47d01adad7}, !- Outlet Branch Name 1
-  {32f894da-1271-483b-837c-abf51355f1ea}, !- Outlet Branch Name 2
-  {0aa2c920-bb21-47f7-9ff3-81e3e77593b0}; !- Outlet Branch Name 3
-
-OS:Connection,
-  {4cc1564f-2b5c-4fe1-bdbb-8d86930c9689}, !- Handle
-  {82544fd5-6955-4a6d-9afd-82463e5e41ec}, !- Source Object
-  17,                                     !- Outlet Port
-  {75c5573d-623b-4b40-ba5f-7411f53e96fa}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {1f4eae59-100f-4848-a75b-5c47d01adad7}, !- Handle
-  {72cc8ea8-a833-4929-9c13-444e6faea709}, !- Source Object
-  3,                                      !- Outlet Port
-  {df22cd02-a8c2-49a1-b397-7d2637e8e646}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {f66f8c91-e4bf-4fa4-a1b6-312e71c1060b}, !- Handle
-  {f4deb7c8-2892-4543-93b1-f4e43fb6a5c8}, !- Source Object
-  3,                                      !- Outlet Port
-  {82544fd5-6955-4a6d-9afd-82463e5e41ec}, !- Target Object
-  18;                                     !- Inlet Port
-
-OS:Sizing:Plant,
-  {698ae836-7b0f-487a-960f-f078b8f872e8}, !- Handle
-  {82544fd5-6955-4a6d-9afd-82463e5e41ec}, !- Plant or Condenser Loop Name
-  Heating,                                !- Loop Type
-  82,                                     !- Design Loop Exit Temperature {C}
-  11,                                     !- Loop Design Temperature Difference {deltaC}
-  NonCoincident,                          !- Sizing Option
-  1,                                      !- Zone Timesteps in Averaging Window
-  None;                                   !- Coincident Sizing Factor Mode
-
-OS:AvailabilityManagerAssignmentList,
-  {b57c1537-a004-435b-a4cb-846bab316cd8}, !- Handle
-  Plant Loop 1 AvailabilityManagerAssignmentList; !- Name
-
-OS:Pump:VariableSpeed,
-  {89e720c1-b4ad-4e59-bb40-2a91cb7615ee}, !- Handle
-  Pump Variable Speed 1,                  !- Name
-  {4c0967bb-1b53-4ac0-8b38-4f8af2c4dcb8}, !- Inlet Node Name
-  {b5c91046-3331-4dcb-9880-b7ef5ae0e7b8}, !- Outlet Node Name
-  ,                                       !- Rated Flow Rate {m3/s}
-  ,                                       !- Rated Pump Head {Pa}
-  ,                                       !- Rated Power Consumption {W}
-  ,                                       !- Motor Efficiency
-  ,                                       !- Fraction of Motor Inefficiencies to Fluid Stream
-  ,                                       !- Coefficient 1 of the Part Load Performance Curve
-  ,                                       !- Coefficient 2 of the Part Load Performance Curve
-  ,                                       !- Coefficient 3 of the Part Load Performance Curve
-  ,                                       !- Coefficient 4 of the Part Load Performance Curve
-  ,                                       !- Minimum Flow Rate {m3/s}
-  Intermittent,                           !- Pump Control Type
-  ,                                       !- Pump Flow Rate Schedule Name
-  ,                                       !- Pump Curve Name
-  ,                                       !- Impeller Diameter {m}
-  ,                                       !- VFD Control Type
-  ,                                       !- Pump RPM Schedule Name
-  ,                                       !- Minimum Pressure Schedule {Pa}
-  ,                                       !- Maximum Pressure Schedule {Pa}
-  ,                                       !- Minimum RPM Schedule {rev/min}
-  ,                                       !- Maximum RPM Schedule {rev/min}
-  ,                                       !- Zone Name
-  0.5,                                    !- Skin Loss Radiative Fraction
-  PowerPerFlowPerPressure,                !- Design Power Sizing Method
-  348701.1,                               !- Design Electric Power per Unit Flow Rate {W/(m3/s)}
-  1.282051282,                            !- Design Shaft Power per Unit Flow Rate per Unit Head {W-s/m3-Pa}
-  0,                                      !- Design Minimum Flow Rate Fraction
-  General;                                !- End-Use Subcategory
-
-OS:Boiler:HotWater,
-  {c7e29c05-1a12-4d9f-8f2f-11b59a191f53}, !- Handle
-  Boiler Hot Water 1,                     !- Name
-  ,                                       !- Fuel Type
-  ,                                       !- Nominal Capacity {W}
-  ,                                       !- Nominal Thermal Efficiency
-  LeavingBoiler,                          !- Efficiency Curve Temperature Evaluation Variable
-  {5a067b79-2a91-4293-8946-0c49109e8ecf}, !- Normalized Boiler Efficiency Curve Name
-  ,                                       !- Design Water Flow Rate {m3/s}
-  ,                                       !- Minimum Part Load Ratio
-  ,                                       !- Maximum Part Load Ratio
-  ,                                       !- Optimum Part Load Ratio
-  {d04629b5-50d2-4da0-9c62-764fb32d1c37}, !- Boiler Water Inlet Node Name
-  {fce6960e-6343-4cc3-880c-164febf1a5e1}, !- Boiler Water Outlet Node Name
-  99,                                     !- Water Outlet Upper Temperature Limit {C}
-  ConstantFlow,                           !- Boiler Flow Mode
-  0,                                      !- On Cycle Parasitic Electric Load {W}
-  0,                                      !- Off Cycle Parasitic Fuel Load {W}
-  1,                                      !- Sizing Factor
-  General;                                !- End-Use Subcategory
-
-OS:Curve:Biquadratic,
-  {5a067b79-2a91-4293-8946-0c49109e8ecf}, !- Handle
-  Boiler Efficiency,                      !- Name
-  1,                                      !- Coefficient1 Constant
-  0,                                      !- Coefficient2 x
-  0,                                      !- Coefficient3 x**2
-  0,                                      !- Coefficient4 y
-  0,                                      !- Coefficient5 y**2
-  0,                                      !- Coefficient6 x*y
-  0,                                      !- Minimum Value of x
-  1,                                      !- Maximum Value of x
-  0,                                      !- Minimum Value of y
-  1,                                      !- Maximum Value of y
-  ,                                       !- Minimum Curve Output
-  ,                                       !- Maximum Curve Output
-  Dimensionless,                          !- Input Unit Type for X
-  Dimensionless,                          !- Input Unit Type for Y
-  Dimensionless;                          !- Output Unit Type
-
-OS:Node,
-  {52c41fdd-2d9a-4694-a137-ed2fe0c1e506}, !- Handle
-  Node 16,                                !- Name
-  {b5c91046-3331-4dcb-9880-b7ef5ae0e7b8}, !- Inlet Port
-  {72e6d29a-6b3a-4343-b86c-416807a7f672}; !- Outlet Port
-
-OS:Connection,
-  {4c0967bb-1b53-4ac0-8b38-4f8af2c4dcb8}, !- Handle
-  {62287315-cca9-4d49-8e50-93dfc2e913bb}, !- Source Object
-  3,                                      !- Outlet Port
-  {89e720c1-b4ad-4e59-bb40-2a91cb7615ee}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {b5c91046-3331-4dcb-9880-b7ef5ae0e7b8}, !- Handle
-  {89e720c1-b4ad-4e59-bb40-2a91cb7615ee}, !- Source Object
-  3,                                      !- Outlet Port
-  {52c41fdd-2d9a-4694-a137-ed2fe0c1e506}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {72e6d29a-6b3a-4343-b86c-416807a7f672}, !- Handle
-  {52c41fdd-2d9a-4694-a137-ed2fe0c1e506}, !- Source Object
-  3,                                      !- Outlet Port
-  {283b765b-0a8e-4292-8b70-2446df35b002}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Node,
-  {23e9ed88-f567-4382-83e4-6d89048f10c2}, !- Handle
-  Node 17,                                !- Name
-  {fce6960e-6343-4cc3-880c-164febf1a5e1}, !- Inlet Port
-  {035562a5-2fda-4942-8d06-0827c78c32c5}; !- Outlet Port
-
-OS:Connection,
-  {d04629b5-50d2-4da0-9c62-764fb32d1c37}, !- Handle
-  {8219eaad-37ca-48de-9e9a-d8d107b65c30}, !- Source Object
-  3,                                      !- Outlet Port
-  {c7e29c05-1a12-4d9f-8f2f-11b59a191f53}, !- Target Object
-  11;                                     !- Inlet Port
-
-OS:Connection,
-  {fce6960e-6343-4cc3-880c-164febf1a5e1}, !- Handle
-  {c7e29c05-1a12-4d9f-8f2f-11b59a191f53}, !- Source Object
-  12,                                     !- Outlet Port
-  {23e9ed88-f567-4382-83e4-6d89048f10c2}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {035562a5-2fda-4942-8d06-0827c78c32c5}, !- Handle
-  {23e9ed88-f567-4382-83e4-6d89048f10c2}, !- Source Object
-  3,                                      !- Outlet Port
-  {8b161cba-ba57-44f7-95c8-888049679510}, !- Target Object
-  3;                                      !- Inlet Port
-
-OS:Pipe:Adiabatic,
-  {7f5e8283-00d1-4b11-ab18-f9558f876f68}, !- Handle
-  Pipe Adiabatic 1,                       !- Name
-  {a3be33a6-741c-4a76-85ab-c34d71a32053}, !- Inlet Node Name
-  {b1158a32-e202-4782-8a56-d26d8f49cc0f}; !- Outlet Node Name
-
-OS:Node,
-  {426a9499-b9e2-405e-9b0e-ae46557dcee0}, !- Handle
-  Node 18,                                !- Name
-  {b8f2ca35-ed7c-4f8f-9407-e86cffdc0cda}, !- Inlet Port
-  {a3be33a6-741c-4a76-85ab-c34d71a32053}; !- Outlet Port
-
-OS:Connection,
-  {b8f2ca35-ed7c-4f8f-9407-e86cffdc0cda}, !- Handle
-  {283b765b-0a8e-4292-8b70-2446df35b002}, !- Source Object
-  4,                                      !- Outlet Port
-  {426a9499-b9e2-405e-9b0e-ae46557dcee0}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Node,
-  {438da6b9-0256-4150-bdc6-6660e5aa1a16}, !- Handle
-  Node 19,                                !- Name
-  {b1158a32-e202-4782-8a56-d26d8f49cc0f}, !- Inlet Port
-  {70253cce-a410-40ee-b0ae-ddc50fe635de}; !- Outlet Port
-
-OS:Connection,
-  {a3be33a6-741c-4a76-85ab-c34d71a32053}, !- Handle
-  {426a9499-b9e2-405e-9b0e-ae46557dcee0}, !- Source Object
-  3,                                      !- Outlet Port
-  {7f5e8283-00d1-4b11-ab18-f9558f876f68}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {b1158a32-e202-4782-8a56-d26d8f49cc0f}, !- Handle
-  {7f5e8283-00d1-4b11-ab18-f9558f876f68}, !- Source Object
-  3,                                      !- Outlet Port
-  {438da6b9-0256-4150-bdc6-6660e5aa1a16}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {70253cce-a410-40ee-b0ae-ddc50fe635de}, !- Handle
-  {438da6b9-0256-4150-bdc6-6660e5aa1a16}, !- Source Object
-  3,                                      !- Outlet Port
-  {8b161cba-ba57-44f7-95c8-888049679510}, !- Target Object
-  4;                                      !- Inlet Port
-
-OS:Pipe:Adiabatic,
-  {6875d0c6-eb11-43bf-b18e-9605087a4fee}, !- Handle
-  Pipe Adiabatic 2,                       !- Name
-  {1278e5da-b62e-48c1-bff2-4872ee571504}, !- Inlet Node Name
-  {c7c5e7e5-15ba-4208-ab24-89897171e492}; !- Outlet Node Name
-
-OS:Node,
-  {ec24ee2f-d476-418e-af7d-351af0e0b6c9}, !- Handle
-  Node 20,                                !- Name
-  {c7c5e7e5-15ba-4208-ab24-89897171e492}, !- Inlet Port
-  {ad08a645-610c-477b-93ab-1aa89a9a91ff}; !- Outlet Port
-
-OS:Connection,
-  {1278e5da-b62e-48c1-bff2-4872ee571504}, !- Handle
-  {df22cd02-a8c2-49a1-b397-7d2637e8e646}, !- Source Object
-  3,                                      !- Outlet Port
-  {6875d0c6-eb11-43bf-b18e-9605087a4fee}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {c7c5e7e5-15ba-4208-ab24-89897171e492}, !- Handle
-  {6875d0c6-eb11-43bf-b18e-9605087a4fee}, !- Source Object
-  3,                                      !- Outlet Port
-  {ec24ee2f-d476-418e-af7d-351af0e0b6c9}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {ad08a645-610c-477b-93ab-1aa89a9a91ff}, !- Handle
-  {ec24ee2f-d476-418e-af7d-351af0e0b6c9}, !- Source Object
-  3,                                      !- Outlet Port
-  {a9f059a2-23d4-431e-a460-f957ceb9a775}, !- Target Object
-  3;                                      !- Inlet Port
-
-OS:Node,
-  {5dbef290-f733-4ce8-b45b-ff071a32bf10}, !- Handle
-  Node 21,                                !- Name
-  {32f894da-1271-483b-837c-abf51355f1ea}, !- Inlet Port
-  {a386f4a6-9276-41aa-b486-4edf94806911}; !- Outlet Port
-
-OS:Connection,
-  {32f894da-1271-483b-837c-abf51355f1ea}, !- Handle
-  {72cc8ea8-a833-4929-9c13-444e6faea709}, !- Source Object
-  4,                                      !- Outlet Port
-  {5dbef290-f733-4ce8-b45b-ff071a32bf10}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Node,
-  {9038389c-9b8e-4177-9c5b-0812b71feb76}, !- Handle
-  Node 22,                                !- Name
-  {bd711752-29de-45cb-ab50-ed1bbe538fab}, !- Inlet Port
-  {157662cc-4bd4-42c1-bd6e-68d725005bea}; !- Outlet Port
-
-OS:Connection,
-  {a386f4a6-9276-41aa-b486-4edf94806911}, !- Handle
-  {5dbef290-f733-4ce8-b45b-ff071a32bf10}, !- Source Object
-  3,                                      !- Outlet Port
-  {fae587e1-1e7a-4135-87f2-658fb4de85e5}, !- Target Object
-  5;                                      !- Inlet Port
-
-OS:Connection,
-  {bd711752-29de-45cb-ab50-ed1bbe538fab}, !- Handle
-  {fae587e1-1e7a-4135-87f2-658fb4de85e5}, !- Source Object
-  6,                                      !- Outlet Port
-  {9038389c-9b8e-4177-9c5b-0812b71feb76}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {157662cc-4bd4-42c1-bd6e-68d725005bea}, !- Handle
-  {9038389c-9b8e-4177-9c5b-0812b71feb76}, !- Source Object
-  3,                                      !- Outlet Port
-  {a9f059a2-23d4-431e-a460-f957ceb9a775}, !- Target Object
-  4;                                      !- Inlet Port
-
-OS:Controller:WaterCoil,
-  {006873b1-f130-4f6e-ba54-2a6e5c705088}, !- Handle
-  Controller Water Coil 1,                !- Name
-  {fae587e1-1e7a-4135-87f2-658fb4de85e5}, !- Water Coil Name
-  ,                                       !- Control Variable
-  Normal,                                 !- Action
-  ,                                       !- Actuator Variable
-  ,                                       !- Sensor Node Name
-  ,                                       !- Actuator Node Name
-  ,                                       !- Controller Convergence Tolerance {deltaC}
-  ,                                       !- Maximum Actuated Flow {m3/s}
-  ;                                       !- Minimum Actuated Flow {m3/s}
-
-OS:Pipe:Adiabatic,
-  {d917d318-aaaf-4b38-b1a7-c5742f71538a}, !- Handle
-  Pipe Adiabatic 3,                       !- Name
-  {2ab78a35-f0f8-48ad-aa8b-1e87e1aa69dc}, !- Inlet Node Name
-  {18952a51-a8eb-4299-b032-62d7dfad6152}; !- Outlet Node Name
-
-OS:Pipe:Adiabatic,
-  {48fed087-d93a-49d2-a802-fcfbf0241e42}, !- Handle
-  Pipe Adiabatic 4,                       !- Name
-  {8f72be99-dd21-4ee8-b8b9-7b80e1ebdfe1}, !- Inlet Node Name
-  {402e280e-7366-4a2b-af13-eaa74b4abb8a}; !- Outlet Node Name
-
-OS:Node,
-  {a1774405-e14d-4095-9397-3835d8c1376a}, !- Handle
-  Node 23,                                !- Name
-  {16372263-000c-4a15-81b4-aa7af2d2335c}, !- Inlet Port
-  {8f72be99-dd21-4ee8-b8b9-7b80e1ebdfe1}; !- Outlet Port
-
-OS:Connection,
-  {16372263-000c-4a15-81b4-aa7af2d2335c}, !- Handle
-  {a9f059a2-23d4-431e-a460-f957ceb9a775}, !- Source Object
+  {9ba8900d-9307-4b58-8e98-a56ae8cb2407}, !- Handle
+  {02f36994-3fc0-483f-a688-aaf512fc1c81}, !- Source Object
   2,                                      !- Outlet Port
-  {a1774405-e14d-4095-9397-3835d8c1376a}, !- Target Object
+  {a43fd0dc-9397-47b3-a98a-7fb4f8b7b2a1}, !- Target Object
   2;                                      !- Inlet Port
 
 OS:Connection,
-  {8f72be99-dd21-4ee8-b8b9-7b80e1ebdfe1}, !- Handle
-  {a1774405-e14d-4095-9397-3835d8c1376a}, !- Source Object
+  {f613378c-5b04-445f-aa38-05ffd5dc8474}, !- Handle
+  {a43fd0dc-9397-47b3-a98a-7fb4f8b7b2a1}, !- Source Object
   3,                                      !- Outlet Port
-  {48fed087-d93a-49d2-a802-fcfbf0241e42}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {402e280e-7366-4a2b-af13-eaa74b4abb8a}, !- Handle
-  {48fed087-d93a-49d2-a802-fcfbf0241e42}, !- Source Object
-  3,                                      !- Outlet Port
-  {f4deb7c8-2892-4543-93b1-f4e43fb6a5c8}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Node,
-  {809ddde3-0fa2-4f77-acc0-231a9ec2881a}, !- Handle
-  Node 24,                                !- Name
-  {18952a51-a8eb-4299-b032-62d7dfad6152}, !- Inlet Port
-  {15f8043c-6f85-4c1b-b52c-0b9301710ef4}; !- Outlet Port
-
-OS:Connection,
-  {2ab78a35-f0f8-48ad-aa8b-1e87e1aa69dc}, !- Handle
-  {75c5573d-623b-4b40-ba5f-7411f53e96fa}, !- Source Object
-  3,                                      !- Outlet Port
-  {d917d318-aaaf-4b38-b1a7-c5742f71538a}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {18952a51-a8eb-4299-b032-62d7dfad6152}, !- Handle
-  {d917d318-aaaf-4b38-b1a7-c5742f71538a}, !- Source Object
-  3,                                      !- Outlet Port
-  {809ddde3-0fa2-4f77-acc0-231a9ec2881a}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {15f8043c-6f85-4c1b-b52c-0b9301710ef4}, !- Handle
-  {809ddde3-0fa2-4f77-acc0-231a9ec2881a}, !- Source Object
-  3,                                      !- Outlet Port
-  {72cc8ea8-a833-4929-9c13-444e6faea709}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Pipe:Adiabatic,
-  {86002028-6532-43ad-9360-27ac3b75573f}, !- Handle
-  Pipe Adiabatic 5,                       !- Name
-  {59c72614-e055-426d-98b2-4c73a0815223}, !- Inlet Node Name
-  {9fa91583-d1fc-4e3a-a214-fc2116cb89f2}; !- Outlet Node Name
-
-OS:Node,
-  {5ba52e22-0c97-4725-b56d-6c6e1dff1c53}, !- Handle
-  Node 25,                                !- Name
-  {098c7114-576c-4ef4-9e46-776aba2768a7}, !- Inlet Port
-  {59c72614-e055-426d-98b2-4c73a0815223}; !- Outlet Port
-
-OS:Connection,
-  {098c7114-576c-4ef4-9e46-776aba2768a7}, !- Handle
-  {8b161cba-ba57-44f7-95c8-888049679510}, !- Source Object
-  2,                                      !- Outlet Port
-  {5ba52e22-0c97-4725-b56d-6c6e1dff1c53}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {59c72614-e055-426d-98b2-4c73a0815223}, !- Handle
-  {5ba52e22-0c97-4725-b56d-6c6e1dff1c53}, !- Source Object
-  3,                                      !- Outlet Port
-  {86002028-6532-43ad-9360-27ac3b75573f}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {9fa91583-d1fc-4e3a-a214-fc2116cb89f2}, !- Handle
-  {86002028-6532-43ad-9360-27ac3b75573f}, !- Source Object
-  3,                                      !- Outlet Port
-  {964d7b38-d96b-4d18-8cab-fc94fb67ff81}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:SetpointManager:Scheduled,
-  {bfc20a20-b91e-40db-bfd1-53c82e8812cb}, !- Handle
-  Setpoint Manager Scheduled 2,           !- Name
-  Temperature,                            !- Control Variable
-  {d365b42a-d491-43f6-9ed4-1c71fb478f58}, !- Schedule Name
-  {964d7b38-d96b-4d18-8cab-fc94fb67ff81}; !- Setpoint Node or NodeList Name
-
-OS:PlantLoop,
-  {04c1f18e-9b65-4d08-ac18-bc8002d0edd2}, !- Handle
-  Chilled Water Loop,                     !- Name
-  ,                                       !- Fluid Type
-  0,                                      !- Glycol Concentration
-  ,                                       !- User Defined Fluid Type
-  ,                                       !- Plant Equipment Operation Heating Load
-  ,                                       !- Plant Equipment Operation Cooling Load
-  ,                                       !- Primary Plant Equipment Operation Scheme
-  {9bed60a4-aa23-41d6-a9af-ce2f78054109}, !- Loop Temperature Setpoint Node Name
-  ,                                       !- Maximum Loop Temperature {C}
-  ,                                       !- Minimum Loop Temperature {C}
-  ,                                       !- Maximum Loop Flow Rate {m3/s}
-  ,                                       !- Minimum Loop Flow Rate {m3/s}
-  Autocalculate,                          !- Plant Loop Volume {m3}
-  {f825d4e6-9ff1-41c9-b445-1921c06a24d8}, !- Plant Side Inlet Node Name
-  {01d15454-a7dd-48a3-9236-6f508f07631a}, !- Plant Side Outlet Node Name
-  ,                                       !- Plant Side Branch List Name
-  {80fc7761-f418-46f0-87d3-31b2d9e37120}, !- Demand Side Inlet Node Name
-  {6e0b4e68-a48c-4962-aaff-360bec8971cb}, !- Demand Side Outlet Node Name
-  ,                                       !- Demand Side Branch List Name
-  ,                                       !- Demand Side Connector List Name
-  Optimal,                                !- Load Distribution Scheme
-  {31771e6f-8f3f-4a51-9709-c597a6a0e638}, !- Availability Manager List Name
-  ,                                       !- Plant Loop Demand Calculation Scheme
-  ,                                       !- Common Pipe Simulation
-  ,                                       !- Pressure Simulation Type
-  ,                                       !- Plant Equipment Operation Heating Load Schedule
-  ,                                       !- Plant Equipment Operation Cooling Load Schedule
-  ,                                       !- Primary Plant Equipment Operation Scheme Schedule
-  ,                                       !- Component Setpoint Operation Scheme Schedule
-  {6ade32da-07ab-4793-84fa-6a159b4784bf}, !- Demand Mixer Name
-  {cf132bae-a146-45d1-b5d3-258b684b1fc1}, !- Demand Splitter Name
-  {c405341d-fe12-45b8-88e2-78a9631f64b2}, !- Supply Mixer Name
-  {7e8b24d6-af26-4642-b7ce-107abb1d6aeb}; !- Supply Splitter Name
-
-OS:Node,
-  {705e9753-acd5-4b99-8fb0-cf103d38b269}, !- Handle
-  Node 26,                                !- Name
-  {f825d4e6-9ff1-41c9-b445-1921c06a24d8}, !- Inlet Port
-  {ec2183a2-963b-44c2-bc36-9f638388744a}; !- Outlet Port
-
-OS:Node,
-  {9bed60a4-aa23-41d6-a9af-ce2f78054109}, !- Handle
-  Node 27,                                !- Name
-  {c7ce6615-59af-427b-918e-aa637c72141e}, !- Inlet Port
-  {01d15454-a7dd-48a3-9236-6f508f07631a}; !- Outlet Port
-
-OS:Node,
-  {b0b29d62-8660-47ef-893f-70c5fc1c53a1}, !- Handle
-  Node 28,                                !- Name
-  {bb7eb03f-2e1d-4acc-8c2c-b4eba7870833}, !- Inlet Port
-  {aa9974a1-6313-4919-b895-e6a0159f43ee}; !- Outlet Port
-
-OS:Connector:Mixer,
-  {c405341d-fe12-45b8-88e2-78a9631f64b2}, !- Handle
-  Connector Mixer 3,                      !- Name
-  {45349f0a-ea6a-4454-bb0b-9de9a2564333}, !- Outlet Branch Name
-  {9372217d-789c-46ba-94fd-a3563952bea5}, !- Inlet Branch Name 1
-  {2308e20d-87e6-4e51-b683-44152f639db5}; !- Inlet Branch Name 2
-
-OS:Connector:Splitter,
-  {7e8b24d6-af26-4642-b7ce-107abb1d6aeb}, !- Handle
-  Connector Splitter 3,                   !- Name
-  {cb95a905-2c06-4afc-a61a-54336d27a54c}, !- Inlet Branch Name
-  {bb7eb03f-2e1d-4acc-8c2c-b4eba7870833}, !- Outlet Branch Name 1
-  {580db702-e534-4a62-b6fc-99ec79cfed44}; !- Outlet Branch Name 2
-
-OS:Connection,
-  {f825d4e6-9ff1-41c9-b445-1921c06a24d8}, !- Handle
-  {04c1f18e-9b65-4d08-ac18-bc8002d0edd2}, !- Source Object
-  14,                                     !- Outlet Port
-  {705e9753-acd5-4b99-8fb0-cf103d38b269}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {bb7eb03f-2e1d-4acc-8c2c-b4eba7870833}, !- Handle
-  {7e8b24d6-af26-4642-b7ce-107abb1d6aeb}, !- Source Object
-  3,                                      !- Outlet Port
-  {b0b29d62-8660-47ef-893f-70c5fc1c53a1}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {01d15454-a7dd-48a3-9236-6f508f07631a}, !- Handle
-  {9bed60a4-aa23-41d6-a9af-ce2f78054109}, !- Source Object
-  3,                                      !- Outlet Port
-  {04c1f18e-9b65-4d08-ac18-bc8002d0edd2}, !- Target Object
-  15;                                     !- Inlet Port
-
-OS:Node,
-  {457f488e-404d-4960-80c6-8fd68e2e0b60}, !- Handle
-  Node 29,                                !- Name
-  {80fc7761-f418-46f0-87d3-31b2d9e37120}, !- Inlet Port
-  {19f16794-5c8b-4715-8aa3-58886cfb32f4}; !- Outlet Port
-
-OS:Node,
-  {cd17b19b-68ba-4c4e-ae13-0771cd7cab49}, !- Handle
-  Node 30,                                !- Name
-  {323c98ae-c0ec-46fb-ba8f-c155f230c722}, !- Inlet Port
-  {6e0b4e68-a48c-4962-aaff-360bec8971cb}; !- Outlet Port
-
-OS:Node,
-  {92243fb8-aac5-41b9-bdfe-ef3151e6a761}, !- Handle
-  Node 31,                                !- Name
-  {66d30d99-a502-426b-b4dd-b02370473b4d}, !- Inlet Port
-  {a742a8f2-92b5-4f34-bb59-f910b1f94d86}; !- Outlet Port
-
-OS:Connector:Mixer,
-  {6ade32da-07ab-4793-84fa-6a159b4784bf}, !- Handle
-  Connector Mixer 4,                      !- Name
-  {9839b2d6-e6d6-4c9e-8aa8-2374b2693c45}, !- Outlet Branch Name
-  {5f2e723f-9bca-46b9-b54a-f44c54e944a9}, !- Inlet Branch Name 1
-  {b19a64de-1be8-4c9f-92e2-77e017fdf21a}; !- Inlet Branch Name 2
-
-OS:Connector:Splitter,
-  {cf132bae-a146-45d1-b5d3-258b684b1fc1}, !- Handle
-  Connector Splitter 4,                   !- Name
-  {1f1f37e3-373c-4607-a6f0-5fe5fa5b0502}, !- Inlet Branch Name
-  {66d30d99-a502-426b-b4dd-b02370473b4d}, !- Outlet Branch Name 1
-  {24fe6710-d075-40b6-bae3-bd60864c41d6}; !- Outlet Branch Name 2
-
-OS:Connection,
-  {80fc7761-f418-46f0-87d3-31b2d9e37120}, !- Handle
-  {04c1f18e-9b65-4d08-ac18-bc8002d0edd2}, !- Source Object
-  17,                                     !- Outlet Port
-  {457f488e-404d-4960-80c6-8fd68e2e0b60}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {66d30d99-a502-426b-b4dd-b02370473b4d}, !- Handle
-  {cf132bae-a146-45d1-b5d3-258b684b1fc1}, !- Source Object
-  3,                                      !- Outlet Port
-  {92243fb8-aac5-41b9-bdfe-ef3151e6a761}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {6e0b4e68-a48c-4962-aaff-360bec8971cb}, !- Handle
-  {cd17b19b-68ba-4c4e-ae13-0771cd7cab49}, !- Source Object
-  3,                                      !- Outlet Port
-  {04c1f18e-9b65-4d08-ac18-bc8002d0edd2}, !- Target Object
-  18;                                     !- Inlet Port
-
-OS:Sizing:Plant,
-  {921b814e-978a-4f21-a2e6-6f0223ef6d18}, !- Handle
-  {04c1f18e-9b65-4d08-ac18-bc8002d0edd2}, !- Plant or Condenser Loop Name
-  Cooling,                                !- Loop Type
-  7.22,                                   !- Design Loop Exit Temperature {C}
-  6.67,                                   !- Loop Design Temperature Difference {deltaC}
-  NonCoincident,                          !- Sizing Option
-  1,                                      !- Zone Timesteps in Averaging Window
-  None;                                   !- Coincident Sizing Factor Mode
-
-OS:AvailabilityManagerAssignmentList,
-  {31771e6f-8f3f-4a51-9709-c597a6a0e638}, !- Handle
-  Plant Loop 1 AvailabilityManagerAssignmentList 1; !- Name
-
-OS:Pump:VariableSpeed,
-  {00b102e7-c6f8-4ce8-9a1f-25d7b2537593}, !- Handle
-  Pump Variable Speed 2,                  !- Name
-  {ec2183a2-963b-44c2-bc36-9f638388744a}, !- Inlet Node Name
-  {879e1df4-6a9e-4baa-ad29-39d1629b7f4c}, !- Outlet Node Name
-  ,                                       !- Rated Flow Rate {m3/s}
-  ,                                       !- Rated Pump Head {Pa}
-  ,                                       !- Rated Power Consumption {W}
-  ,                                       !- Motor Efficiency
-  ,                                       !- Fraction of Motor Inefficiencies to Fluid Stream
-  ,                                       !- Coefficient 1 of the Part Load Performance Curve
-  ,                                       !- Coefficient 2 of the Part Load Performance Curve
-  ,                                       !- Coefficient 3 of the Part Load Performance Curve
-  ,                                       !- Coefficient 4 of the Part Load Performance Curve
-  ,                                       !- Minimum Flow Rate {m3/s}
-  Intermittent,                           !- Pump Control Type
-  ,                                       !- Pump Flow Rate Schedule Name
-  ,                                       !- Pump Curve Name
-  ,                                       !- Impeller Diameter {m}
-  ,                                       !- VFD Control Type
-  ,                                       !- Pump RPM Schedule Name
-  ,                                       !- Minimum Pressure Schedule {Pa}
-  ,                                       !- Maximum Pressure Schedule {Pa}
-  ,                                       !- Minimum RPM Schedule {rev/min}
-  ,                                       !- Maximum RPM Schedule {rev/min}
-  ,                                       !- Zone Name
-  0.5,                                    !- Skin Loss Radiative Fraction
-  PowerPerFlowPerPressure,                !- Design Power Sizing Method
-  348701.1,                               !- Design Electric Power per Unit Flow Rate {W/(m3/s)}
-  1.282051282,                            !- Design Shaft Power per Unit Flow Rate per Unit Head {W-s/m3-Pa}
-  0,                                      !- Design Minimum Flow Rate Fraction
-  General;                                !- End-Use Subcategory
-
-OS:Node,
-  {40c80a69-91a8-47d5-b670-bf4adaf6d6fe}, !- Handle
-  Node 32,                                !- Name
-  {879e1df4-6a9e-4baa-ad29-39d1629b7f4c}, !- Inlet Port
-  {cb95a905-2c06-4afc-a61a-54336d27a54c}; !- Outlet Port
-
-OS:Connection,
-  {ec2183a2-963b-44c2-bc36-9f638388744a}, !- Handle
-  {705e9753-acd5-4b99-8fb0-cf103d38b269}, !- Source Object
-  3,                                      !- Outlet Port
-  {00b102e7-c6f8-4ce8-9a1f-25d7b2537593}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {879e1df4-6a9e-4baa-ad29-39d1629b7f4c}, !- Handle
-  {00b102e7-c6f8-4ce8-9a1f-25d7b2537593}, !- Source Object
-  3,                                      !- Outlet Port
-  {40c80a69-91a8-47d5-b670-bf4adaf6d6fe}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {cb95a905-2c06-4afc-a61a-54336d27a54c}, !- Handle
-  {40c80a69-91a8-47d5-b670-bf4adaf6d6fe}, !- Source Object
-  3,                                      !- Outlet Port
-  {7e8b24d6-af26-4642-b7ce-107abb1d6aeb}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Curve:Biquadratic,
-  {edb7c5f1-05ef-43d4-ba25-5130c4643c73}, !- Handle
-  Curve Biquadratic 1,                    !- Name
-  0.258,                                  !- Coefficient1 Constant
-  0.0389,                                 !- Coefficient2 x
-  -0.000217,                              !- Coefficient3 x**2
-  0.0469,                                 !- Coefficient4 y
-  -0.000943,                              !- Coefficient5 y**2
-  -0.000343,                              !- Coefficient6 x*y
-  5,                                      !- Minimum Value of x
-  10,                                     !- Maximum Value of x
-  24,                                     !- Minimum Value of y
-  35;                                     !- Maximum Value of y
-
-OS:Curve:Biquadratic,
-  {136d2375-0c31-4011-b796-b30d68c862af}, !- Handle
-  Curve Biquadratic 2,                    !- Name
-  0.934,                                  !- Coefficient1 Constant
-  -0.0582,                                !- Coefficient2 x
-  0.0045,                                 !- Coefficient3 x**2
-  0.00243,                                !- Coefficient4 y
-  0.000486,                               !- Coefficient5 y**2
-  -0.00122,                               !- Coefficient6 x*y
-  5,                                      !- Minimum Value of x
-  10,                                     !- Maximum Value of x
-  24,                                     !- Minimum Value of y
-  35;                                     !- Maximum Value of y
-
-OS:Curve:Quadratic,
-  {3dcaa1e5-3743-42f9-ae85-435e19c03975}, !- Handle
-  Curve Quadratic 1,                      !- Name
-  0.222903,                               !- Coefficient1 Constant
-  0.313387,                               !- Coefficient2 x
-  0.46371,                                !- Coefficient3 x**2
-  0,                                      !- Minimum Value of x
-  1;                                      !- Maximum Value of x
-
-OS:Chiller:Electric:EIR,
-  {51aa35f8-d68b-40ae-8a07-25d682744be6}, !- Handle
-  Chiller Electric EIR 1,                 !- Name
-  Autosize,                               !- Reference Capacity {W}
-  5.5,                                    !- Reference COP {W/W}
-  ,                                       !- Reference Leaving Chilled Water Temperature {C}
-  ,                                       !- Reference Entering Condenser Fluid Temperature {C}
-  Autosize,                               !- Reference Chilled Water Flow Rate {m3/s}
-  ,                                       !- Reference Condenser Fluid Flow Rate {m3/s}
-  {edb7c5f1-05ef-43d4-ba25-5130c4643c73}, !- Cooling Capacity Function of Temperature Curve Name
-  {136d2375-0c31-4011-b796-b30d68c862af}, !- Electric Input to Cooling Output Ratio Function of Temperature Curve Name
-  {3dcaa1e5-3743-42f9-ae85-435e19c03975}, !- Electric Input to Cooling Output Ratio Function of Part Load Ratio Curve Name
-  ,                                       !- Minimum Part Load Ratio
-  ,                                       !- Maximum Part Load Ratio
-  ,                                       !- Optimum Part Load Ratio
-  ,                                       !- Minimum Unloading Ratio
-  {aa9974a1-6313-4919-b895-e6a0159f43ee}, !- Chilled Water Inlet Node Name
-  {e2676bfd-2cd6-4b57-b857-8e760c073379}, !- Chilled Water Outlet Node Name
-  {e9e0c555-8248-42d1-9ffa-5096205e68f9}, !- Condenser Inlet Node Name
-  {172cbd65-9023-4663-9633-84821738aa96}, !- Condenser Outlet Node Name
-  WaterCooled,                            !- Condenser Type
-  ,                                       !- Condenser Fan Power Ratio {W/W}
-  ,                                       !- Fraction of Compressor Electric Consumption Rejected by Condenser
-  ,                                       !- Leaving Chilled Water Lower Temperature Limit {C}
-  ,                                       !- Chiller Flow Mode
-  Autosize,                               !- Design Heat Recovery Water Flow Rate {m3/s}
-  ,                                       !- Heat Recovery Inlet Node Name
-  ,                                       !- Heat Recovery Outlet Node Name
-  1,                                      !- Sizing Factor
-  0,                                      !- Basin Heater Capacity {W/K}
-  10,                                     !- Basin Heater Setpoint Temperature {C}
-  ,                                       !- Basin Heater Operating Schedule Name
-  1,                                      !- Condenser Heat Recovery Relative Capacity Fraction
-  ,                                       !- Heat Recovery Inlet High Temperature Limit Schedule Name
-  ,                                       !- Heat Recovery Leaving Temperature Setpoint Node Name
-  General;                                !- End-Use Subcategory
-
-OS:Node,
-  {475fa176-dba6-4af6-9943-35fc44cd6be0}, !- Handle
-  Node 33,                                !- Name
-  {e2676bfd-2cd6-4b57-b857-8e760c073379}, !- Inlet Port
-  {9372217d-789c-46ba-94fd-a3563952bea5}; !- Outlet Port
-
-OS:Connection,
-  {aa9974a1-6313-4919-b895-e6a0159f43ee}, !- Handle
-  {b0b29d62-8660-47ef-893f-70c5fc1c53a1}, !- Source Object
-  3,                                      !- Outlet Port
-  {51aa35f8-d68b-40ae-8a07-25d682744be6}, !- Target Object
-  15;                                     !- Inlet Port
-
-OS:Connection,
-  {e2676bfd-2cd6-4b57-b857-8e760c073379}, !- Handle
-  {51aa35f8-d68b-40ae-8a07-25d682744be6}, !- Source Object
-  16,                                     !- Outlet Port
-  {475fa176-dba6-4af6-9943-35fc44cd6be0}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {9372217d-789c-46ba-94fd-a3563952bea5}, !- Handle
-  {475fa176-dba6-4af6-9943-35fc44cd6be0}, !- Source Object
-  3,                                      !- Outlet Port
-  {c405341d-fe12-45b8-88e2-78a9631f64b2}, !- Target Object
+  {6c06c80c-6be3-4654-8a98-36c22462ebfb}, !- Target Object
   3;                                      !- Inlet Port
 
-OS:Pipe:Adiabatic,
-  {9793f893-0d8c-40b3-999f-1a6278ea3ff9}, !- Handle
-  Pipe Adiabatic 6,                       !- Name
-  {11d20809-a708-491f-b391-6dfdbf250a66}, !- Inlet Node Name
-  {6f7a8222-ad11-4f25-b97b-0189b462d330}; !- Outlet Node Name
-
-OS:Node,
-  {92e711a9-e44a-43e0-a4f7-e2a5d3d3c2f1}, !- Handle
-  Node 34,                                !- Name
-  {580db702-e534-4a62-b6fc-99ec79cfed44}, !- Inlet Port
-  {11d20809-a708-491f-b391-6dfdbf250a66}; !- Outlet Port
-
-OS:Connection,
-  {580db702-e534-4a62-b6fc-99ec79cfed44}, !- Handle
-  {7e8b24d6-af26-4642-b7ce-107abb1d6aeb}, !- Source Object
-  4,                                      !- Outlet Port
-  {92e711a9-e44a-43e0-a4f7-e2a5d3d3c2f1}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Node,
-  {5fc006dc-e65b-4d9a-b791-53bf961c640d}, !- Handle
-  Node 35,                                !- Name
-  {6f7a8222-ad11-4f25-b97b-0189b462d330}, !- Inlet Port
-  {2308e20d-87e6-4e51-b683-44152f639db5}; !- Outlet Port
-
-OS:Connection,
-  {11d20809-a708-491f-b391-6dfdbf250a66}, !- Handle
-  {92e711a9-e44a-43e0-a4f7-e2a5d3d3c2f1}, !- Source Object
-  3,                                      !- Outlet Port
-  {9793f893-0d8c-40b3-999f-1a6278ea3ff9}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {6f7a8222-ad11-4f25-b97b-0189b462d330}, !- Handle
-  {9793f893-0d8c-40b3-999f-1a6278ea3ff9}, !- Source Object
-  3,                                      !- Outlet Port
-  {5fc006dc-e65b-4d9a-b791-53bf961c640d}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {2308e20d-87e6-4e51-b683-44152f639db5}, !- Handle
-  {5fc006dc-e65b-4d9a-b791-53bf961c640d}, !- Source Object
-  3,                                      !- Outlet Port
-  {c405341d-fe12-45b8-88e2-78a9631f64b2}, !- Target Object
-  4;                                      !- Inlet Port
-
-OS:Pipe:Adiabatic,
-  {0460497d-a266-4100-aa26-b2f7ee23f088}, !- Handle
-  Pipe Adiabatic 7,                       !- Name
-  {5ee960fc-d9ee-41c6-84e5-0aeb3c6bcda5}, !- Inlet Node Name
-  {c7ce6615-59af-427b-918e-aa637c72141e}; !- Outlet Node Name
-
-OS:Node,
-  {f77dd728-e8ac-47e2-9df1-3f54824304b9}, !- Handle
-  Node 36,                                !- Name
-  {45349f0a-ea6a-4454-bb0b-9de9a2564333}, !- Inlet Port
-  {5ee960fc-d9ee-41c6-84e5-0aeb3c6bcda5}; !- Outlet Port
-
-OS:Connection,
-  {45349f0a-ea6a-4454-bb0b-9de9a2564333}, !- Handle
-  {c405341d-fe12-45b8-88e2-78a9631f64b2}, !- Source Object
-  2,                                      !- Outlet Port
-  {f77dd728-e8ac-47e2-9df1-3f54824304b9}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {5ee960fc-d9ee-41c6-84e5-0aeb3c6bcda5}, !- Handle
-  {f77dd728-e8ac-47e2-9df1-3f54824304b9}, !- Source Object
-  3,                                      !- Outlet Port
-  {0460497d-a266-4100-aa26-b2f7ee23f088}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {c7ce6615-59af-427b-918e-aa637c72141e}, !- Handle
-  {0460497d-a266-4100-aa26-b2f7ee23f088}, !- Source Object
-  3,                                      !- Outlet Port
-  {9bed60a4-aa23-41d6-a9af-ce2f78054109}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Node,
-  {1911e06d-e490-417e-8820-bdd531ed24ed}, !- Handle
-  Node 37,                                !- Name
-  {71fffa9a-fe06-44c7-abb2-7c5a26efad13}, !- Inlet Port
-  {5f2e723f-9bca-46b9-b54a-f44c54e944a9}; !- Outlet Port
-
-OS:Connection,
-  {a742a8f2-92b5-4f34-bb59-f910b1f94d86}, !- Handle
-  {92243fb8-aac5-41b9-bdfe-ef3151e6a761}, !- Source Object
-  3,                                      !- Outlet Port
-  {26c4e592-41d3-479d-82ac-08499a41c7aa}, !- Target Object
-  10;                                     !- Inlet Port
-
-OS:Connection,
-  {71fffa9a-fe06-44c7-abb2-7c5a26efad13}, !- Handle
-  {26c4e592-41d3-479d-82ac-08499a41c7aa}, !- Source Object
-  11,                                     !- Outlet Port
-  {1911e06d-e490-417e-8820-bdd531ed24ed}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {5f2e723f-9bca-46b9-b54a-f44c54e944a9}, !- Handle
-  {1911e06d-e490-417e-8820-bdd531ed24ed}, !- Source Object
-  3,                                      !- Outlet Port
-  {6ade32da-07ab-4793-84fa-6a159b4784bf}, !- Target Object
-  3;                                      !- Inlet Port
-
-OS:Controller:WaterCoil,
-  {b13b0e1a-516d-4289-88ba-f8911458786a}, !- Handle
-  Controller Water Coil 2,                !- Name
-  {26c4e592-41d3-479d-82ac-08499a41c7aa}, !- Water Coil Name
-  ,                                       !- Control Variable
-  Reverse,                                !- Action
-  ,                                       !- Actuator Variable
-  ,                                       !- Sensor Node Name
-  ,                                       !- Actuator Node Name
-  ,                                       !- Controller Convergence Tolerance {deltaC}
-  ,                                       !- Maximum Actuated Flow {m3/s}
-  ;                                       !- Minimum Actuated Flow {m3/s}
-
-OS:SetpointManager:Scheduled,
-  {d97c7fc5-8e88-4606-a574-83fd42c14420}, !- Handle
-  Setpoint Manager Scheduled 3,           !- Name
-  Temperature,                            !- Control Variable
-  {6b9d6a9c-6670-4a04-99fd-f161099110cd}, !- Schedule Name
-  {9bed60a4-aa23-41d6-a9af-ce2f78054109}; !- Setpoint Node or NodeList Name
-
-OS:Coil:Heating:Water,
-  {5ed6d472-6060-465b-be98-a0e5392c71c3}, !- Handle
-  Coil Heating Water 2,                   !- Name
-  {917cf037-e176-4200-9859-07d460793534}, !- Availability Schedule Name
-  ,                                       !- U-Factor Times Area Value {W/K}
-  ,                                       !- Maximum Water Flow Rate {m3/s}
-  {5572963c-51f1-43f5-9ab7-8859cf5e0038}, !- Water Inlet Node Name
-  {3a88f293-3e6d-4672-ae29-1504805e8137}, !- Water Outlet Node Name
-  ,                                       !- Air Inlet Node Name
-  ,                                       !- Air Outlet Node Name
-  ,                                       !- Performance Input Method
-  ,                                       !- Rated Capacity {W}
-  ,                                       !- Rated Inlet Water Temperature {C}
-  ,                                       !- Rated Inlet Air Temperature {C}
-  ,                                       !- Rated Outlet Water Temperature {C}
-  ,                                       !- Rated Outlet Air Temperature {C}
-  ;                                       !- Rated Ratio for Air and Water Convection
-
-OS:AirTerminal:SingleDuct:VAV:Reheat,
-  {91ed181e-83bd-47e8-bde9-a1a2013fe79a}, !- Handle
-  Air Terminal Single Duct VAV Reheat 1,  !- Name
-  {917cf037-e176-4200-9859-07d460793534}, !- Availability Schedule Name
-  {ade3f07b-b4ba-4ecf-8ec4-b80d726b2719}, !- Air Inlet Node Name
-  AutoSize,                               !- Maximum Air Flow Rate {m3/s}
-  Constant,                               !- Zone Minimum Air Flow Input Method
-  0.3,                                    !- Constant Minimum Air Flow Fraction
-  0,                                      !- Fixed Minimum Air Flow Rate {m3/s}
-  ,                                       !- Minimum Air Flow Fraction Schedule Name
-  {5ed6d472-6060-465b-be98-a0e5392c71c3}, !- Reheat Coil Name
-  AutoSize,                               !- Maximum Hot Water or Steam Flow Rate {m3/s}
-  0,                                      !- Minimum Hot Water or Steam Flow Rate {m3/s}
-  {77b70b86-f06e-40ff-898f-2998f34434e2}, !- Air Outlet Node Name
-  0.001,                                  !- Convergence Tolerance
-  Normal,                                 !- Damper Heating Action
-  AutoSize,                               !- Maximum Flow per Zone Floor Area During Reheat {m3/s-m2}
-  AutoSize,                               !- Maximum Flow Fraction During Reheat
-  35,                                     !- Maximum Reheat Air Temperature {C}
-  No;                                     !- Control For Outdoor Air
-
-OS:Node,
-  {fb87800b-3c16-4e22-a47e-b8fe686d1be1}, !- Handle
-  Node 38,                                !- Name
-  {af7fcd70-c9e8-481f-ad34-4530f3408538}, !- Inlet Port
-  {ade3f07b-b4ba-4ecf-8ec4-b80d726b2719}; !- Outlet Port
-
-OS:Connection,
-  {af7fcd70-c9e8-481f-ad34-4530f3408538}, !- Handle
-  {c293b32a-792b-4e7d-89a9-83e1230e476e}, !- Source Object
-  3,                                      !- Outlet Port
-  {fb87800b-3c16-4e22-a47e-b8fe686d1be1}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {ade3f07b-b4ba-4ecf-8ec4-b80d726b2719}, !- Handle
-  {fb87800b-3c16-4e22-a47e-b8fe686d1be1}, !- Source Object
-  3,                                      !- Outlet Port
-  {91ed181e-83bd-47e8-bde9-a1a2013fe79a}, !- Target Object
-  3;                                      !- Inlet Port
-
-OS:Connection,
-  {77b70b86-f06e-40ff-898f-2998f34434e2}, !- Handle
-  {91ed181e-83bd-47e8-bde9-a1a2013fe79a}, !- Source Object
-  12,                                     !- Outlet Port
-  {1cc41b14-e365-4bca-a91b-d193d68ab83a}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Pipe:Adiabatic,
-  {0f77e171-ddcd-44bb-b72a-f09178405788}, !- Handle
-  Pipe Adiabatic 8,                       !- Name
-  {1c9e7f7e-b98d-404f-98bd-c94f138194e6}, !- Inlet Node Name
-  {f0cb79b2-e8f6-45f5-a8c7-dc762c818487}; !- Outlet Node Name
-
-OS:Node,
-  {84ee923e-9df3-4f5a-abf4-8e9ef8ea9937}, !- Handle
-  Node 39,                                !- Name
-  {24fe6710-d075-40b6-bae3-bd60864c41d6}, !- Inlet Port
-  {1c9e7f7e-b98d-404f-98bd-c94f138194e6}; !- Outlet Port
-
-OS:Connection,
-  {24fe6710-d075-40b6-bae3-bd60864c41d6}, !- Handle
-  {cf132bae-a146-45d1-b5d3-258b684b1fc1}, !- Source Object
-  4,                                      !- Outlet Port
-  {84ee923e-9df3-4f5a-abf4-8e9ef8ea9937}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Node,
-  {6df9f607-d1e6-4c35-af06-9127dc8c181a}, !- Handle
-  Node 40,                                !- Name
-  {f0cb79b2-e8f6-45f5-a8c7-dc762c818487}, !- Inlet Port
-  {b19a64de-1be8-4c9f-92e2-77e017fdf21a}; !- Outlet Port
-
-OS:Connection,
-  {1c9e7f7e-b98d-404f-98bd-c94f138194e6}, !- Handle
-  {84ee923e-9df3-4f5a-abf4-8e9ef8ea9937}, !- Source Object
-  3,                                      !- Outlet Port
-  {0f77e171-ddcd-44bb-b72a-f09178405788}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {f0cb79b2-e8f6-45f5-a8c7-dc762c818487}, !- Handle
-  {0f77e171-ddcd-44bb-b72a-f09178405788}, !- Source Object
-  3,                                      !- Outlet Port
-  {6df9f607-d1e6-4c35-af06-9127dc8c181a}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {b19a64de-1be8-4c9f-92e2-77e017fdf21a}, !- Handle
-  {6df9f607-d1e6-4c35-af06-9127dc8c181a}, !- Source Object
-  3,                                      !- Outlet Port
-  {6ade32da-07ab-4793-84fa-6a159b4784bf}, !- Target Object
-  4;                                      !- Inlet Port
-
-OS:Node,
-  {077f0bc1-3b2b-425a-bb1d-085975232c13}, !- Handle
-  Node 41,                                !- Name
-  {0aa2c920-bb21-47f7-9ff3-81e3e77593b0}, !- Inlet Port
-  {5572963c-51f1-43f5-9ab7-8859cf5e0038}; !- Outlet Port
-
-OS:Connection,
-  {0aa2c920-bb21-47f7-9ff3-81e3e77593b0}, !- Handle
-  {72cc8ea8-a833-4929-9c13-444e6faea709}, !- Source Object
-  5,                                      !- Outlet Port
-  {077f0bc1-3b2b-425a-bb1d-085975232c13}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Node,
-  {5792c0d0-601a-434a-a3ba-0b28a061f7fc}, !- Handle
-  Node 42,                                !- Name
-  {3a88f293-3e6d-4672-ae29-1504805e8137}, !- Inlet Port
-  {e2b33cff-44ab-4fdc-a336-a45c1a8a3f03}; !- Outlet Port
-
-OS:Connection,
-  {5572963c-51f1-43f5-9ab7-8859cf5e0038}, !- Handle
-  {077f0bc1-3b2b-425a-bb1d-085975232c13}, !- Source Object
-  3,                                      !- Outlet Port
-  {5ed6d472-6060-465b-be98-a0e5392c71c3}, !- Target Object
-  5;                                      !- Inlet Port
-
-OS:Connection,
-  {3a88f293-3e6d-4672-ae29-1504805e8137}, !- Handle
-  {5ed6d472-6060-465b-be98-a0e5392c71c3}, !- Source Object
-  6,                                      !- Outlet Port
-  {5792c0d0-601a-434a-a3ba-0b28a061f7fc}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {e2b33cff-44ab-4fdc-a336-a45c1a8a3f03}, !- Handle
-  {5792c0d0-601a-434a-a3ba-0b28a061f7fc}, !- Source Object
-  3,                                      !- Outlet Port
-  {a9f059a2-23d4-431e-a460-f957ceb9a775}, !- Target Object
-  5;                                      !- Inlet Port
-
-OS:Pipe:Adiabatic,
-  {db4a0a6c-643d-4854-be21-63b2e02f0da7}, !- Handle
-  Pipe Adiabatic 9,                       !- Name
-  {19f16794-5c8b-4715-8aa3-58886cfb32f4}, !- Inlet Node Name
-  {f3b28c56-144f-4660-9b45-8b4d6dd95554}; !- Outlet Node Name
-
-OS:Node,
-  {340f04b0-479c-4972-a325-e12fd8051be8}, !- Handle
-  Node 43,                                !- Name
-  {f3b28c56-144f-4660-9b45-8b4d6dd95554}, !- Inlet Port
-  {1f1f37e3-373c-4607-a6f0-5fe5fa5b0502}; !- Outlet Port
-
-OS:Connection,
-  {19f16794-5c8b-4715-8aa3-58886cfb32f4}, !- Handle
-  {457f488e-404d-4960-80c6-8fd68e2e0b60}, !- Source Object
-  3,                                      !- Outlet Port
-  {db4a0a6c-643d-4854-be21-63b2e02f0da7}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {f3b28c56-144f-4660-9b45-8b4d6dd95554}, !- Handle
-  {db4a0a6c-643d-4854-be21-63b2e02f0da7}, !- Source Object
-  3,                                      !- Outlet Port
-  {340f04b0-479c-4972-a325-e12fd8051be8}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {1f1f37e3-373c-4607-a6f0-5fe5fa5b0502}, !- Handle
-  {340f04b0-479c-4972-a325-e12fd8051be8}, !- Source Object
-  3,                                      !- Outlet Port
-  {cf132bae-a146-45d1-b5d3-258b684b1fc1}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Pipe:Adiabatic,
-  {fb5732ad-517e-49f1-bd1e-de7bfe94972d}, !- Handle
-  Pipe Adiabatic 10,                      !- Name
-  {0889c39b-2914-4bed-9648-5f3151e4c9c0}, !- Inlet Node Name
-  {323c98ae-c0ec-46fb-ba8f-c155f230c722}; !- Outlet Node Name
-
-OS:Node,
-  {88236620-3f76-4385-8d49-34f80534a63a}, !- Handle
-  Node 44,                                !- Name
-  {9839b2d6-e6d6-4c9e-8aa8-2374b2693c45}, !- Inlet Port
-  {0889c39b-2914-4bed-9648-5f3151e4c9c0}; !- Outlet Port
-
-OS:Connection,
-  {9839b2d6-e6d6-4c9e-8aa8-2374b2693c45}, !- Handle
-  {6ade32da-07ab-4793-84fa-6a159b4784bf}, !- Source Object
-  2,                                      !- Outlet Port
-  {88236620-3f76-4385-8d49-34f80534a63a}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {0889c39b-2914-4bed-9648-5f3151e4c9c0}, !- Handle
-  {88236620-3f76-4385-8d49-34f80534a63a}, !- Source Object
-  3,                                      !- Outlet Port
-  {fb5732ad-517e-49f1-bd1e-de7bfe94972d}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {323c98ae-c0ec-46fb-ba8f-c155f230c722}, !- Handle
-  {fb5732ad-517e-49f1-bd1e-de7bfe94972d}, !- Source Object
-  3,                                      !- Outlet Port
-  {cd17b19b-68ba-4c4e-ae13-0771cd7cab49}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:PlantLoop,
-  {076ef8ac-3c83-41ff-a205-b595e3bd04c8}, !- Handle
-  Condenser Water Loop,                   !- Name
-  ,                                       !- Fluid Type
-  0,                                      !- Glycol Concentration
-  ,                                       !- User Defined Fluid Type
-  ,                                       !- Plant Equipment Operation Heating Load
-  ,                                       !- Plant Equipment Operation Cooling Load
-  ,                                       !- Primary Plant Equipment Operation Scheme
-  {6920dd03-069c-4b50-8641-6cf7d7cc16a3}, !- Loop Temperature Setpoint Node Name
-  ,                                       !- Maximum Loop Temperature {C}
-  ,                                       !- Minimum Loop Temperature {C}
-  ,                                       !- Maximum Loop Flow Rate {m3/s}
-  ,                                       !- Minimum Loop Flow Rate {m3/s}
-  Autocalculate,                          !- Plant Loop Volume {m3}
-  {f59b3232-8894-45dd-a5da-a5b39fec38ce}, !- Plant Side Inlet Node Name
-  {60ac4282-3dc2-4498-8e26-09cd0a14fee9}, !- Plant Side Outlet Node Name
-  ,                                       !- Plant Side Branch List Name
-  {427e0ec2-9158-49bb-b6f7-9971c91c57e8}, !- Demand Side Inlet Node Name
-  {3321a378-ee55-4a9c-8347-aad6d6ae3d13}, !- Demand Side Outlet Node Name
-  ,                                       !- Demand Side Branch List Name
-  ,                                       !- Demand Side Connector List Name
-  Optimal,                                !- Load Distribution Scheme
-  {2acdf59a-8e8b-42c1-8ccb-e916f190046e}, !- Availability Manager List Name
-  ,                                       !- Plant Loop Demand Calculation Scheme
-  ,                                       !- Common Pipe Simulation
-  ,                                       !- Pressure Simulation Type
-  ,                                       !- Plant Equipment Operation Heating Load Schedule
-  ,                                       !- Plant Equipment Operation Cooling Load Schedule
-  ,                                       !- Primary Plant Equipment Operation Scheme Schedule
-  ,                                       !- Component Setpoint Operation Scheme Schedule
-  {e0fdffca-6301-4f54-b428-c4934998e276}, !- Demand Mixer Name
-  {7a41d758-0947-46aa-8a08-c38721ed740a}, !- Demand Splitter Name
-  {1df498fd-66a8-41dc-b0e6-7f3899d0f44f}, !- Supply Mixer Name
-  {8220367c-8eaf-494f-a7e7-85e4292c1cbc}; !- Supply Splitter Name
-
-OS:Node,
-  {08fa4ce0-6b5e-4e44-bdc6-ec6ec1013d96}, !- Handle
-  Node 45,                                !- Name
-  {f59b3232-8894-45dd-a5da-a5b39fec38ce}, !- Inlet Port
-  {dd3348b3-91fa-4a33-97c2-9b5d3e339e38}; !- Outlet Port
-
-OS:Node,
-  {6920dd03-069c-4b50-8641-6cf7d7cc16a3}, !- Handle
-  Node 46,                                !- Name
-  {f24128e6-5edd-440f-8b0b-398270e05493}, !- Inlet Port
-  {60ac4282-3dc2-4498-8e26-09cd0a14fee9}; !- Outlet Port
-
-OS:Node,
-  {99b7d845-cbd2-49b9-9a2e-87a9dd03ad9f}, !- Handle
-  Node 47,                                !- Name
-  {9534067b-2c70-4395-b94c-afdeed0738f1}, !- Inlet Port
-  {fd62fc54-02a8-4549-957c-2a1d0aff1451}; !- Outlet Port
-
-OS:Connector:Mixer,
-  {1df498fd-66a8-41dc-b0e6-7f3899d0f44f}, !- Handle
-  Connector Mixer 5,                      !- Name
-  {d499b599-a5dd-42c3-a637-b87bd36be3e6}, !- Outlet Branch Name
-  {4c9c2936-9090-46fd-bd41-55f9df3342e6}, !- Inlet Branch Name 1
-  {f013cc18-1ace-4bdf-8a89-b71d041baaaf}; !- Inlet Branch Name 2
-
-OS:Connector:Splitter,
-  {8220367c-8eaf-494f-a7e7-85e4292c1cbc}, !- Handle
-  Connector Splitter 5,                   !- Name
-  {8f7bdcf3-02a9-46a9-ba36-0de9028eca8d}, !- Inlet Branch Name
-  {9534067b-2c70-4395-b94c-afdeed0738f1}, !- Outlet Branch Name 1
-  {ee34cdd8-3f6c-4a0b-a13c-8f0e440d89ec}; !- Outlet Branch Name 2
-
-OS:Connection,
-  {f59b3232-8894-45dd-a5da-a5b39fec38ce}, !- Handle
-  {076ef8ac-3c83-41ff-a205-b595e3bd04c8}, !- Source Object
-  14,                                     !- Outlet Port
-  {08fa4ce0-6b5e-4e44-bdc6-ec6ec1013d96}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {9534067b-2c70-4395-b94c-afdeed0738f1}, !- Handle
-  {8220367c-8eaf-494f-a7e7-85e4292c1cbc}, !- Source Object
-  3,                                      !- Outlet Port
-  {99b7d845-cbd2-49b9-9a2e-87a9dd03ad9f}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {60ac4282-3dc2-4498-8e26-09cd0a14fee9}, !- Handle
-  {6920dd03-069c-4b50-8641-6cf7d7cc16a3}, !- Source Object
-  3,                                      !- Outlet Port
-  {076ef8ac-3c83-41ff-a205-b595e3bd04c8}, !- Target Object
-  15;                                     !- Inlet Port
-
-OS:Node,
-  {b8f0e964-f113-4144-9ea8-ecc0c9e8c2bf}, !- Handle
-  Node 48,                                !- Name
-  {427e0ec2-9158-49bb-b6f7-9971c91c57e8}, !- Inlet Port
-  {d5d1cb48-f2fd-4c60-9229-fe720360d722}; !- Outlet Port
-
-OS:Node,
-  {1b558b67-fea9-48f8-b2df-4acb5722b3f4}, !- Handle
-  Node 49,                                !- Name
-  {ee4c5354-806f-4174-85a8-fbedcece048f}, !- Inlet Port
-  {3321a378-ee55-4a9c-8347-aad6d6ae3d13}; !- Outlet Port
-
-OS:Node,
-  {c42f02b5-c170-46be-be7b-255b3035805e}, !- Handle
-  Node 50,                                !- Name
-  {12086397-de0c-4be6-9e00-54e14511976c}, !- Inlet Port
-  {e9e0c555-8248-42d1-9ffa-5096205e68f9}; !- Outlet Port
-
-OS:Connector:Mixer,
-  {e0fdffca-6301-4f54-b428-c4934998e276}, !- Handle
-  Connector Mixer 6,                      !- Name
-  {89102007-ab52-4117-84de-742ca8c4354b}, !- Outlet Branch Name
-  {c99f9ee1-c649-402c-ada7-c9aad44b86be}, !- Inlet Branch Name 1
-  {6e83e970-c369-4cec-ab49-6be66652bbdb}; !- Inlet Branch Name 2
-
-OS:Connector:Splitter,
-  {7a41d758-0947-46aa-8a08-c38721ed740a}, !- Handle
-  Connector Splitter 6,                   !- Name
-  {62ead8f7-fb4a-49af-ae70-f3cd380dacd2}, !- Inlet Branch Name
-  {12086397-de0c-4be6-9e00-54e14511976c}, !- Outlet Branch Name 1
-  {a24fa0bb-ae75-4261-813c-6e8f0402d38e}; !- Outlet Branch Name 2
-
-OS:Connection,
-  {427e0ec2-9158-49bb-b6f7-9971c91c57e8}, !- Handle
-  {076ef8ac-3c83-41ff-a205-b595e3bd04c8}, !- Source Object
-  17,                                     !- Outlet Port
-  {b8f0e964-f113-4144-9ea8-ecc0c9e8c2bf}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {12086397-de0c-4be6-9e00-54e14511976c}, !- Handle
-  {7a41d758-0947-46aa-8a08-c38721ed740a}, !- Source Object
-  3,                                      !- Outlet Port
-  {c42f02b5-c170-46be-be7b-255b3035805e}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {3321a378-ee55-4a9c-8347-aad6d6ae3d13}, !- Handle
-  {1b558b67-fea9-48f8-b2df-4acb5722b3f4}, !- Source Object
-  3,                                      !- Outlet Port
-  {076ef8ac-3c83-41ff-a205-b595e3bd04c8}, !- Target Object
-  18;                                     !- Inlet Port
-
-OS:Sizing:Plant,
-  {bd170db3-e6f6-4b40-ab41-f574d9fd6018}, !- Handle
-  {076ef8ac-3c83-41ff-a205-b595e3bd04c8}, !- Plant or Condenser Loop Name
-  Condenser,                              !- Loop Type
-  29.4,                                   !- Design Loop Exit Temperature {C}
-  5.6,                                    !- Loop Design Temperature Difference {deltaC}
-  NonCoincident,                          !- Sizing Option
-  1,                                      !- Zone Timesteps in Averaging Window
-  None;                                   !- Coincident Sizing Factor Mode
-
-OS:AvailabilityManagerAssignmentList,
-  {2acdf59a-8e8b-42c1-8ccb-e916f190046e}, !- Handle
-  Plant Loop 1 AvailabilityManagerAssignmentList 2; !- Name
-
-OS:CoolingTower:SingleSpeed,
-  {e48d9073-0d33-4101-abc8-0fafb6ad0649}, !- Handle
-  Cooling Tower Single Speed 1,           !- Name
-  {fd62fc54-02a8-4549-957c-2a1d0aff1451}, !- Water Inlet Node Name
-  {5ff3ae4c-d78d-4589-a6c5-f1a0fa5c0971}, !- Water Outlet Node Name
-  autosize,                               !- Design Water Flow Rate {m3/s}
-  autosize,                               !- Design Air Flow Rate {m3/s}
-  autosize,                               !- Fan Power at Design Air Flow Rate {W}
-  autosize,                               !- U-Factor Times Area Value at Design Air Flow Rate {W/K}
-  autosize,                               !- Air Flow Rate in Free Convection Regime {m3/s}
-  autosize,                               !- U-Factor Times Area Value at Free Convection Air Flow Rate {W/K}
-  UFactorTimesAreaAndDesignWaterFlowRate, !- Performance Input Method
-  ,                                       !- Nominal Capacity {W}
-  0,                                      !- Free Convection Capacity {W}
-  0,                                      !- Basin Heater Capacity {W/K}
-  2,                                      !- Basin Heater Setpoint Temperature {C}
-  ,                                       !- Basin Heater Operating Schedule Name
-  LossFactor,                             !- Evaporation Loss Mode
-  0.2,                                    !- Evaporation Loss Factor {percent/K}
-  0.008,                                  !- Drift Loss Percent {percent}
-  ConcentrationRatio,                     !- Blowdown Calculation Mode
-  3,                                      !- Blowdown Concentration Ratio
-  ,                                       !- Blowdown Makeup Water Usage Schedule Name
-  ,                                       !- Outdoor Air Inlet Node Name
-  FanCycling,                             !- Capacity Control
-  1,                                      !- Number of Cells
-  MinimalCell,                            !- Cell Control
-  0.33,                                   !- Cell Minimum  Water Flow Rate Fraction
-  2.5,                                    !- Cell Maximum Water Flow Rate Fraction
-  1,                                      !- Sizing Factor
-  0.1,                                    !- Free Convection Air Flow Rate Sizing Factor
-  0.1,                                    !- Free Convection U-Factor Times Area Value Sizing Factor
-  1.25,                                   !- Heat Rejection Capacity and Nominal Capacity Sizing Ratio
-  0.1,                                    !- Free Convection Nominal Capacity Sizing Factor
-  35,                                     !- Design Inlet Air Dry-Bulb Temperature {C}
-  25.6,                                   !- Design Inlet Air Wet-Bulb Temperature {C}
-  autosize,                               !- Design Approach Temperature {deltaC}
-  autosize,                               !- Design Range Temperature {deltaC}
-  General;                                !- End-Use Subcategory
-
-OS:Node,
-  {a4b10d87-2a25-47da-8bf0-e6f981868b78}, !- Handle
-  Node 51,                                !- Name
-  {5ff3ae4c-d78d-4589-a6c5-f1a0fa5c0971}, !- Inlet Port
-  {4c9c2936-9090-46fd-bd41-55f9df3342e6}; !- Outlet Port
-
-OS:Connection,
-  {fd62fc54-02a8-4549-957c-2a1d0aff1451}, !- Handle
-  {99b7d845-cbd2-49b9-9a2e-87a9dd03ad9f}, !- Source Object
-  3,                                      !- Outlet Port
-  {e48d9073-0d33-4101-abc8-0fafb6ad0649}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {5ff3ae4c-d78d-4589-a6c5-f1a0fa5c0971}, !- Handle
-  {e48d9073-0d33-4101-abc8-0fafb6ad0649}, !- Source Object
-  3,                                      !- Outlet Port
-  {a4b10d87-2a25-47da-8bf0-e6f981868b78}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {4c9c2936-9090-46fd-bd41-55f9df3342e6}, !- Handle
-  {a4b10d87-2a25-47da-8bf0-e6f981868b78}, !- Source Object
-  3,                                      !- Outlet Port
-  {1df498fd-66a8-41dc-b0e6-7f3899d0f44f}, !- Target Object
-  3;                                      !- Inlet Port
-
-OS:Pipe:Adiabatic,
-  {b44adfa2-a490-46f5-b171-b546eab6b34b}, !- Handle
-  Pipe Adiabatic 11,                      !- Name
-  {f48bb196-e898-4f24-bc9f-5480af51cd73}, !- Inlet Node Name
-  {be679984-dca0-4226-aaa6-c0bebdfd2ee3}; !- Outlet Node Name
-
-OS:Node,
-  {25c534bb-0068-4b62-b6ac-915d764bf2d4}, !- Handle
-  Node 52,                                !- Name
-  {ee34cdd8-3f6c-4a0b-a13c-8f0e440d89ec}, !- Inlet Port
-  {f48bb196-e898-4f24-bc9f-5480af51cd73}; !- Outlet Port
-
-OS:Connection,
-  {ee34cdd8-3f6c-4a0b-a13c-8f0e440d89ec}, !- Handle
-  {8220367c-8eaf-494f-a7e7-85e4292c1cbc}, !- Source Object
-  4,                                      !- Outlet Port
-  {25c534bb-0068-4b62-b6ac-915d764bf2d4}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Node,
-  {64d59785-c053-4ddd-827b-9625a8c653ac}, !- Handle
-  Node 53,                                !- Name
-  {be679984-dca0-4226-aaa6-c0bebdfd2ee3}, !- Inlet Port
-  {f013cc18-1ace-4bdf-8a89-b71d041baaaf}; !- Outlet Port
-
-OS:Connection,
-  {f48bb196-e898-4f24-bc9f-5480af51cd73}, !- Handle
-  {25c534bb-0068-4b62-b6ac-915d764bf2d4}, !- Source Object
-  3,                                      !- Outlet Port
-  {b44adfa2-a490-46f5-b171-b546eab6b34b}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {be679984-dca0-4226-aaa6-c0bebdfd2ee3}, !- Handle
-  {b44adfa2-a490-46f5-b171-b546eab6b34b}, !- Source Object
-  3,                                      !- Outlet Port
-  {64d59785-c053-4ddd-827b-9625a8c653ac}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {f013cc18-1ace-4bdf-8a89-b71d041baaaf}, !- Handle
-  {64d59785-c053-4ddd-827b-9625a8c653ac}, !- Source Object
-  3,                                      !- Outlet Port
-  {1df498fd-66a8-41dc-b0e6-7f3899d0f44f}, !- Target Object
-  4;                                      !- Inlet Port
-
-OS:Pipe:Adiabatic,
-  {cc8906ec-c03d-4c10-9c5c-2058cc346d79}, !- Handle
-  Pipe Adiabatic 12,                      !- Name
-  {a7e1820d-8968-4769-9863-e821dfcdf2af}, !- Inlet Node Name
-  {f24128e6-5edd-440f-8b0b-398270e05493}; !- Outlet Node Name
-
-OS:Node,
-  {3047ae0e-4d69-48e5-b32f-3d8ca7d35bf5}, !- Handle
-  Node 54,                                !- Name
-  {d499b599-a5dd-42c3-a637-b87bd36be3e6}, !- Inlet Port
-  {a7e1820d-8968-4769-9863-e821dfcdf2af}; !- Outlet Port
-
-OS:Connection,
-  {d499b599-a5dd-42c3-a637-b87bd36be3e6}, !- Handle
-  {1df498fd-66a8-41dc-b0e6-7f3899d0f44f}, !- Source Object
-  2,                                      !- Outlet Port
-  {3047ae0e-4d69-48e5-b32f-3d8ca7d35bf5}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {a7e1820d-8968-4769-9863-e821dfcdf2af}, !- Handle
-  {3047ae0e-4d69-48e5-b32f-3d8ca7d35bf5}, !- Source Object
-  3,                                      !- Outlet Port
-  {cc8906ec-c03d-4c10-9c5c-2058cc346d79}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {f24128e6-5edd-440f-8b0b-398270e05493}, !- Handle
-  {cc8906ec-c03d-4c10-9c5c-2058cc346d79}, !- Source Object
-  3,                                      !- Outlet Port
-  {6920dd03-069c-4b50-8641-6cf7d7cc16a3}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Pump:VariableSpeed,
-  {ef936377-bd97-4654-bb5a-532d7ff72cd6}, !- Handle
-  Pump Variable Speed 3,                  !- Name
-  {dd3348b3-91fa-4a33-97c2-9b5d3e339e38}, !- Inlet Node Name
-  {940be4a4-d347-4496-8e69-81748b66f334}, !- Outlet Node Name
-  ,                                       !- Rated Flow Rate {m3/s}
-  ,                                       !- Rated Pump Head {Pa}
-  ,                                       !- Rated Power Consumption {W}
-  ,                                       !- Motor Efficiency
-  ,                                       !- Fraction of Motor Inefficiencies to Fluid Stream
-  ,                                       !- Coefficient 1 of the Part Load Performance Curve
-  ,                                       !- Coefficient 2 of the Part Load Performance Curve
-  ,                                       !- Coefficient 3 of the Part Load Performance Curve
-  ,                                       !- Coefficient 4 of the Part Load Performance Curve
-  ,                                       !- Minimum Flow Rate {m3/s}
-  Intermittent,                           !- Pump Control Type
-  ,                                       !- Pump Flow Rate Schedule Name
-  ,                                       !- Pump Curve Name
-  ,                                       !- Impeller Diameter {m}
-  ,                                       !- VFD Control Type
-  ,                                       !- Pump RPM Schedule Name
-  ,                                       !- Minimum Pressure Schedule {Pa}
-  ,                                       !- Maximum Pressure Schedule {Pa}
-  ,                                       !- Minimum RPM Schedule {rev/min}
-  ,                                       !- Maximum RPM Schedule {rev/min}
-  ,                                       !- Zone Name
-  0.5,                                    !- Skin Loss Radiative Fraction
-  PowerPerFlowPerPressure,                !- Design Power Sizing Method
-  348701.1,                               !- Design Electric Power per Unit Flow Rate {W/(m3/s)}
-  1.282051282,                            !- Design Shaft Power per Unit Flow Rate per Unit Head {W-s/m3-Pa}
-  0,                                      !- Design Minimum Flow Rate Fraction
-  General;                                !- End-Use Subcategory
-
-OS:Node,
-  {6135bcdc-4140-43be-8c47-3aa63948d1b1}, !- Handle
-  Node 55,                                !- Name
-  {940be4a4-d347-4496-8e69-81748b66f334}, !- Inlet Port
-  {8f7bdcf3-02a9-46a9-ba36-0de9028eca8d}; !- Outlet Port
-
-OS:Connection,
-  {dd3348b3-91fa-4a33-97c2-9b5d3e339e38}, !- Handle
-  {08fa4ce0-6b5e-4e44-bdc6-ec6ec1013d96}, !- Source Object
-  3,                                      !- Outlet Port
-  {ef936377-bd97-4654-bb5a-532d7ff72cd6}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {940be4a4-d347-4496-8e69-81748b66f334}, !- Handle
-  {ef936377-bd97-4654-bb5a-532d7ff72cd6}, !- Source Object
-  3,                                      !- Outlet Port
-  {6135bcdc-4140-43be-8c47-3aa63948d1b1}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {8f7bdcf3-02a9-46a9-ba36-0de9028eca8d}, !- Handle
-  {6135bcdc-4140-43be-8c47-3aa63948d1b1}, !- Source Object
-  3,                                      !- Outlet Port
-  {8220367c-8eaf-494f-a7e7-85e4292c1cbc}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Node,
-  {2a26d2b3-865f-4c7a-9952-8650a801410b}, !- Handle
-  Node 56,                                !- Name
-  {172cbd65-9023-4663-9633-84821738aa96}, !- Inlet Port
-  {c99f9ee1-c649-402c-ada7-c9aad44b86be}; !- Outlet Port
-
-OS:Connection,
-  {e9e0c555-8248-42d1-9ffa-5096205e68f9}, !- Handle
-  {c42f02b5-c170-46be-be7b-255b3035805e}, !- Source Object
-  3,                                      !- Outlet Port
-  {51aa35f8-d68b-40ae-8a07-25d682744be6}, !- Target Object
-  17;                                     !- Inlet Port
-
-OS:Connection,
-  {172cbd65-9023-4663-9633-84821738aa96}, !- Handle
-  {51aa35f8-d68b-40ae-8a07-25d682744be6}, !- Source Object
-  18,                                     !- Outlet Port
-  {2a26d2b3-865f-4c7a-9952-8650a801410b}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {c99f9ee1-c649-402c-ada7-c9aad44b86be}, !- Handle
-  {2a26d2b3-865f-4c7a-9952-8650a801410b}, !- Source Object
-  3,                                      !- Outlet Port
-  {e0fdffca-6301-4f54-b428-c4934998e276}, !- Target Object
-  3;                                      !- Inlet Port
-
-OS:Pipe:Adiabatic,
-  {d695d168-d976-4fef-bcf1-150441d7e579}, !- Handle
-  Pipe Adiabatic 13,                      !- Name
-  {6b0ab386-35de-4231-a1c2-3a7ff0f57ca5}, !- Inlet Node Name
-  {294cffe2-07ac-4b30-81ba-3d179a06fc36}; !- Outlet Node Name
-
-OS:Node,
-  {d84dfacd-2d88-4b79-ae0d-a798bbebf040}, !- Handle
-  Node 57,                                !- Name
-  {a24fa0bb-ae75-4261-813c-6e8f0402d38e}, !- Inlet Port
-  {6b0ab386-35de-4231-a1c2-3a7ff0f57ca5}; !- Outlet Port
-
-OS:Connection,
-  {a24fa0bb-ae75-4261-813c-6e8f0402d38e}, !- Handle
-  {7a41d758-0947-46aa-8a08-c38721ed740a}, !- Source Object
-  4,                                      !- Outlet Port
-  {d84dfacd-2d88-4b79-ae0d-a798bbebf040}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Node,
-  {9cf76ad0-e000-40e9-9a15-cd1ae02a5e7a}, !- Handle
-  Node 58,                                !- Name
-  {294cffe2-07ac-4b30-81ba-3d179a06fc36}, !- Inlet Port
-  {6e83e970-c369-4cec-ab49-6be66652bbdb}; !- Outlet Port
-
-OS:Connection,
-  {6b0ab386-35de-4231-a1c2-3a7ff0f57ca5}, !- Handle
-  {d84dfacd-2d88-4b79-ae0d-a798bbebf040}, !- Source Object
-  3,                                      !- Outlet Port
-  {d695d168-d976-4fef-bcf1-150441d7e579}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {294cffe2-07ac-4b30-81ba-3d179a06fc36}, !- Handle
-  {d695d168-d976-4fef-bcf1-150441d7e579}, !- Source Object
-  3,                                      !- Outlet Port
-  {9cf76ad0-e000-40e9-9a15-cd1ae02a5e7a}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {6e83e970-c369-4cec-ab49-6be66652bbdb}, !- Handle
-  {9cf76ad0-e000-40e9-9a15-cd1ae02a5e7a}, !- Source Object
-  3,                                      !- Outlet Port
-  {e0fdffca-6301-4f54-b428-c4934998e276}, !- Target Object
-  4;                                      !- Inlet Port
-
-OS:Pipe:Adiabatic,
-  {bf7a40aa-017b-4c40-8c7e-da92c8ec9f0c}, !- Handle
-  Pipe Adiabatic 14,                      !- Name
-  {d5d1cb48-f2fd-4c60-9229-fe720360d722}, !- Inlet Node Name
-  {b86d0ced-adf9-49b3-b356-b216a5a264dc}; !- Outlet Node Name
-
-OS:Node,
-  {57f81d37-0f9e-4901-8fd1-747b79c7d0b5}, !- Handle
-  Node 59,                                !- Name
-  {b86d0ced-adf9-49b3-b356-b216a5a264dc}, !- Inlet Port
-  {62ead8f7-fb4a-49af-ae70-f3cd380dacd2}; !- Outlet Port
-
-OS:Connection,
-  {d5d1cb48-f2fd-4c60-9229-fe720360d722}, !- Handle
-  {b8f0e964-f113-4144-9ea8-ecc0c9e8c2bf}, !- Source Object
-  3,                                      !- Outlet Port
-  {bf7a40aa-017b-4c40-8c7e-da92c8ec9f0c}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {b86d0ced-adf9-49b3-b356-b216a5a264dc}, !- Handle
-  {bf7a40aa-017b-4c40-8c7e-da92c8ec9f0c}, !- Source Object
-  3,                                      !- Outlet Port
-  {57f81d37-0f9e-4901-8fd1-747b79c7d0b5}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {62ead8f7-fb4a-49af-ae70-f3cd380dacd2}, !- Handle
-  {57f81d37-0f9e-4901-8fd1-747b79c7d0b5}, !- Source Object
-  3,                                      !- Outlet Port
-  {7a41d758-0947-46aa-8a08-c38721ed740a}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Pipe:Adiabatic,
-  {50460716-8148-4e9f-adac-fd1bb748e37d}, !- Handle
-  Pipe Adiabatic 15,                      !- Name
-  {067ac903-0e4b-439d-9783-a188d6c144e6}, !- Inlet Node Name
-  {ee4c5354-806f-4174-85a8-fbedcece048f}; !- Outlet Node Name
-
-OS:Node,
-  {7b20b99f-a0b2-4655-a05a-d6ce830de384}, !- Handle
-  Node 60,                                !- Name
-  {89102007-ab52-4117-84de-742ca8c4354b}, !- Inlet Port
-  {067ac903-0e4b-439d-9783-a188d6c144e6}; !- Outlet Port
-
-OS:Connection,
-  {89102007-ab52-4117-84de-742ca8c4354b}, !- Handle
-  {e0fdffca-6301-4f54-b428-c4934998e276}, !- Source Object
-  2,                                      !- Outlet Port
-  {7b20b99f-a0b2-4655-a05a-d6ce830de384}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {067ac903-0e4b-439d-9783-a188d6c144e6}, !- Handle
-  {7b20b99f-a0b2-4655-a05a-d6ce830de384}, !- Source Object
-  3,                                      !- Outlet Port
-  {50460716-8148-4e9f-adac-fd1bb748e37d}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:Connection,
-  {ee4c5354-806f-4174-85a8-fbedcece048f}, !- Handle
-  {50460716-8148-4e9f-adac-fd1bb748e37d}, !- Source Object
-  3,                                      !- Outlet Port
-  {1b558b67-fea9-48f8-b2df-4acb5722b3f4}, !- Target Object
-  2;                                      !- Inlet Port
-
-OS:SetpointManager:FollowOutdoorAirTemperature,
-  {d68ed49d-738c-42e0-9add-506b1352cc11}, !- Handle
-  Setpoint Manager Follow Outdoor Air Temperature 1, !- Name
-  Temperature,                            !- Control Variable
-  OutdoorAirWetBulb,                      !- Reference Temperature Type
-  1.5,                                    !- Offset Temperature Difference {deltaC}
-  80,                                     !- Maximum Setpoint Temperature {C}
-  6,                                      !- Minimum Setpoint Temperature {C}
-  {6920dd03-069c-4b50-8641-6cf7d7cc16a3}; !- Setpoint Node or NodeList Name
+OS:DefaultScheduleSet,
+  {c9718c50-11c5-4d48-9b33-69b74e122918}, !- Handle
+  Cooling Setpoint,                       !- Name
+  ,                                       !- Hours of Operation Schedule Name
+  ,                                       !- Number of People Schedule Name
+  ,                                       !- People Activity Level Schedule Name
+  ,                                       !- Lighting Schedule Name
+  ,                                       !- Electric Equipment Schedule Name
+  ,                                       !- Gas Equipment Schedule Name
+  ,                                       !- Hot Water Equipment Schedule Name
+  ,                                       !- Infiltration Schedule Name
+  ,                                       !- Steam Equipment Schedule Name
+  ;                                       !- Other Equipment Schedule Name
+
+OS:ScheduleTypeLimits,
+  {25803bf8-7b0f-453b-af84-d6c646c35c65}, !- Handle
+  Dimensionless,                          !- Name
+  ,                                       !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous;                             !- Numeric Type
+
+OS:ScheduleTypeLimits,
+  {b701323f-5523-41ad-883f-b84876c918b0}, !- Handle
+  Dimensionless 1,                        !- Name
+  -1,                                     !- Lower Limit Value
+  1,                                      !- Upper Limit Value
+  Continuous;                             !- Numeric Type
+
+OS:ScheduleTypeLimits,
+  {a4f3a55e-cf37-43d3-979e-502ac483892a}, !- Handle
+  Integer,                                !- Name
+  0,                                      !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Discrete;                               !- Numeric Type
+
+OS:ScheduleTypeLimits,
+  {e110a78a-7242-4929-a0ce-2c568ee877e2}, !- Handle
+  Dimensionless 2,                        !- Name
+  0,                                      !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous;                             !- Numeric Type
+
+OS:ScheduleTypeLimits,
+  {0dfe28a5-5f5f-4580-95ae-c70208c4510e}, !- Handle
+  Fractional,                             !- Name
+  0,                                      !- Lower Limit Value
+  1,                                      !- Upper Limit Value
+  Continuous;                             !- Numeric Type
+
+OS:ScheduleTypeLimits,
+  {6140c5bb-5fd0-490f-8a18-71568f7e4738}, !- Handle
+  Integer 1,                              !- Name
+  0,                                      !- Lower Limit Value
+  4,                                      !- Upper Limit Value
+  Discrete;                               !- Numeric Type
+
+OS:ScheduleTypeLimits,
+  {13ef6fe7-da22-42f4-ae66-f3604f05ae7d}, !- Handle
+  Dimensionless 3,                        !- Name
+  0.1,                                    !- Lower Limit Value
+  1000,                                   !- Upper Limit Value
+  Continuous;                             !- Numeric Type
+
+OS:ScheduleTypeLimits,
+  {31551332-7e94-4a7e-866c-584c1e106d3a}, !- Handle
+  Capacity,                               !- Name
+  0,                                      !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  Capacity;                               !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {fc88d7d3-b570-4efe-8a1c-586d625ad05e}, !- Handle
+  ClothingInsulation,                     !- Name
+  0,                                      !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  ClothingInsulation;                     !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {da2ec41e-f5a0-49da-b3a1-101626763427}, !- Handle
+  ControlMode,                            !- Name
+  0,                                      !- Lower Limit Value
+  1,                                      !- Upper Limit Value
+  Discrete,                               !- Numeric Type
+  ControlMode;                            !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {fb16dfd3-9593-400d-a0f4-cc318ca571e0}, !- Handle
+  DeltaTemperature,                       !- Name
+  ,                                       !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  DeltaTemperature;                       !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {854815b3-2f9a-477f-af76-38f257909ca5}, !- Handle
+  Dimensionless 4,                        !- Name
+  0,                                      !- Lower Limit Value
+  1,                                      !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  Dimensionless;                          !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {40f15686-e079-48ab-a379-c690e48c0012}, !- Handle
+  LinearPowerDensity,                     !- Name
+  0,                                      !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  LinearPowerDensity;                     !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {fdc8a272-a82c-4a94-9c98-edb5d5fc9bcd}, !- Handle
+  MassFlowRate,                           !- Name
+  ,                                       !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  MassFlowRate;                           !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {136d0744-0370-453a-a3ca-f410e41a8836}, !- Handle
+  Percent,                                !- Name
+  0,                                      !- Lower Limit Value
+  100,                                    !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  Percent;                                !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {be44510e-d68d-40e9-aa1c-404532b391a8}, !- Handle
+  Pressure,                               !- Name
+  ,                                       !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  Pressure;                               !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {99105563-2011-404b-967d-a5fce5bcb347}, !- Handle
+  RotationsPerMinute,                     !- Name
+  ,                                       !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  RotationsPerMinute;                     !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {d18167c4-8cb4-4d94-82ba-ef52d17908cd}, !- Handle
+  Temperature 1,                          !- Name
+  ,                                       !- Lower Limit Value
+  0,                                      !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  Temperature;                            !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {b4455b0d-f283-4543-841e-b0d2f6e3f9e1}, !- Handle
+  Temperature 2,                          !- Name
+  0,                                      !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  Temperature;                            !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {b379af5a-c658-4863-965c-5d523d02c150}, !- Handle
+  Temperature 3,                          !- Name
+  0,                                      !- Lower Limit Value
+  100,                                    !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  Temperature;                            !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {f7b8e83e-3578-4c70-98b0-8aef1a2100f2}, !- Handle
+  Velocity,                               !- Name
+  0,                                      !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  Velocity;                               !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {0aaec51e-19d0-43e0-948f-fe659543d461}, !- Handle
+  VolumetricFlowRate,                     !- Name
+  0,                                      !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  VolumetricFlowRate;                     !- Unit Type
+
+OS:Schedule:Ruleset,
+  {87088077-6263-430e-942d-5fa00f24c719}, !- Handle
+  Schedule Ruleset 1,                     !- Name
+  {25803bf8-7b0f-453b-af84-d6c646c35c65}, !- Schedule Type Limits Name
+  {a6ff3e83-14ca-4a9a-bd83-f8e716aee133}; !- Default Day Schedule Name
+
+OS:Schedule:Day,
+  {a6ff3e83-14ca-4a9a-bd83-f8e716aee133}, !- Handle
+  Schedule Day 1,                         !- Name
+  {25803bf8-7b0f-453b-af84-d6c646c35c65}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  0.3;                                    !- Value Until Time 1
+
+OS:Schedule:Ruleset,
+  {e0bcaa35-1089-4f1a-8593-12d0640c82ac}, !- Handle
+  Cooling Setpoint,                       !- Name
+  {b379af5a-c658-4863-965c-5d523d02c150}, !- Schedule Type Limits Name
+  {e4525d12-79e6-4ebd-8f36-529f6b17d6d7}; !- Default Day Schedule Name
+
+OS:Schedule:Day,
+  {e4525d12-79e6-4ebd-8f36-529f6b17d6d7}, !- Handle
+  Cooling Setpoint,                       !- Name
+  {b379af5a-c658-4863-965c-5d523d02c150}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  24.0957327560241;                       !- Value Until Time 1
+
+OS:Schedule:Ruleset,
+  {58bcafa7-0277-454b-9369-19329174e94c}, !- Handle
+  Heating Setpoint,                       !- Name
+  {b379af5a-c658-4863-965c-5d523d02c150}, !- Schedule Type Limits Name
+  {7adb065e-bd3f-477d-b4f8-5c52233a7f24}; !- Default Day Schedule Name
+
+OS:Schedule:Day,
+  {7adb065e-bd3f-477d-b4f8-5c52233a7f24}, !- Handle
+  Heating Setpoint,                       !- Name
+  {b379af5a-c658-4863-965c-5d523d02c150}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  19.9998516666667;                       !- Value Until Time 1
+
+OS:ThermostatSetpoint:DualSetpoint,
+  {35c725d2-db9e-4ee7-aef9-cd59b13e743c}, !- Handle
+  Thermostat Setpoint Dual Setpoint 1,    !- Name
+  {58bcafa7-0277-454b-9369-19329174e94c}, !- Heating Setpoint Temperature Schedule Name
+  {e0bcaa35-1089-4f1a-8593-12d0640c82ac}; !- Cooling Setpoint Temperature Schedule Name
 

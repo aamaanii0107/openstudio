@@ -1,0 +1,2708 @@
+[openstudio.CLI] <-2> Setting Log Level to Debug (-2)
+[openstudio.workflow.OSWorkflow] <Debug> Removing existing run directory: C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources/run
+[openstudio.workflow.OSWorkflow] <Debug> Registering that the workflow has started with the adapter
+[openstudio.workflow.OSWorkflow] <Debug> Initialization - selected = true
+[38;2;000;128;000m
+┌────────────────────────────────────────────────────────────────────────────────┐
+│                         Starting State Initialization                          │
+└────────────────────────────────────────────────────────────────────────────────┘[0m
+[openstudio.workflow.OSWorkflow] <Debug> The root_dir for the datapoint is C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources
+[openstudio.workflow.OSWorkflow] <Debug> Removing existing generated files directory: C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources/generated_files
+[openstudio.workflow.OSWorkflow] <Debug> Creating generated files directory: C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources/generated_files
+[openstudio.workflow.OSWorkflow] <Debug> Removing existing reports directory: C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources/reports
+[openstudio.workflow.OSWorkflow] <Debug> Finding and loading the seed file
+[openstudio.worklow.Util] <Info> Loading OSM model
+[openstudio.worklow.Util] <Info> Reading in OSM model C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/seed_modelchicago.osm
+[openstudio.osversion.VersionTranslator] <Debug> Starting translation from Version 3.8.0.
+[openstudio.osversion.VersionTranslator] <Debug> Initial model has 440 objects.
+[openstudio.osversion.VersionTranslator] <Debug> Final model has 440 objects in IDF form.
+[utilities.idf.Workspace] <Debug> Workspace::isValid called.
+[openstudio.osversion.VersionTranslator] <Debug> Final model has 440 objects in Model form.
+[openstudio.workflow.OSWorkflow] <Debug> Initialize the weather file from osw
+[openstudio.workflow.OSWorkflow] <Debug> Search for weather file defined by osw USA_IL_Chicago.OHare.Intl.AP.725300_TMYx.2009-2023.epw
+[openstudio.EpwFile] <Warn> Expected 70 design condition fields rather than the 81 fields in the EPW file 'C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources/files/USA_IL_Chicago.OHare.Intl.AP.725300_TMYx.2009-2023.epw'. Design conditions will not be parsed.
+[openstudio.EpwFile] <Debug> No Daylightings Saving start Date
+[openstudio.EpwFile] <Info> Successive data points (2016-Jan-31 to 2011-Feb-01, ending on line 753) are greater than 1 day apart in EPW file 'C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources/files/USA_IL_Chicago.OHare.Intl.AP.725300_TMYx.2009-2023.epw'. Data will be treated as typical (TMY)
+[38;2;000;128;000m#######################Returned from State Initialization#######################[0m
+[openstudio.workflow.OSWorkflow] <Debug> OpenStudioMeasures - selected = true
+[38;2;000;128;000m
+┌────────────────────────────────────────────────────────────────────────────────┐
+│                       Starting State OpenStudioMeasures                        │
+└────────────────────────────────────────────────────────────────────────────────┘[0m
+[openstudio.workflow.OSWorkflow] <Info> Beginning to execute OpenStudio Measures
+[openstudio.workflow.OSWorkflow] <Debug> Finding measures of type ModelMeasure
+[openstudio.workflow.OSWorkflow] <Info> Finished applying OpenStudio Measures.
+[38;2;000;128;000m#####################Returned from State OpenStudioMeasures#####################[0m
+[openstudio.workflow.OSWorkflow] <Debug> Translator - selected = true
+[38;2;000;128;000m
+┌────────────────────────────────────────────────────────────────────────────────┐
+│                           Starting State Translator                            │
+└────────────────────────────────────────────────────────────────────────────────┘[0m
+[openstudio.workflow.OSWorkflow] <Info> Beginning the translation to IDF
+[openstudio.model.SimulationControl] <Debug> You have AirLoopHVAC(s) and design day(s), and SimulationControl::DoSystemSizingCalculation is defaulted: assuming on.
+[openstudio.energyplus.ForwardTranslator] <Warn> OS_ProgramControl is not currently translated
+[openstudio.workflow.OSWorkflow] <Info> Successfully translated to IDF
+[38;2;000;128;000m#########################Returned from State Translator#########################[0m
+[openstudio.workflow.OSWorkflow] <Debug> EnergyPlusMeasures - selected = true
+[38;2;000;128;000m
+┌────────────────────────────────────────────────────────────────────────────────┐
+│                       Starting State EnergyPlusMeasures                        │
+└────────────────────────────────────────────────────────────────────────────────┘[0m
+[openstudio.workflow.OSWorkflow] <Info> Beginning to execute EnergyPlus Measures.
+[openstudio.workflow.OSWorkflow] <Debug> Finding measures of type EnergyPlusMeasure
+[openstudio.workflow.OSWorkflow] <Info> Finished applying EnergyPlus Measures.
+[38;2;000;128;000m#####################Returned from State EnergyPlusMeasures#####################[0m
+[openstudio.workflow.OSWorkflow] <Debug> PreProcess - selected = true
+[38;2;000;128;000m
+┌────────────────────────────────────────────────────────────────────────────────┐
+│                           Starting State PreProcess                            │
+└────────────────────────────────────────────────────────────────────────────────┘[0m
+[openstudio.workflow.OSWorkflow] <Info> Beginning to collect output requests from Reporting measures.
+[openstudio.workflow.OSWorkflow] <Debug> Finding measures of type ReportingMeasure
+[openstudio.workflow.OSWorkflow] <Debug> Running step 0
+[openstudio.workflow.OSWorkflow] <Debug> Find model's weather file and update LastEpwFilePath
+[openstudio.workflow.OSWorkflow] <Debug> Search for weather file C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources/files/USA_IL_Chicago.OHare.Intl.AP.725300_TMYx.2009-2023.epw
+[openstudio.workflow.OSWorkflow] <Debug> Creating run directory for measure in 'C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources/run/000_openstudio_results'
+[openstudio.workflow.OSWorkflow] <Debug> Found openstudio_results at primaryScriptPath: 'C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources/measures/openstudio_results/measure.rb'
+[openstudio.workflow.OSWorkflow] <Debug> Class Name: OpenStudioResults
+[openstudio.workflow.OSWorkflow] <Debug> Measure Script Path: C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources/measures/openstudio_results/measure.rb
+[openstudio.workflow.OSWorkflow] <Debug> Measure Type: ReportingMeasure
+[openstudio.workflow.OSWorkflow] <Debug> Measure Language: Ruby
+[ApplicationPathHelpers] <Debug> getOpenStudioModule, szPath = 'C:\openstudioapplication-1.8.0\bin\openstudiolib.dll'
+[PathHelpers] <Debug> completeAndNormalize: result = C:/openstudioapplication-1.8.0/bin/openstudiolib.dll
+[ApplicationPathHelpers] <Debug> getOpenStudioModule, found 'C:/openstudioapplication-1.8.0/bin/openstudiolib.dll'
+[ruby] <Debug> Found system gem bundler 2.4.10, overrides embedded gem
+[ruby] <Debug> Found system gem matrix 0.4.2, overrides embedded gem
+[ruby] <Debug> Found system gem rexml 3.2.5, overrides embedded gem
+[ruby] <Debug> Adding dependency on abbrev '~> 0.1.1'
+[ruby] <Debug> Adding dependency on base64 '~> 0.1.1'
+[ruby] <Debug> Adding dependency on benchmark '~> 0.2.1'
+[ruby] <Debug> Adding dependency on bigdecimal '~> 3.1.3'
+[ruby] <Debug> Adding dependency on bundler '~> 2.4.10'
+[ruby] <Debug> Adding dependency on cgi '~> 0.3.6'
+[ruby] <Debug> Adding dependency on csv '~> 3.2.6'
+[ruby] <Debug> Adding dependency on date '~> 3.3.3'
+[ruby] <Debug> Adding dependency on delegate '~> 0.3.0'
+[ruby] <Debug> Adding dependency on did_you_mean '~> 1.6.3'
+[ruby] <Debug> Adding dependency on digest '~> 3.1.1'
+[ruby] <Debug> Adding dependency on drb '~> 2.1.1'
+[ruby] <Debug> Adding dependency on english '~> 0.7.2'
+[ruby] <Debug> Adding dependency on erb '~> 4.0.2'
+[ruby] <Debug> Adding dependency on error_highlight '~> 0.5.1'
+[ruby] <Debug> Adding dependency on etc '~> 1.4.2'
+[ruby] <Debug> Adding dependency on fcntl '~> 1.0.2'
+[ruby] <Debug> Adding dependency on fiddle '~> 1.1.1'
+[ruby] <Debug> Adding dependency on fileutils '~> 1.7.0'
+[ruby] <Debug> Adding dependency on find '~> 0.1.1'
+[ruby] <Debug> Adding dependency on forwardable '~> 1.3.3'
+[ruby] <Debug> Adding dependency on getoptlong '~> 0.2.0'
+[ruby] <Debug> Adding dependency on io-nonblock '~> 0.2.0'
+[ruby] <Debug> Adding dependency on io-wait '~> 0.3.0'
+[ruby] <Debug> Adding dependency on ipaddr '~> 1.2.5'
+[ruby] <Debug> Adding dependency on json '~> 2.6.3'
+[ruby] <Debug> Adding dependency on logger '~> 1.5.3'
+[ruby] <Debug> Adding dependency on mutex_m '~> 0.1.2'
+[ruby] <Debug> Adding dependency on net-http '~> 0.3.2'
+[ruby] <Debug> Adding dependency on net-protocol '~> 0.2.1'
+[ruby] <Debug> Adding dependency on nkf '~> 0.1.2'
+[ruby] <Debug> Adding dependency on observer '~> 0.1.1'
+[ruby] <Debug> Adding dependency on open-uri '~> 0.3.0'
+[ruby] <Debug> Adding dependency on open3 '~> 0.1.2'
+[ruby] <Debug> Adding dependency on openssl '~> 3.1.0'
+[ruby] <Debug> Adding dependency on optparse '~> 0.3.1'
+[ruby] <Debug> Adding dependency on ostruct '~> 0.5.5'
+[ruby] <Debug> Adding dependency on pathname '~> 0.2.1'
+[ruby] <Debug> Adding dependency on pp '~> 0.4.0'
+[ruby] <Debug> Adding dependency on prettyprint '~> 0.1.1'
+[ruby] <Debug> Adding dependency on pstore '~> 0.1.2'
+[ruby] <Debug> Adding dependency on psych '~> 5.0.1'
+[ruby] <Debug> Adding dependency on racc '~> 1.6.2'
+[ruby] <Debug> Adding dependency on rdoc '~> 6.5.0'
+[ruby] <Debug> Adding dependency on resolv '~> 0.2.2'
+[ruby] <Debug> Adding dependency on resolv-replace '~> 0.1.1'
+[ruby] <Debug> Adding dependency on rinda '~> 0.1.1'
+[ruby] <Debug> Adding dependency on ruby2_keywords '~> 0.0.5'
+[ruby] <Debug> Adding dependency on securerandom '~> 0.2.2'
+[ruby] <Debug> Adding dependency on set '~> 1.0.3'
+[ruby] <Debug> Adding dependency on shellwords '~> 0.1.0'
+[ruby] <Debug> Adding dependency on singleton '~> 0.1.1'
+[ruby] <Debug> Adding dependency on stringio '~> 3.0.4'
+[ruby] <Debug> Adding dependency on strscan '~> 3.0.5'
+[ruby] <Debug> Adding dependency on syntax_suggest '~> 1.0.2'
+[ruby] <Debug> Adding dependency on tempfile '~> 0.1.3'
+[ruby] <Debug> Adding dependency on time '~> 0.2.2'
+[ruby] <Debug> Adding dependency on timeout '~> 0.3.1'
+[ruby] <Debug> Adding dependency on tmpdir '~> 0.1.3'
+[ruby] <Debug> Adding dependency on tsort '~> 0.1.1'
+[ruby] <Debug> Adding dependency on un '~> 0.2.1'
+[ruby] <Debug> Adding dependency on uri '~> 0.12.1'
+[ruby] <Debug> Adding dependency on weakref '~> 0.1.2'
+[ruby] <Debug> Adding dependency on win32ole '~> 1.8.9'
+[ruby] <Debug> Adding dependency on yaml '~> 0.2.1'
+[ruby] <Debug> Adding dependency on zlib '~> 3.0.0'
+[ruby] <Debug> Adding dependency on matrix '~> 0.4.2'
+[ruby] <Debug> Adding dependency on minitest '~> 5.14.4'
+[ruby] <Debug> Adding dependency on net-ftp '~> 0.2.0'
+[ruby] <Debug> Adding dependency on net-imap '~> 0.3.4'
+[ruby] <Debug> Adding dependency on net-pop '~> 0.1.2'
+[ruby] <Debug> Adding dependency on net-smtp '~> 0.3.3'
+[ruby] <Debug> Adding dependency on power_assert '~> 2.0.3'
+[ruby] <Debug> Adding dependency on prime '~> 0.1.2'
+[ruby] <Debug> Adding dependency on rake '~> 13.2.1'
+[ruby] <Debug> Adding dependency on rbs '~> 2.8.2'
+[ruby] <Debug> Adding dependency on rexml '~> 3.2.5'
+[ruby] <Debug> Adding dependency on rss '~> 0.2.9'
+[ruby] <Debug> Adding dependency on test-unit '~> 3.5.7'
+[ruby] <Debug> Adding dependency on typeprof '~> 0.21.3'
+[ruby] <Debug> Adding dependency on addressable '~> 2.8.1'
+[ruby] <Debug> Adding dependency on ansi '~> 1.5.0'
+[ruby] <Debug> Adding dependency on ast '~> 2.4.2'
+[ruby] <Debug> Adding dependency on bcl '~> 0.8.0'
+[ruby] <Debug> Adding dependency on builder '~> 3.2.4'
+[ruby] <Debug> Adding dependency on byebug '~> 11.1.3'
+[ruby] <Debug> Adding dependency on docile '~> 1.4.0'
+[ruby] <Debug> Adding dependency on faraday '~> 1.0.1'
+[ruby] <Debug> Adding dependency on git '~> 1.12.0'
+[ruby] <Debug> Adding dependency on jaro_winkler '~> 1.5.6'
+[ruby] <Debug> Adding dependency on json-schema '~> 2.7.0'
+[ruby] <Debug> Adding dependency on macaddr '~> 1.7.2'
+[ruby] <Debug> Adding dependency on mini_portile2 '~> 2.8.6'
+[ruby] <Debug> Adding dependency on minitar '~> 0.9'
+[ruby] <Debug> Adding dependency on minitest-reporters '~> 1.4.3'
+[ruby] <Debug> Adding dependency on msgpack '~> 1.7.2'
+[ruby] <Debug> Adding dependency on multipart-post '~> 2.4.1'
+[ruby] <Debug> Adding dependency on octokit '~> 4.18.0'
+[ruby] <Debug> Adding dependency on oga '~> 3.2'
+[ruby] <Debug> Adding dependency on openstudio-extension '~> 0.8.0'
+[ruby] <Debug> Adding dependency on openstudio-standards '~> 0.6.1'
+[ruby] <Debug> Adding dependency on openstudio-workflow '~> 2.4.0'
+[ruby] <Debug> Adding dependency on openstudio_measure_tester '~> 0.4.0'
+[ruby] <Debug> Adding dependency on oslg '~> 0.3.0'
+[ruby] <Debug> Adding dependency on osut '~> 0.5.0'
+[ruby] <Debug> Adding dependency on parallel '~> 1.19.1'
+[ruby] <Debug> Adding dependency on parser '~> 3.2.2.2'
+[ruby] <Debug> Adding dependency on public_suffix '~> 5.0.5'
+[ruby] <Debug> Adding dependency on rainbow '~> 3.1.1'
+[ruby] <Debug> Adding dependency on rchardet '~> 1.8.0'
+[ruby] <Debug> Adding dependency on regexp_parser '~> 2.9.0'
+[ruby] <Debug> Adding dependency on rubocop '~> 1.50.0'
+[ruby] <Debug> Adding dependency on rubocop-ast '~> 1.30.0'
+[ruby] <Debug> Adding dependency on rubocop-checkstyle_formatter '~> 0.6.0'
+[ruby] <Debug> Adding dependency on rubocop-performance '~> 1.20.0'
+[ruby] <Debug> Adding dependency on ruby-ll '~> 2.1.3'
+[ruby] <Debug> Adding dependency on ruby-ole '~> 1.2.13.1'
+[ruby] <Debug> Adding dependency on ruby-progressbar '~> 1.13.0'
+[ruby] <Debug> Adding dependency on rubyzip '~> 2.3.2'
+[ruby] <Debug> Adding dependency on sawyer '~> 0.8.2'
+[ruby] <Debug> Adding dependency on simplecov '~> 0.22.0'
+[ruby] <Debug> Adding dependency on simplecov-html '~> 0.12.3'
+[ruby] <Debug> Adding dependency on simplecov_json_formatter '~> 0.1.4'
+[ruby] <Debug> Adding dependency on spreadsheet '~> 1.2.9'
+[ruby] <Debug> Adding dependency on sqlite3 '~> 1.7.2'
+[ruby] <Debug> Adding dependency on systemu '~> 2.6.5'
+[ruby] <Debug> Adding dependency on tbd '~> 3.4.1'
+[ruby] <Debug> Adding dependency on topolys '~> 0.6.2'
+[ruby] <Debug> Adding dependency on unicode-display_width '~> 2.5.0'
+[ruby] <Debug> Adding dependency on uuid '~> 2.3.9'
+[ruby] <Debug> Adding dependency on yamler '~> 0.1.0'
+[ruby] <Debug> Adding dependency on zliby '~> 0.0.5'
+[ruby] <Debug> Processing 132 activation requests
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/abbrev-0.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/base64-0.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/benchmark-0.2.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/bigdecimal-3.1.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/bundler-2.4.10.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/cgi-0.3.6.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/csv-3.2.6.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/date-3.3.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/delegate-0.3.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/did_you_mean-1.6.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/digest-3.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/ruby2_keywords-0.0.5.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/drb-2.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/english-0.7.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/erb-4.0.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/error_highlight-0.5.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/etc-1.4.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/fcntl-1.0.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/fiddle-1.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/fileutils-1.7.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/find-0.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/forwardable-1.3.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/getoptlong-0.2.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/io-nonblock-0.2.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/io-wait-0.3.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/ipaddr-1.2.5.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/json-2.6.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/logger-1.5.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/mutex_m-0.1.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/uri-0.12.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/net-http-0.3.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/timeout-0.3.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/net-protocol-0.2.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/nkf-0.1.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/observer-0.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/time-0.2.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/stringio-3.0.4.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/open-uri-0.3.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/open3-0.1.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/openssl-3.1.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/optparse-0.3.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/ostruct-0.5.5.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/pathname-0.2.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/prettyprint-0.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/pp-0.4.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/pstore-0.1.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/psych-5.0.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/racc-1.6.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/rdoc-6.5.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/resolv-0.2.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/resolv-replace-0.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/rinda-0.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/securerandom-0.2.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/set-1.0.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/shellwords-0.1.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/singleton-0.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/strscan-3.0.5.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/syntax_suggest-1.0.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/tempfile-0.1.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/tmpdir-0.1.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/tsort-0.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/un-0.2.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/weakref-0.1.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/win32ole-1.8.9.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/yaml-0.2.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/zlib-3.0.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/matrix-0.4.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/minitest-5.14.4.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/net-ftp-0.2.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/net-imap-0.3.4.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/net-pop-0.1.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/net-smtp-0.3.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/power_assert-2.0.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/prime-0.1.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/rake-13.2.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/rbs-2.8.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/rexml-3.2.5.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/rss-0.2.9.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/test-unit-3.5.7.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/typeprof-0.21.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/public_suffix-5.0.5.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/addressable-2.8.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/ansi-1.5.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/ast-2.4.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/zliby-0.0.5.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/yamler-0.1.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/systemu-2.6.5.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/macaddr-1.7.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/uuid-2.3.9.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/ruby-ole-1.2.13.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/spreadsheet-1.2.9.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/rubyzip-2.3.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/simplecov_json_formatter-0.1.4.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/simplecov-html-0.12.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/docile-1.4.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/simplecov-0.22.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/unicode-display_width-2.5.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/ruby-progressbar-1.13.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/parser-3.2.2.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/rubocop-ast-1.30.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/regexp_parser-2.9.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/rainbow-3.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/parallel-1.19.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/rubocop-1.50.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/rubocop-checkstyle_formatter-0.6.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/rubocop-performance-1.20.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/builder-3.2.4.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/minitest-reporters-1.4.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/rchardet-1.8.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/git-1.12.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/openstudio_measure_tester-0.4.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/minitar-0.9.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/multipart-post-2.4.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/faraday-1.0.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/bcl-0.8.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/byebug-11.1.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/jaro_winkler-1.5.6.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/json-schema-2.7.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/mini_portile2-2.8.6.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/msgpack-1.7.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/sawyer-0.8.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/octokit-4.18.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/ruby-ll-2.1.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/oga-3.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/openstudio-workflow-2.4.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/openstudio-extension-0.8.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/oslg-0.3.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/osut-0.5.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/topolys-0.6.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/tbd-3.4.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/openstudio-standards-0.6.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/sqlite3-1.7.2.gemspec
+[openstudio.workflow.OSWorkflow] <Debug> measure->name()= 'OpenStudio Results'
+[openstudio.workflow.OSWorkflow] <Debug> Current step has 0 arguments
+[openstudio.standards.standard] <Info> Using OpenStudio Standards version 0.6.1 with template 90.1-2013.
+[openstudio.standards.standard] <Info> Loading OpenStudio Standards data for 90.1-2013
+[openstudio.standards.standard] <Debug> Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1
+[openstudio.standards.standard] <Debug> Adding hvac_inference from Any.hvac_inference.json
+[openstudio.standards.standard] <Debug> Adding size_category from Any.size_category.json
+[openstudio.standards.standard] <Debug> Adding climate_zone_sets from ashrae_90_1.climate_zone_sets.json
+[openstudio.standards.standard] <Debug> Adding climate_zones from ashrae_90_1.climate_zones.json
+[openstudio.standards.standard] <Debug> Adding constructions from ashrae_90_1.constructions.json
+[openstudio.standards.standard] <Debug> Adding curves from ashrae_90_1.curves.json
+[openstudio.standards.standard] <Debug> Adding entryways from ashrae_90_1.entryways.json
+[openstudio.standards.standard] <Debug> Adding fans from ashrae_90_1.fans.json
+[openstudio.standards.standard] <Debug> Adding materials from ashrae_90_1.materials.json
+[openstudio.standards.standard] <Debug> Adding parking from ashrae_90_1.parking.json
+[openstudio.standards.standard] <Debug> Adding schedules from ashrae_90_1.schedules.json
+[openstudio.standards.standard] <Debug> Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1/ashrae_90_1_2013
+[openstudio.standards.standard] <Debug> Adding boilers from ashrae_90_1_2013.boilers.json
+[openstudio.standards.standard] <Debug> Adding chillers from ashrae_90_1_2013.chillers.json
+[openstudio.standards.standard] <Debug> Adding construction_properties from ashrae_90_1_2013.construction_properties.json
+[openstudio.standards.standard] <Debug> Adding construction_sets from ashrae_90_1_2013.construction_sets.json
+[openstudio.standards.standard] <Debug> Adding economizers from ashrae_90_1_2013.economizers.json
+[openstudio.standards.standard] <Debug> Adding elevators from ashrae_90_1_2013.elevators.json
+[openstudio.standards.standard] <Debug> Adding energy_recovery from ashrae_90_1_2013.energy_recovery.json
+[openstudio.standards.standard] <Debug> Adding exterior_lighting from ashrae_90_1_2013.ext_ltg.json
+[openstudio.standards.standard] <Debug> Adding furnaces from ashrae_90_1_2013.furnaces.json
+[openstudio.standards.standard] <Debug> Adding heat_pumps from ashrae_90_1_2013.heat_pumps.json
+[openstudio.standards.standard] <Debug> Adding heat_pumps_heating from ashrae_90_1_2013.heat_pumps_heating.json
+[openstudio.standards.standard] <Debug> Adding heat_rejection from ashrae_90_1_2013.heat_rejection.json
+[openstudio.standards.standard] <Debug> Adding motors from ashrae_90_1_2013.motors.json
+[openstudio.standards.standard] <Debug> Adding prototype_inputs from ashrae_90_1_2013.prototype_inputs.json
+[openstudio.standards.standard] <Debug> Adding refrigerated_cases from ashrae_90_1_2013.ref_cases.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_system_lineup from ashrae_90_1_2013.ref_lnup.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_compressors from ashrae_90_1_2013.refrigeration_compressors.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_condenser from ashrae_90_1_2013.refrigeration_condenser.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_system from ashrae_90_1_2013.refrigeration_system.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_walkins from ashrae_90_1_2013.refrigeration_walkins.json
+[openstudio.standards.standard] <Debug> Adding space_types from ashrae_90_1_2013.spc_typ.json
+[openstudio.standards.standard] <Debug> Adding unitary_acs from ashrae_90_1_2013.unitary_acs.json
+[openstudio.standards.standard] <Debug> Adding water_heaters from ashrae_90_1_2013.water_heaters.json
+[openstudio.standards.standard] <Debug> Adding water_source_heat_pumps from ashrae_90_1_2013.water_source_heat_pumps.json
+[openstudio.standards.standard] <Debug> Adding water_source_heat_pumps_heating from ashrae_90_1_2013.water_source_heat_pumps_heating.json
+[openstudio.workflow.OSWorkflow] <Debug> argumentMap={"air_loops_detail_section": "true", "annual_overview_section": "true", "building_summary_section": "true", "cost_summary_section": "true", "envelope_section_section": "true", "exterior_light_section": "true", "hvac_load_profile": "true", "interior_lighting_section": "true", "measure_warning_section": "true", "monthly_overview_section": "true", "outdoor_air_section": "true", "plant_loops_detail_section": "true", "plug_loads_section": "true", "reg_monthly_details": "false", "schedules_overview_section": "true", "source_energy_section": "true", "space_type_breakdown_section": "true", "space_type_details_section": "true", "units": "IP", "utility_bills_rates_section": "true", "water_use_section": "true", "zone_condition_section": "true", "zone_equipment_detail_section": "true", "zone_summary_section": "true"}
+[openstudio.workflow.OSWorkflow] <Debug> Calling measure.energyPlusOutputRequests for 'openstudio_results'
+[openstudio.standards.standard] <Info> Using OpenStudio Standards version 0.6.1 with template 90.1-2013.
+[openstudio.standards.standard] <Info> Loading OpenStudio Standards data for 90.1-2013
+[openstudio.standards.standard] <Debug> Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1
+[openstudio.standards.standard] <Debug> Adding hvac_inference from Any.hvac_inference.json
+[openstudio.standards.standard] <Debug> Adding size_category from Any.size_category.json
+[openstudio.standards.standard] <Debug> Adding climate_zone_sets from ashrae_90_1.climate_zone_sets.json
+[openstudio.standards.standard] <Debug> Adding climate_zones from ashrae_90_1.climate_zones.json
+[openstudio.standards.standard] <Debug> Adding constructions from ashrae_90_1.constructions.json
+[openstudio.standards.standard] <Debug> Adding curves from ashrae_90_1.curves.json
+[openstudio.standards.standard] <Debug> Adding entryways from ashrae_90_1.entryways.json
+[openstudio.standards.standard] <Debug> Adding fans from ashrae_90_1.fans.json
+[openstudio.standards.standard] <Debug> Adding materials from ashrae_90_1.materials.json
+[openstudio.standards.standard] <Debug> Adding parking from ashrae_90_1.parking.json
+[openstudio.standards.standard] <Debug> Adding schedules from ashrae_90_1.schedules.json
+[openstudio.standards.standard] <Debug> Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1/ashrae_90_1_2013
+[openstudio.standards.standard] <Debug> Adding boilers from ashrae_90_1_2013.boilers.json
+[openstudio.standards.standard] <Debug> Adding chillers from ashrae_90_1_2013.chillers.json
+[openstudio.standards.standard] <Debug> Adding construction_properties from ashrae_90_1_2013.construction_properties.json
+[openstudio.standards.standard] <Debug> Adding construction_sets from ashrae_90_1_2013.construction_sets.json
+[openstudio.standards.standard] <Debug> Adding economizers from ashrae_90_1_2013.economizers.json
+[openstudio.standards.standard] <Debug> Adding elevators from ashrae_90_1_2013.elevators.json
+[openstudio.standards.standard] <Debug> Adding energy_recovery from ashrae_90_1_2013.energy_recovery.json
+[openstudio.standards.standard] <Debug> Adding exterior_lighting from ashrae_90_1_2013.ext_ltg.json
+[openstudio.standards.standard] <Debug> Adding furnaces from ashrae_90_1_2013.furnaces.json
+[openstudio.standards.standard] <Debug> Adding heat_pumps from ashrae_90_1_2013.heat_pumps.json
+[openstudio.standards.standard] <Debug> Adding heat_pumps_heating from ashrae_90_1_2013.heat_pumps_heating.json
+[openstudio.standards.standard] <Debug> Adding heat_rejection from ashrae_90_1_2013.heat_rejection.json
+[openstudio.standards.standard] <Debug> Adding motors from ashrae_90_1_2013.motors.json
+[openstudio.standards.standard] <Debug> Adding prototype_inputs from ashrae_90_1_2013.prototype_inputs.json
+[openstudio.standards.standard] <Debug> Adding refrigerated_cases from ashrae_90_1_2013.ref_cases.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_system_lineup from ashrae_90_1_2013.ref_lnup.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_compressors from ashrae_90_1_2013.refrigeration_compressors.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_condenser from ashrae_90_1_2013.refrigeration_condenser.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_system from ashrae_90_1_2013.refrigeration_system.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_walkins from ashrae_90_1_2013.refrigeration_walkins.json
+[openstudio.standards.standard] <Debug> Adding space_types from ashrae_90_1_2013.spc_typ.json
+[openstudio.standards.standard] <Debug> Adding unitary_acs from ashrae_90_1_2013.unitary_acs.json
+[openstudio.standards.standard] <Debug> Adding water_heaters from ashrae_90_1_2013.water_heaters.json
+[openstudio.standards.standard] <Debug> Adding water_source_heat_pumps from ashrae_90_1_2013.water_source_heat_pumps.json
+[openstudio.standards.standard] <Debug> Adding water_source_heat_pumps_heating from ashrae_90_1_2013.water_source_heat_pumps_heating.json
+[openstudio.workflow.OSWorkflow] <Debug> Finished measure.energyPlusOutputRequests for 'openstudio_results', 11 output requests added
+[openstudio.workflow.OSWorkflow] <Info> Finished collecting output requests from Reporting measures.
+[openstudio.workflow.OSWorkflow] <Info> Running EnergyPlus Preprocess
+[openstudio.workflow.OSWorkflow] <Info> Finished preprocess job for EnergyPlus simulation
+[openstudio.workflow.OSWorkflow] <Debug> Saved final IDF as C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources/run/in.idf
+[38;2;000;128;000m#########################Returned from State PreProcess#########################[0m
+[openstudio.workflow.OSWorkflow] <Debug> EnergyPlus - selected = true
+[38;2;000;128;000m
+┌────────────────────────────────────────────────────────────────────────────────┐
+│                           Starting State EnergyPlus                            │
+└────────────────────────────────────────────────────────────────────────────────┘[0m
+[openstudio.OSWorkflow.prepareEnergyPlusDir] <Debug> Original Directory: C:/openstudioapplication-1.8.0/bin
+[openstudio.OSWorkflow.prepareEnergyPlusDir] <Debug> Changing To run directory: C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources/run
+[ApplicationPathHelpers] <Debug> getOpenStudioModule, szPath = 'C:\openstudioapplication-1.8.0\bin\openstudiolib.dll'
+[PathHelpers] <Debug> completeAndNormalize: result = C:/openstudioapplication-1.8.0/bin/openstudiolib.dll
+[ApplicationPathHelpers] <Debug> getOpenStudioModule, found 'C:/openstudioapplication-1.8.0/bin/openstudiolib.dll'
+[ApplicationPathHelpers] <Debug> Searching for EnergyPlus in 'C:/openstudioapplication-1.8.0/EnergyPlus/energyplus.exe'
+[PathHelpers] <Debug> completeAndNormalize: result = C:/openstudioapplication-1.8.0/EnergyPlus/energyplus.exe
+[ApplicationPathHelpers] <Debug> Found EnergyPlus at 'C:/openstudioapplication-1.8.0/EnergyPlus/energyplus.exe'
+[PathHelpers] <Debug> completeAndNormalize: result = C:/openstudioapplication-1.8.0/EnergyPlus/energyplus.exe
+[openstudio.OSWorkflow.prepareEnergyPlusDir] <Info> EnergyPlus executable path is C:/openstudioapplication-1.8.0/EnergyPlus/energyplus.exe
+[openstudio.OSWorkflow.prepareEnergyPlusDir] <Info> ExpandObjects executable path is C:/openstudioapplication-1.8.0/EnergyPlus/ExpandObjects.exe
+[openstudio.workflow.OSWorkflow] <Info> Starting simulation in run directory: C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources/run
+[openstudio.workflow.OSWorkflow] <Info> Running command '"C:/openstudioapplication-1.8.0\EnergyPlus\ExpandObjects.exe"'
+ExpandObjects Started.
+No expanded file generated.
+ExpandObjects Finished. Time:     0.062
+[openstudio.workflow.OSWorkflow] <Info> Running command '"C:/openstudioapplication-1.8.0\EnergyPlus\energyplus.exe" in.idf'
+EnergyPlus Starting
+EnergyPlus, Version 24.1.0-9d7789a3ac, YMD=2026.04.22 12:45
+Initializing Response Factors
+Calculating CTFs for "ASHRAE 189.1-2009 EXTROOF IEAD CLIMATEZONE 2-5"
+Calculating CTFs for "ASHRAE 189.1-2009 EXTROOF IEAD CLIMATEZONE 2-5"
+Calculating CTFs for "ASHRAE 189.1-2009 EXTWALL MASS CLIMATEZONE 3"
+Calculating CTFs for "EXTSLABCARPET 4IN CLIMATEZONE 1-8"
+Initializing Window Optical Properties
+Initializing Solar Calculations
+Allocate Solar Module Arrays
+Initializing Zone and Enclosure Report Variables
+Initializing Surface (Shading) Report Variables
+Computing Interior Solar Absorption Factors
+Determining Shadowing Combinations
+Computing Window Shade Absorption Factors
+Proceeding with Initializing Solar Calculations
+Initializing Surfaces
+Initializing Outdoor environment for Surfaces
+Setting up Surface Reporting Variables
+Initializing Temperature and Flux Histories
+Initializing Window Shading
+Computing Interior Absorption Factors
+Computing Interior Diffuse Solar Absorption Factors
+Initializing Solar Heat Gains
+Initializing Internal Heat Gains
+Initializing Interior Solar Distribution
+Initializing Interior Convection Coefficients
+Gathering Information for Predefined Reporting
+Completed Initializing Surface Heat Balance
+Calculate Outside Surface Heat Balance
+Calculate Inside Surface Heat Balance
+Calculate Air Heat Balance
+Initializing HVAC
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #1 CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS DB=>MWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #2 CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS DP=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #3 CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS ENTH=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #4 CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS WB=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #5 CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS DB=>MWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #6 CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS DP=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #7 CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS ENTH=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #8 CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS WB=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #9 CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS DB=>MWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #10 CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS DP=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #11 CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS ENTH=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #12 CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS WB=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #13 CHICAGO.OHARE.INTL.AP ANN HTG 99% CONDNS DB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #14 CHICAGO.OHARE.INTL.AP ANN HTG 99.6% CONDNS DB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #15 CHICAGO.OHARE.INTL.AP ANN HTG WIND 99% CONDNS WS=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #16 CHICAGO.OHARE.INTL.AP ANN HTG WIND 99.6% CONDNS WS=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #17 CHICAGO.OHARE.INTL.AP ANN HUM_N 99% CONDNS DP=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #18 CHICAGO.OHARE.INTL.AP ANN HUM_N 99.6% CONDNS DP=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #19 CHICAGO.OHARE.INTL.AP APRIL .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #20 CHICAGO.OHARE.INTL.AP APRIL .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #21 CHICAGO.OHARE.INTL.AP APRIL 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #22 CHICAGO.OHARE.INTL.AP APRIL 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #23 CHICAGO.OHARE.INTL.AP APRIL 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #24 CHICAGO.OHARE.INTL.AP APRIL 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #25 CHICAGO.OHARE.INTL.AP APRIL 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #26 CHICAGO.OHARE.INTL.AP APRIL 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #27 CHICAGO.OHARE.INTL.AP AUGUST .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #28 CHICAGO.OHARE.INTL.AP AUGUST .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #29 CHICAGO.OHARE.INTL.AP AUGUST 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #30 CHICAGO.OHARE.INTL.AP AUGUST 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #31 CHICAGO.OHARE.INTL.AP AUGUST 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #32 CHICAGO.OHARE.INTL.AP AUGUST 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #33 CHICAGO.OHARE.INTL.AP AUGUST 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #34 CHICAGO.OHARE.INTL.AP AUGUST 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #35 CHICAGO.OHARE.INTL.AP DECEMBER .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #36 CHICAGO.OHARE.INTL.AP DECEMBER .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #37 CHICAGO.OHARE.INTL.AP DECEMBER 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #38 CHICAGO.OHARE.INTL.AP DECEMBER 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #39 CHICAGO.OHARE.INTL.AP DECEMBER 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #40 CHICAGO.OHARE.INTL.AP DECEMBER 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #41 CHICAGO.OHARE.INTL.AP DECEMBER 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #42 CHICAGO.OHARE.INTL.AP DECEMBER 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #43 CHICAGO.OHARE.INTL.AP FEBRUARY .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #44 CHICAGO.OHARE.INTL.AP FEBRUARY .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #45 CHICAGO.OHARE.INTL.AP FEBRUARY 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #46 CHICAGO.OHARE.INTL.AP FEBRUARY 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #47 CHICAGO.OHARE.INTL.AP FEBRUARY 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #48 CHICAGO.OHARE.INTL.AP FEBRUARY 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #49 CHICAGO.OHARE.INTL.AP FEBRUARY 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #50 CHICAGO.OHARE.INTL.AP FEBRUARY 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #51 CHICAGO.OHARE.INTL.AP JANUARY .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #52 CHICAGO.OHARE.INTL.AP JANUARY .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #53 CHICAGO.OHARE.INTL.AP JANUARY 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #54 CHICAGO.OHARE.INTL.AP JANUARY 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #55 CHICAGO.OHARE.INTL.AP JANUARY 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #56 CHICAGO.OHARE.INTL.AP JANUARY 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #57 CHICAGO.OHARE.INTL.AP JANUARY 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #58 CHICAGO.OHARE.INTL.AP JANUARY 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #59 CHICAGO.OHARE.INTL.AP JULY .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #60 CHICAGO.OHARE.INTL.AP JULY .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #61 CHICAGO.OHARE.INTL.AP JULY 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #62 CHICAGO.OHARE.INTL.AP JULY 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #63 CHICAGO.OHARE.INTL.AP JULY 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #64 CHICAGO.OHARE.INTL.AP JULY 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #65 CHICAGO.OHARE.INTL.AP JULY 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #66 CHICAGO.OHARE.INTL.AP JULY 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #67 CHICAGO.OHARE.INTL.AP JUNE .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #68 CHICAGO.OHARE.INTL.AP JUNE .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #69 CHICAGO.OHARE.INTL.AP JUNE 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #70 CHICAGO.OHARE.INTL.AP JUNE 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #71 CHICAGO.OHARE.INTL.AP JUNE 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #72 CHICAGO.OHARE.INTL.AP JUNE 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #73 CHICAGO.OHARE.INTL.AP JUNE 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #74 CHICAGO.OHARE.INTL.AP JUNE 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #75 CHICAGO.OHARE.INTL.AP MARCH .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #76 CHICAGO.OHARE.INTL.AP MARCH .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #77 CHICAGO.OHARE.INTL.AP MARCH 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #78 CHICAGO.OHARE.INTL.AP MARCH 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #79 CHICAGO.OHARE.INTL.AP MARCH 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #80 CHICAGO.OHARE.INTL.AP MARCH 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #81 CHICAGO.OHARE.INTL.AP MARCH 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #82 CHICAGO.OHARE.INTL.AP MARCH 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #83 CHICAGO.OHARE.INTL.AP MAY .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #84 CHICAGO.OHARE.INTL.AP MAY .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #85 CHICAGO.OHARE.INTL.AP MAY 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #86 CHICAGO.OHARE.INTL.AP MAY 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #87 CHICAGO.OHARE.INTL.AP MAY 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #88 CHICAGO.OHARE.INTL.AP MAY 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #89 CHICAGO.OHARE.INTL.AP MAY 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #90 CHICAGO.OHARE.INTL.AP MAY 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #91 CHICAGO.OHARE.INTL.AP NOVEMBER .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #92 CHICAGO.OHARE.INTL.AP NOVEMBER .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #93 CHICAGO.OHARE.INTL.AP NOVEMBER 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #94 CHICAGO.OHARE.INTL.AP NOVEMBER 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #95 CHICAGO.OHARE.INTL.AP NOVEMBER 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #96 CHICAGO.OHARE.INTL.AP NOVEMBER 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #97 CHICAGO.OHARE.INTL.AP NOVEMBER 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #98 CHICAGO.OHARE.INTL.AP NOVEMBER 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #99 CHICAGO.OHARE.INTL.AP OCTOBER .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #100 CHICAGO.OHARE.INTL.AP OCTOBER .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #101 CHICAGO.OHARE.INTL.AP OCTOBER 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #102 CHICAGO.OHARE.INTL.AP OCTOBER 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #103 CHICAGO.OHARE.INTL.AP OCTOBER 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #104 CHICAGO.OHARE.INTL.AP OCTOBER 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #105 CHICAGO.OHARE.INTL.AP OCTOBER 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #106 CHICAGO.OHARE.INTL.AP OCTOBER 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #107 CHICAGO.OHARE.INTL.AP SEPTEMBER .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #108 CHICAGO.OHARE.INTL.AP SEPTEMBER .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #109 CHICAGO.OHARE.INTL.AP SEPTEMBER 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #110 CHICAGO.OHARE.INTL.AP SEPTEMBER 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #111 CHICAGO.OHARE.INTL.AP SEPTEMBER 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #112 CHICAGO.OHARE.INTL.AP SEPTEMBER 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #113 CHICAGO.OHARE.INTL.AP SEPTEMBER 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #114 CHICAGO.OHARE.INTL.AP SEPTEMBER 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #1 CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS DB=>MWB
+Calculating System sizing
+...for Sizing Period: #2 CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS DP=>MDB
+Calculating System sizing
+...for Sizing Period: #3 CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS ENTH=>MDB
+Calculating System sizing
+...for Sizing Period: #4 CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS WB=>MDB
+Calculating System sizing
+...for Sizing Period: #5 CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS DB=>MWB
+Calculating System sizing
+...for Sizing Period: #6 CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS DP=>MDB
+Calculating System sizing
+...for Sizing Period: #7 CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS ENTH=>MDB
+Calculating System sizing
+...for Sizing Period: #8 CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS WB=>MDB
+Calculating System sizing
+...for Sizing Period: #9 CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS DB=>MWB
+Calculating System sizing
+...for Sizing Period: #10 CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS DP=>MDB
+Calculating System sizing
+...for Sizing Period: #11 CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS ENTH=>MDB
+Calculating System sizing
+...for Sizing Period: #12 CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS WB=>MDB
+Calculating System sizing
+...for Sizing Period: #13 CHICAGO.OHARE.INTL.AP ANN HTG 99% CONDNS DB
+Calculating System sizing
+...for Sizing Period: #14 CHICAGO.OHARE.INTL.AP ANN HTG 99.6% CONDNS DB
+Calculating System sizing
+...for Sizing Period: #15 CHICAGO.OHARE.INTL.AP ANN HTG WIND 99% CONDNS WS=>MCDB
+Calculating System sizing
+...for Sizing Period: #16 CHICAGO.OHARE.INTL.AP ANN HTG WIND 99.6% CONDNS WS=>MCDB
+Calculating System sizing
+...for Sizing Period: #17 CHICAGO.OHARE.INTL.AP ANN HUM_N 99% CONDNS DP=>MCDB
+Calculating System sizing
+...for Sizing Period: #18 CHICAGO.OHARE.INTL.AP ANN HUM_N 99.6% CONDNS DP=>MCDB
+Calculating System sizing
+...for Sizing Period: #19 CHICAGO.OHARE.INTL.AP APRIL .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #20 CHICAGO.OHARE.INTL.AP APRIL .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #21 CHICAGO.OHARE.INTL.AP APRIL 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #22 CHICAGO.OHARE.INTL.AP APRIL 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #23 CHICAGO.OHARE.INTL.AP APRIL 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #24 CHICAGO.OHARE.INTL.AP APRIL 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #25 CHICAGO.OHARE.INTL.AP APRIL 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #26 CHICAGO.OHARE.INTL.AP APRIL 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #27 CHICAGO.OHARE.INTL.AP AUGUST .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #28 CHICAGO.OHARE.INTL.AP AUGUST .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #29 CHICAGO.OHARE.INTL.AP AUGUST 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #30 CHICAGO.OHARE.INTL.AP AUGUST 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #31 CHICAGO.OHARE.INTL.AP AUGUST 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #32 CHICAGO.OHARE.INTL.AP AUGUST 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #33 CHICAGO.OHARE.INTL.AP AUGUST 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #34 CHICAGO.OHARE.INTL.AP AUGUST 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #35 CHICAGO.OHARE.INTL.AP DECEMBER .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #36 CHICAGO.OHARE.INTL.AP DECEMBER .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #37 CHICAGO.OHARE.INTL.AP DECEMBER 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #38 CHICAGO.OHARE.INTL.AP DECEMBER 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #39 CHICAGO.OHARE.INTL.AP DECEMBER 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #40 CHICAGO.OHARE.INTL.AP DECEMBER 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #41 CHICAGO.OHARE.INTL.AP DECEMBER 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #42 CHICAGO.OHARE.INTL.AP DECEMBER 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #43 CHICAGO.OHARE.INTL.AP FEBRUARY .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #44 CHICAGO.OHARE.INTL.AP FEBRUARY .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #45 CHICAGO.OHARE.INTL.AP FEBRUARY 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #46 CHICAGO.OHARE.INTL.AP FEBRUARY 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #47 CHICAGO.OHARE.INTL.AP FEBRUARY 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #48 CHICAGO.OHARE.INTL.AP FEBRUARY 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #49 CHICAGO.OHARE.INTL.AP FEBRUARY 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #50 CHICAGO.OHARE.INTL.AP FEBRUARY 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #51 CHICAGO.OHARE.INTL.AP JANUARY .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #52 CHICAGO.OHARE.INTL.AP JANUARY .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #53 CHICAGO.OHARE.INTL.AP JANUARY 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #54 CHICAGO.OHARE.INTL.AP JANUARY 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #55 CHICAGO.OHARE.INTL.AP JANUARY 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #56 CHICAGO.OHARE.INTL.AP JANUARY 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #57 CHICAGO.OHARE.INTL.AP JANUARY 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #58 CHICAGO.OHARE.INTL.AP JANUARY 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #59 CHICAGO.OHARE.INTL.AP JULY .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #60 CHICAGO.OHARE.INTL.AP JULY .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #61 CHICAGO.OHARE.INTL.AP JULY 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #62 CHICAGO.OHARE.INTL.AP JULY 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #63 CHICAGO.OHARE.INTL.AP JULY 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #64 CHICAGO.OHARE.INTL.AP JULY 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #65 CHICAGO.OHARE.INTL.AP JULY 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #66 CHICAGO.OHARE.INTL.AP JULY 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #67 CHICAGO.OHARE.INTL.AP JUNE .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #68 CHICAGO.OHARE.INTL.AP JUNE .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #69 CHICAGO.OHARE.INTL.AP JUNE 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #70 CHICAGO.OHARE.INTL.AP JUNE 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #71 CHICAGO.OHARE.INTL.AP JUNE 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #72 CHICAGO.OHARE.INTL.AP JUNE 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #73 CHICAGO.OHARE.INTL.AP JUNE 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #74 CHICAGO.OHARE.INTL.AP JUNE 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #75 CHICAGO.OHARE.INTL.AP MARCH .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #76 CHICAGO.OHARE.INTL.AP MARCH .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #77 CHICAGO.OHARE.INTL.AP MARCH 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #78 CHICAGO.OHARE.INTL.AP MARCH 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #79 CHICAGO.OHARE.INTL.AP MARCH 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #80 CHICAGO.OHARE.INTL.AP MARCH 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #81 CHICAGO.OHARE.INTL.AP MARCH 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #82 CHICAGO.OHARE.INTL.AP MARCH 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #83 CHICAGO.OHARE.INTL.AP MAY .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #84 CHICAGO.OHARE.INTL.AP MAY .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #85 CHICAGO.OHARE.INTL.AP MAY 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #86 CHICAGO.OHARE.INTL.AP MAY 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #87 CHICAGO.OHARE.INTL.AP MAY 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #88 CHICAGO.OHARE.INTL.AP MAY 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #89 CHICAGO.OHARE.INTL.AP MAY 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #90 CHICAGO.OHARE.INTL.AP MAY 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #91 CHICAGO.OHARE.INTL.AP NOVEMBER .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #92 CHICAGO.OHARE.INTL.AP NOVEMBER .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #93 CHICAGO.OHARE.INTL.AP NOVEMBER 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #94 CHICAGO.OHARE.INTL.AP NOVEMBER 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #95 CHICAGO.OHARE.INTL.AP NOVEMBER 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #96 CHICAGO.OHARE.INTL.AP NOVEMBER 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #97 CHICAGO.OHARE.INTL.AP NOVEMBER 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #98 CHICAGO.OHARE.INTL.AP NOVEMBER 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #99 CHICAGO.OHARE.INTL.AP OCTOBER .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #100 CHICAGO.OHARE.INTL.AP OCTOBER .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #101 CHICAGO.OHARE.INTL.AP OCTOBER 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #102 CHICAGO.OHARE.INTL.AP OCTOBER 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #103 CHICAGO.OHARE.INTL.AP OCTOBER 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #104 CHICAGO.OHARE.INTL.AP OCTOBER 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #105 CHICAGO.OHARE.INTL.AP OCTOBER 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #106 CHICAGO.OHARE.INTL.AP OCTOBER 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #107 CHICAGO.OHARE.INTL.AP SEPTEMBER .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #108 CHICAGO.OHARE.INTL.AP SEPTEMBER .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #109 CHICAGO.OHARE.INTL.AP SEPTEMBER 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #110 CHICAGO.OHARE.INTL.AP SEPTEMBER 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #111 CHICAGO.OHARE.INTL.AP SEPTEMBER 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #112 CHICAGO.OHARE.INTL.AP SEPTEMBER 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #113 CHICAGO.OHARE.INTL.AP SEPTEMBER 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #114 CHICAGO.OHARE.INTL.AP SEPTEMBER 5% CONDNS WB=>MCDB
+Adjusting Air System Sizing
+Adjusting Standard 62.1 Ventilation Sizing
+Initializing Simulation
+Reporting Surfaces
+Beginning HVAC Sizing Simulation
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS DB=>MWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS DP=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS ENTH=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS WB=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS DB=>MWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS DP=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS ENTH=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS WB=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS DB=>MWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS DP=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS ENTH=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS WB=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HTG 99% CONDNS DB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HTG 99.6% CONDNS DB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HTG WIND 99% CONDNS WS=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HTG WIND 99.6% CONDNS WS=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HUM_N 99% CONDNS DP=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HUM_N 99.6% CONDNS DP=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Beginning Primary Simulation
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS DB=>MWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS DP=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS ENTH=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS WB=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS DB=>MWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS DP=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS ENTH=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS WB=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS DB=>MWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS DP=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS ENTH=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS WB=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HTG 99% CONDNS DB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HTG 99.6% CONDNS DB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HTG WIND 99% CONDNS WS=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HTG WIND 99.6% CONDNS WS=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HUM_N 99% CONDNS DP=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HUM_N 99.6% CONDNS DP=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/01/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=01/21/2006
+Continuing Simulation at 01/21/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=02/10/2006
+Continuing Simulation at 02/10/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=03/02/2006
+Continuing Simulation at 03/02/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=03/22/2006
+Continuing Simulation at 03/22/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=04/11/2006
+Continuing Simulation at 04/11/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=05/01/2006
+Continuing Simulation at 05/01/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=05/21/2006
+Continuing Simulation at 05/21/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=06/10/2006
+Continuing Simulation at 06/10/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=06/30/2006
+Continuing Simulation at 06/30/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=07/20/2006
+Continuing Simulation at 07/20/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=08/09/2006
+Continuing Simulation at 08/09/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=08/29/2006
+Continuing Simulation at 08/29/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=09/18/2006
+Continuing Simulation at 09/18/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=10/08/2006
+Continuing Simulation at 10/08/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=10/28/2006
+Continuing Simulation at 10/28/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=11/17/2006
+Continuing Simulation at 11/17/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=12/07/2006
+Continuing Simulation at 12/07/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=12/27/2006
+Continuing Simulation at 12/27/2006 for RUN PERIOD 1
+Writing tabular output file results using HTML format.
+Computing Life Cycle Costs and Reporting
+Writing final SQL reports
+EnergyPlus Run Time=00hr 00min 17.85sec
+EnergyPlus Completed Successfully.
+[openstudio.workflow.OSWorkflow] <Info> EnergyPlus returned '0'
+RunEnergyPlus: Completed Successfully with [38;2;255;000;000m0 Fatal Errors, [0m[38;2;255;165;000m0 Severe Errors, [0m[38;2;255;255;000m20 Warnings.[0m
+[openstudio.workflow.OSWorkflow] <Info> EnergyPlus finished with 29037 warnings and 0 severe errors
+[openstudio.OSWorkflow.prepareEnergyPlusDir] <Info> Removing any copied EnergyPlus files
+[openstudio.OSWorkflow.prepareEnergyPlusDir] <Debug> Changing Current Directory back to: C:/openstudioapplication-1.8.0/bin
+[38;2;000;128;000m#########################Returned from State EnergyPlus#########################[0m
+[openstudio.workflow.OSWorkflow] <Debug> ReportingMeasures - selected = true
+[38;2;000;128;000m
+┌────────────────────────────────────────────────────────────────────────────────┐
+│                        Starting State ReportingMeasures                        │
+└────────────────────────────────────────────────────────────────────────────────┘[0m
+[openstudio.workflow.OSWorkflow] <Info> Beginning to execute Reporting Measures.
+[openstudio.workflow.OSWorkflow] <Debug> Finding measures of type ReportingMeasure
+[openstudio.workflow.OSWorkflow] <Debug> Running step 0
+[openstudio.workflow.OSWorkflow] <Debug> Find model's weather file and update LastEpwFilePath
+[openstudio.workflow.OSWorkflow] <Debug> Search for weather file C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources/files/USA_IL_Chicago.OHare.Intl.AP.725300_TMYx.2009-2023.epw
+[openstudio.workflow.OSWorkflow] <Debug> Creating run directory for measure in 'C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources/run/000_openstudio_results'
+[openstudio.workflow.OSWorkflow] <Debug> Found openstudio_results at primaryScriptPath: 'C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources/measures/openstudio_results/measure.rb'
+[openstudio.workflow.OSWorkflow] <Debug> Class Name: OpenStudioResults
+[openstudio.workflow.OSWorkflow] <Debug> Measure Script Path: C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources/measures/openstudio_results/measure.rb
+[openstudio.workflow.OSWorkflow] <Debug> Measure Type: ReportingMeasure
+[openstudio.workflow.OSWorkflow] <Debug> Measure Language: Ruby
+[openstudio.workflow.OSWorkflow] <Debug> measure->name()= 'OpenStudio Results'
+[openstudio.workflow.OSWorkflow] <Debug> Current step has 0 arguments
+[openstudio.standards.standard] <Info> Using OpenStudio Standards version 0.6.1 with template 90.1-2013.
+[openstudio.standards.standard] <Info> Loading OpenStudio Standards data for 90.1-2013
+[openstudio.standards.standard] <Debug> Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1
+[openstudio.standards.standard] <Debug> Adding hvac_inference from Any.hvac_inference.json
+[openstudio.standards.standard] <Debug> Adding size_category from Any.size_category.json
+[openstudio.standards.standard] <Debug> Adding climate_zone_sets from ashrae_90_1.climate_zone_sets.json
+[openstudio.standards.standard] <Debug> Adding climate_zones from ashrae_90_1.climate_zones.json
+[openstudio.standards.standard] <Debug> Adding constructions from ashrae_90_1.constructions.json
+[openstudio.standards.standard] <Debug> Adding curves from ashrae_90_1.curves.json
+[openstudio.standards.standard] <Debug> Adding entryways from ashrae_90_1.entryways.json
+[openstudio.standards.standard] <Debug> Adding fans from ashrae_90_1.fans.json
+[openstudio.standards.standard] <Debug> Adding materials from ashrae_90_1.materials.json
+[openstudio.standards.standard] <Debug> Adding parking from ashrae_90_1.parking.json
+[openstudio.standards.standard] <Debug> Adding schedules from ashrae_90_1.schedules.json
+[openstudio.standards.standard] <Debug> Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1/ashrae_90_1_2013
+[openstudio.standards.standard] <Debug> Adding boilers from ashrae_90_1_2013.boilers.json
+[openstudio.standards.standard] <Debug> Adding chillers from ashrae_90_1_2013.chillers.json
+[openstudio.standards.standard] <Debug> Adding construction_properties from ashrae_90_1_2013.construction_properties.json
+[openstudio.standards.standard] <Debug> Adding construction_sets from ashrae_90_1_2013.construction_sets.json
+[openstudio.standards.standard] <Debug> Adding economizers from ashrae_90_1_2013.economizers.json
+[openstudio.standards.standard] <Debug> Adding elevators from ashrae_90_1_2013.elevators.json
+[openstudio.standards.standard] <Debug> Adding energy_recovery from ashrae_90_1_2013.energy_recovery.json
+[openstudio.standards.standard] <Debug> Adding exterior_lighting from ashrae_90_1_2013.ext_ltg.json
+[openstudio.standards.standard] <Debug> Adding furnaces from ashrae_90_1_2013.furnaces.json
+[openstudio.standards.standard] <Debug> Adding heat_pumps from ashrae_90_1_2013.heat_pumps.json
+[openstudio.standards.standard] <Debug> Adding heat_pumps_heating from ashrae_90_1_2013.heat_pumps_heating.json
+[openstudio.standards.standard] <Debug> Adding heat_rejection from ashrae_90_1_2013.heat_rejection.json
+[openstudio.standards.standard] <Debug> Adding motors from ashrae_90_1_2013.motors.json
+[openstudio.standards.standard] <Debug> Adding prototype_inputs from ashrae_90_1_2013.prototype_inputs.json
+[openstudio.standards.standard] <Debug> Adding refrigerated_cases from ashrae_90_1_2013.ref_cases.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_system_lineup from ashrae_90_1_2013.ref_lnup.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_compressors from ashrae_90_1_2013.refrigeration_compressors.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_condenser from ashrae_90_1_2013.refrigeration_condenser.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_system from ashrae_90_1_2013.refrigeration_system.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_walkins from ashrae_90_1_2013.refrigeration_walkins.json
+[openstudio.standards.standard] <Debug> Adding space_types from ashrae_90_1_2013.spc_typ.json
+[openstudio.standards.standard] <Debug> Adding unitary_acs from ashrae_90_1_2013.unitary_acs.json
+[openstudio.standards.standard] <Debug> Adding water_heaters from ashrae_90_1_2013.water_heaters.json
+[openstudio.standards.standard] <Debug> Adding water_source_heat_pumps from ashrae_90_1_2013.water_source_heat_pumps.json
+[openstudio.standards.standard] <Debug> Adding water_source_heat_pumps_heating from ashrae_90_1_2013.water_source_heat_pumps_heating.json
+[openstudio.workflow.OSWorkflow] <Debug> argumentMap={"air_loops_detail_section": "true", "annual_overview_section": "true", "building_summary_section": "true", "cost_summary_section": "true", "envelope_section_section": "true", "exterior_light_section": "true", "hvac_load_profile": "true", "interior_lighting_section": "true", "measure_warning_section": "true", "monthly_overview_section": "true", "outdoor_air_section": "true", "plant_loops_detail_section": "true", "plug_loads_section": "true", "reg_monthly_details": "false", "schedules_overview_section": "true", "source_energy_section": "true", "space_type_breakdown_section": "true", "space_type_details_section": "true", "units": "IP", "utility_bills_rates_section": "true", "water_use_section": "true", "zone_condition_section": "true", "zone_equipment_detail_section": "true", "zone_summary_section": "true"}
+[openstudio.energyplus.SqlFile] <Debug> Dictionary Built
+[openstudio.standards.standard] <Info> Using OpenStudio Standards version 0.6.1 with template 90.1-2013.
+[openstudio.standards.standard] <Info> Loading OpenStudio Standards data for 90.1-2013
+[openstudio.standards.standard] <Debug> Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1
+[openstudio.standards.standard] <Debug> Adding hvac_inference from Any.hvac_inference.json
+[openstudio.standards.standard] <Debug> Adding size_category from Any.size_category.json
+[openstudio.standards.standard] <Debug> Adding climate_zone_sets from ashrae_90_1.climate_zone_sets.json
+[openstudio.standards.standard] <Debug> Adding climate_zones from ashrae_90_1.climate_zones.json
+[openstudio.standards.standard] <Debug> Adding constructions from ashrae_90_1.constructions.json
+[openstudio.standards.standard] <Debug> Adding curves from ashrae_90_1.curves.json
+[openstudio.standards.standard] <Debug> Adding entryways from ashrae_90_1.entryways.json
+[openstudio.standards.standard] <Debug> Adding fans from ashrae_90_1.fans.json
+[openstudio.standards.standard] <Debug> Adding materials from ashrae_90_1.materials.json
+[openstudio.standards.standard] <Debug> Adding parking from ashrae_90_1.parking.json
+[openstudio.standards.standard] <Debug> Adding schedules from ashrae_90_1.schedules.json
+[openstudio.standards.standard] <Debug> Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1/ashrae_90_1_2013
+[openstudio.standards.standard] <Debug> Adding boilers from ashrae_90_1_2013.boilers.json
+[openstudio.standards.standard] <Debug> Adding chillers from ashrae_90_1_2013.chillers.json
+[openstudio.standards.standard] <Debug> Adding construction_properties from ashrae_90_1_2013.construction_properties.json
+[openstudio.standards.standard] <Debug> Adding construction_sets from ashrae_90_1_2013.construction_sets.json
+[openstudio.standards.standard] <Debug> Adding economizers from ashrae_90_1_2013.economizers.json
+[openstudio.standards.standard] <Debug> Adding elevators from ashrae_90_1_2013.elevators.json
+[openstudio.standards.standard] <Debug> Adding energy_recovery from ashrae_90_1_2013.energy_recovery.json
+[openstudio.standards.standard] <Debug> Adding exterior_lighting from ashrae_90_1_2013.ext_ltg.json
+[openstudio.standards.standard] <Debug> Adding furnaces from ashrae_90_1_2013.furnaces.json
+[openstudio.standards.standard] <Debug> Adding heat_pumps from ashrae_90_1_2013.heat_pumps.json
+[openstudio.standards.standard] <Debug> Adding heat_pumps_heating from ashrae_90_1_2013.heat_pumps_heating.json
+[openstudio.standards.standard] <Debug> Adding heat_rejection from ashrae_90_1_2013.heat_rejection.json
+[openstudio.standards.standard] <Debug> Adding motors from ashrae_90_1_2013.motors.json
+[openstudio.standards.standard] <Debug> Adding prototype_inputs from ashrae_90_1_2013.prototype_inputs.json
+[openstudio.standards.standard] <Debug> Adding refrigerated_cases from ashrae_90_1_2013.ref_cases.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_system_lineup from ashrae_90_1_2013.ref_lnup.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_compressors from ashrae_90_1_2013.refrigeration_compressors.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_condenser from ashrae_90_1_2013.refrigeration_condenser.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_system from ashrae_90_1_2013.refrigeration_system.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_walkins from ashrae_90_1_2013.refrigeration_walkins.json
+[openstudio.standards.standard] <Debug> Adding space_types from ashrae_90_1_2013.spc_typ.json
+[openstudio.standards.standard] <Debug> Adding unitary_acs from ashrae_90_1_2013.unitary_acs.json
+[openstudio.standards.standard] <Debug> Adding water_heaters from ashrae_90_1_2013.water_heaters.json
+[openstudio.standards.standard] <Debug> Adding water_source_heat_pumps from ashrae_90_1_2013.water_source_heat_pumps.json
+[openstudio.standards.standard] <Debug> Adding water_source_heat_pumps_heating from ashrae_90_1_2013.water_source_heat_pumps_heating.json
+[openstudio.measure.OSRunner] <Info> Gathering data from EnergyPlus SQL file and OSM model. Will report in IP Units
+[openstudio.standards.standard] <Info> Using OpenStudio Standards version 0.6.1 with template 90.1-2013.
+[openstudio.standards.standard] <Info> Loading OpenStudio Standards data for 90.1-2013
+[openstudio.standards.standard] <Debug> Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1
+[openstudio.standards.standard] <Debug> Adding hvac_inference from Any.hvac_inference.json
+[openstudio.standards.standard] <Debug> Adding size_category from Any.size_category.json
+[openstudio.standards.standard] <Debug> Adding climate_zone_sets from ashrae_90_1.climate_zone_sets.json
+[openstudio.standards.standard] <Debug> Adding climate_zones from ashrae_90_1.climate_zones.json
+[openstudio.standards.standard] <Debug> Adding constructions from ashrae_90_1.constructions.json
+[openstudio.standards.standard] <Debug> Adding curves from ashrae_90_1.curves.json
+[openstudio.standards.standard] <Debug> Adding entryways from ashrae_90_1.entryways.json
+[openstudio.standards.standard] <Debug> Adding fans from ashrae_90_1.fans.json
+[openstudio.standards.standard] <Debug> Adding materials from ashrae_90_1.materials.json
+[openstudio.standards.standard] <Debug> Adding parking from ashrae_90_1.parking.json
+[openstudio.standards.standard] <Debug> Adding schedules from ashrae_90_1.schedules.json
+[openstudio.standards.standard] <Debug> Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1/ashrae_90_1_2013
+[openstudio.standards.standard] <Debug> Adding boilers from ashrae_90_1_2013.boilers.json
+[openstudio.standards.standard] <Debug> Adding chillers from ashrae_90_1_2013.chillers.json
+[openstudio.standards.standard] <Debug> Adding construction_properties from ashrae_90_1_2013.construction_properties.json
+[openstudio.standards.standard] <Debug> Adding construction_sets from ashrae_90_1_2013.construction_sets.json
+[openstudio.standards.standard] <Debug> Adding economizers from ashrae_90_1_2013.economizers.json
+[openstudio.standards.standard] <Debug> Adding elevators from ashrae_90_1_2013.elevators.json
+[openstudio.standards.standard] <Debug> Adding energy_recovery from ashrae_90_1_2013.energy_recovery.json
+[openstudio.standards.standard] <Debug> Adding exterior_lighting from ashrae_90_1_2013.ext_ltg.json
+[openstudio.standards.standard] <Debug> Adding furnaces from ashrae_90_1_2013.furnaces.json
+[openstudio.standards.standard] <Debug> Adding heat_pumps from ashrae_90_1_2013.heat_pumps.json
+[openstudio.standards.standard] <Debug> Adding heat_pumps_heating from ashrae_90_1_2013.heat_pumps_heating.json
+[openstudio.standards.standard] <Debug> Adding heat_rejection from ashrae_90_1_2013.heat_rejection.json
+[openstudio.standards.standard] <Debug> Adding motors from ashrae_90_1_2013.motors.json
+[openstudio.standards.standard] <Debug> Adding prototype_inputs from ashrae_90_1_2013.prototype_inputs.json
+[openstudio.standards.standard] <Debug> Adding refrigerated_cases from ashrae_90_1_2013.ref_cases.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_system_lineup from ashrae_90_1_2013.ref_lnup.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_compressors from ashrae_90_1_2013.refrigeration_compressors.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_condenser from ashrae_90_1_2013.refrigeration_condenser.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_system from ashrae_90_1_2013.refrigeration_system.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_walkins from ashrae_90_1_2013.refrigeration_walkins.json
+[openstudio.standards.standard] <Debug> Adding space_types from ashrae_90_1_2013.spc_typ.json
+[openstudio.standards.standard] <Debug> Adding unitary_acs from ashrae_90_1_2013.unitary_acs.json
+[openstudio.standards.standard] <Debug> Adding water_heaters from ashrae_90_1_2013.water_heaters.json
+[openstudio.standards.standard] <Debug> Adding water_source_heat_pumps from ashrae_90_1_2013.water_source_heat_pumps.json
+[openstudio.standards.standard] <Debug> Adding water_source_heat_pumps_heating from ashrae_90_1_2013.water_source_heat_pumps_heating.json
+[openstudio.standards.standard] <Info> Using OpenStudio Standards version 0.6.1 with template 90.1-2013.
+[openstudio.standards.standard] <Info> Loading OpenStudio Standards data for 90.1-2013
+[openstudio.standards.standard] <Debug> Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1
+[openstudio.standards.standard] <Debug> Adding hvac_inference from Any.hvac_inference.json
+[openstudio.standards.standard] <Debug> Adding size_category from Any.size_category.json
+[openstudio.standards.standard] <Debug> Adding climate_zone_sets from ashrae_90_1.climate_zone_sets.json
+[openstudio.standards.standard] <Debug> Adding climate_zones from ashrae_90_1.climate_zones.json
+[openstudio.standards.standard] <Debug> Adding constructions from ashrae_90_1.constructions.json
+[openstudio.standards.standard] <Debug> Adding curves from ashrae_90_1.curves.json
+[openstudio.standards.standard] <Debug> Adding entryways from ashrae_90_1.entryways.json
+[openstudio.standards.standard] <Debug> Adding fans from ashrae_90_1.fans.json
+[openstudio.standards.standard] <Debug> Adding materials from ashrae_90_1.materials.json
+[openstudio.standards.standard] <Debug> Adding parking from ashrae_90_1.parking.json
+[openstudio.standards.standard] <Debug> Adding schedules from ashrae_90_1.schedules.json
+[openstudio.standards.standard] <Debug> Loading JSON files from OpenStudio CLI embedded directory :/ruby/3.2.0/gems/openstudio-standards-0.6.1/lib/openstudio-standards/standards/ashrae_90_1/ashrae_90_1_2013
+[openstudio.standards.standard] <Debug> Adding boilers from ashrae_90_1_2013.boilers.json
+[openstudio.standards.standard] <Debug> Adding chillers from ashrae_90_1_2013.chillers.json
+[openstudio.standards.standard] <Debug> Adding construction_properties from ashrae_90_1_2013.construction_properties.json
+[openstudio.standards.standard] <Debug> Adding construction_sets from ashrae_90_1_2013.construction_sets.json
+[openstudio.standards.standard] <Debug> Adding economizers from ashrae_90_1_2013.economizers.json
+[openstudio.standards.standard] <Debug> Adding elevators from ashrae_90_1_2013.elevators.json
+[openstudio.standards.standard] <Debug> Adding energy_recovery from ashrae_90_1_2013.energy_recovery.json
+[openstudio.standards.standard] <Debug> Adding exterior_lighting from ashrae_90_1_2013.ext_ltg.json
+[openstudio.standards.standard] <Debug> Adding furnaces from ashrae_90_1_2013.furnaces.json
+[openstudio.standards.standard] <Debug> Adding heat_pumps from ashrae_90_1_2013.heat_pumps.json
+[openstudio.standards.standard] <Debug> Adding heat_pumps_heating from ashrae_90_1_2013.heat_pumps_heating.json
+[openstudio.standards.standard] <Debug> Adding heat_rejection from ashrae_90_1_2013.heat_rejection.json
+[openstudio.standards.standard] <Debug> Adding motors from ashrae_90_1_2013.motors.json
+[openstudio.standards.standard] <Debug> Adding prototype_inputs from ashrae_90_1_2013.prototype_inputs.json
+[openstudio.standards.standard] <Debug> Adding refrigerated_cases from ashrae_90_1_2013.ref_cases.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_system_lineup from ashrae_90_1_2013.ref_lnup.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_compressors from ashrae_90_1_2013.refrigeration_compressors.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_condenser from ashrae_90_1_2013.refrigeration_condenser.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_system from ashrae_90_1_2013.refrigeration_system.json
+[openstudio.standards.standard] <Debug> Adding refrigeration_walkins from ashrae_90_1_2013.refrigeration_walkins.json
+[openstudio.standards.standard] <Debug> Adding space_types from ashrae_90_1_2013.spc_typ.json
+[openstudio.standards.standard] <Debug> Adding unitary_acs from ashrae_90_1_2013.unitary_acs.json
+[openstudio.standards.standard] <Debug> Adding water_heaters from ashrae_90_1_2013.water_heaters.json
+[openstudio.standards.standard] <Debug> Adding water_source_heat_pumps from ashrae_90_1_2013.water_source_heat_pumps.json
+[openstudio.standards.standard] <Debug> Adding water_source_heat_pumps_heating from ashrae_90_1_2013.water_source_heat_pumps_heating.json
+[openstudio.energyplus.SqlFile] <Debug> Making time series for envPeriod = 'RUN PERIOD 1', reportingFrequency = 'Monthly', timeSeriesName = 'Site Outdoor Air Drybulb Temperature', keyValue = 'Environment'
+[openstudio.energyplus.SqlFile] <Debug> RUN PERIOD 1
+[openstudio.energyplus.SqlFile] <Debug> Site Outdoor Air Drybulb Temperature
+[openstudio.energyplus.SqlFile] <Debug> SQL Query:
+SELECT dt.VariableValue, Time.Year, Time.Month, Time.Day, Time.Interval FROM ReportVariableData dt INNER JOIN Time ON Time.timeIndex = dt.TimeIndex WHERE  dt.ReportVariableDataDictionaryIndex=7 AND Time.EnvironmentPeriodIndex = 115Return Code:
+100
+[openstudio.energyplus.SqlFile] <Debug> Time series found
+[openstudio.energyplus.SqlFile] <Debug> Making time series for envPeriod = 'RUN PERIOD 1', reportingFrequency = 'Hourly', timeSeriesName = 'Zone Air Temperature', keyValue = 'THERMAL ZONE 1'
+[openstudio.energyplus.SqlFile] <Debug> RUN PERIOD 1
+[openstudio.energyplus.SqlFile] <Debug> Zone Air Temperature
+[openstudio.energyplus.SqlFile] <Debug> SQL Query:
+SELECT dt.VariableValue, Time.Year, Time.Month, Time.Day, Time.Interval FROM ReportVariableData dt INNER JOIN Time ON Time.timeIndex = dt.TimeIndex WHERE  dt.ReportVariableDataDictionaryIndex=202 AND Time.EnvironmentPeriodIndex = 115Return Code:
+100
+[openstudio.energyplus.SqlFile] <Debug> Time series found
+[openstudio.energyplus.SqlFile] <Debug> Making time series for envPeriod = 'RUN PERIOD 1', reportingFrequency = 'Hourly', timeSeriesName = 'Zone Air Relative Humidity', keyValue = 'THERMAL ZONE 1'
+[openstudio.energyplus.SqlFile] <Debug> RUN PERIOD 1
+[openstudio.energyplus.SqlFile] <Debug> Zone Air Relative Humidity
+[openstudio.energyplus.SqlFile] <Debug> SQL Query:
+SELECT dt.VariableValue, Time.Year, Time.Month, Time.Day, Time.Interval FROM ReportVariableData dt INNER JOIN Time ON Time.timeIndex = dt.TimeIndex WHERE  dt.ReportVariableDataDictionaryIndex=203 AND Time.EnvironmentPeriodIndex = 115Return Code:
+100
+[openstudio.energyplus.SqlFile] <Debug> Time series found
+[openstudio.measure.OSRunner] <Info> Generated report with 22 sections to ./report.html.
+[openstudio.workflow.OSWorkflow] <Debug> Step Result: Success
+[openstudio.workflow.OSWorkflow] <Info> Finished applying Reporting Measures.
+[38;2;000;128;000m#####################Returned from State ReportingMeasures######################[0m
+[openstudio.workflow.OSWorkflow] <Debug> PostProcess - selected = true
+[38;2;000;128;000m
+┌────────────────────────────────────────────────────────────────────────────────┐
+│                           Starting State PostProcess                           │
+└────────────────────────────────────────────────────────────────────────────────┘[0m
+[openstudio.workflow.OSWorkflow] <Info> Gathering reports
+[openstudio.workflow.Util] <Info> Run directory: C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources/run
+[openstudio.workflow.Util] <Info> Reports directoryC:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources
+[openstudio.workflow.Util] <Info> Saving EnergyPlus HTML report to C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources/reports/eplustbl.html
+[openstudio.workflow.Util] <Info> Saving report C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources/run/000_openstudio_results/report.html to C:/Users/hp/AppData/Local/Temp/osmodel-62f1-c4d7-05e2-55b4-1776850929-0/resources/reports/openstudio_results_report.html
+[openstudio.workflow.OSWorkflow] <Info> Finished gathering reports
+[38;2;000;128;000m########################Returned from State PostProcess#########################[0m
+[openstudio.workflow.OSWorkflow] <Debug> Cleanup - selected = true
+[38;2;000;128;000m
+┌────────────────────────────────────────────────────────────────────────────────┐
+│                             Starting State Cleanup                             │
+└────────────────────────────────────────────────────────────────────────────────┘[0m
+[openstudio.workflow.OSWorkflow] <Info> Beginning cleanup of the run directory
+[openstudio.workflow.OSWorkflow] <Info> Finished cleanup of the run directory
+[38;2;000;128;000m##########################Returned from State Cleanup###########################[0m

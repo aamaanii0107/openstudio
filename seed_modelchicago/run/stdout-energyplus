@@ -1,0 +1,2026 @@
+ExpandObjects Started.
+No expanded file generated.
+ExpandObjects Finished. Time:     0.062
+EnergyPlus Starting
+EnergyPlus, Version 24.1.0-9d7789a3ac, YMD=2026.04.22 12:45
+Initializing Response Factors
+Calculating CTFs for "ASHRAE 189.1-2009 EXTROOF IEAD CLIMATEZONE 2-5"
+Calculating CTFs for "ASHRAE 189.1-2009 EXTROOF IEAD CLIMATEZONE 2-5"
+Calculating CTFs for "ASHRAE 189.1-2009 EXTWALL MASS CLIMATEZONE 3"
+Calculating CTFs for "EXTSLABCARPET 4IN CLIMATEZONE 1-8"
+Initializing Window Optical Properties
+Initializing Solar Calculations
+Allocate Solar Module Arrays
+Initializing Zone and Enclosure Report Variables
+Initializing Surface (Shading) Report Variables
+Computing Interior Solar Absorption Factors
+Determining Shadowing Combinations
+Computing Window Shade Absorption Factors
+Proceeding with Initializing Solar Calculations
+Initializing Surfaces
+Initializing Outdoor environment for Surfaces
+Setting up Surface Reporting Variables
+Initializing Temperature and Flux Histories
+Initializing Window Shading
+Computing Interior Absorption Factors
+Computing Interior Diffuse Solar Absorption Factors
+Initializing Solar Heat Gains
+Initializing Internal Heat Gains
+Initializing Interior Solar Distribution
+Initializing Interior Convection Coefficients
+Gathering Information for Predefined Reporting
+Completed Initializing Surface Heat Balance
+Calculate Outside Surface Heat Balance
+Calculate Inside Surface Heat Balance
+Calculate Air Heat Balance
+Initializing HVAC
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #1 CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS DB=>MWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #2 CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS DP=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #3 CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS ENTH=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #4 CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS WB=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #5 CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS DB=>MWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #6 CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS DP=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #7 CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS ENTH=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #8 CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS WB=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #9 CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS DB=>MWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #10 CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS DP=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #11 CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS ENTH=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #12 CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS WB=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #13 CHICAGO.OHARE.INTL.AP ANN HTG 99% CONDNS DB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #14 CHICAGO.OHARE.INTL.AP ANN HTG 99.6% CONDNS DB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #15 CHICAGO.OHARE.INTL.AP ANN HTG WIND 99% CONDNS WS=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #16 CHICAGO.OHARE.INTL.AP ANN HTG WIND 99.6% CONDNS WS=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #17 CHICAGO.OHARE.INTL.AP ANN HUM_N 99% CONDNS DP=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #18 CHICAGO.OHARE.INTL.AP ANN HUM_N 99.6% CONDNS DP=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #19 CHICAGO.OHARE.INTL.AP APRIL .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #20 CHICAGO.OHARE.INTL.AP APRIL .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #21 CHICAGO.OHARE.INTL.AP APRIL 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #22 CHICAGO.OHARE.INTL.AP APRIL 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #23 CHICAGO.OHARE.INTL.AP APRIL 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #24 CHICAGO.OHARE.INTL.AP APRIL 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #25 CHICAGO.OHARE.INTL.AP APRIL 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #26 CHICAGO.OHARE.INTL.AP APRIL 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #27 CHICAGO.OHARE.INTL.AP AUGUST .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #28 CHICAGO.OHARE.INTL.AP AUGUST .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #29 CHICAGO.OHARE.INTL.AP AUGUST 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #30 CHICAGO.OHARE.INTL.AP AUGUST 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #31 CHICAGO.OHARE.INTL.AP AUGUST 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #32 CHICAGO.OHARE.INTL.AP AUGUST 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #33 CHICAGO.OHARE.INTL.AP AUGUST 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #34 CHICAGO.OHARE.INTL.AP AUGUST 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #35 CHICAGO.OHARE.INTL.AP DECEMBER .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #36 CHICAGO.OHARE.INTL.AP DECEMBER .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #37 CHICAGO.OHARE.INTL.AP DECEMBER 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #38 CHICAGO.OHARE.INTL.AP DECEMBER 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #39 CHICAGO.OHARE.INTL.AP DECEMBER 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #40 CHICAGO.OHARE.INTL.AP DECEMBER 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #41 CHICAGO.OHARE.INTL.AP DECEMBER 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #42 CHICAGO.OHARE.INTL.AP DECEMBER 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #43 CHICAGO.OHARE.INTL.AP FEBRUARY .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #44 CHICAGO.OHARE.INTL.AP FEBRUARY .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #45 CHICAGO.OHARE.INTL.AP FEBRUARY 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #46 CHICAGO.OHARE.INTL.AP FEBRUARY 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #47 CHICAGO.OHARE.INTL.AP FEBRUARY 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #48 CHICAGO.OHARE.INTL.AP FEBRUARY 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #49 CHICAGO.OHARE.INTL.AP FEBRUARY 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #50 CHICAGO.OHARE.INTL.AP FEBRUARY 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #51 CHICAGO.OHARE.INTL.AP JANUARY .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #52 CHICAGO.OHARE.INTL.AP JANUARY .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #53 CHICAGO.OHARE.INTL.AP JANUARY 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #54 CHICAGO.OHARE.INTL.AP JANUARY 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #55 CHICAGO.OHARE.INTL.AP JANUARY 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #56 CHICAGO.OHARE.INTL.AP JANUARY 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #57 CHICAGO.OHARE.INTL.AP JANUARY 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #58 CHICAGO.OHARE.INTL.AP JANUARY 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #59 CHICAGO.OHARE.INTL.AP JULY .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #60 CHICAGO.OHARE.INTL.AP JULY .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #61 CHICAGO.OHARE.INTL.AP JULY 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #62 CHICAGO.OHARE.INTL.AP JULY 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #63 CHICAGO.OHARE.INTL.AP JULY 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #64 CHICAGO.OHARE.INTL.AP JULY 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #65 CHICAGO.OHARE.INTL.AP JULY 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #66 CHICAGO.OHARE.INTL.AP JULY 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #67 CHICAGO.OHARE.INTL.AP JUNE .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #68 CHICAGO.OHARE.INTL.AP JUNE .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #69 CHICAGO.OHARE.INTL.AP JUNE 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #70 CHICAGO.OHARE.INTL.AP JUNE 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #71 CHICAGO.OHARE.INTL.AP JUNE 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #72 CHICAGO.OHARE.INTL.AP JUNE 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #73 CHICAGO.OHARE.INTL.AP JUNE 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #74 CHICAGO.OHARE.INTL.AP JUNE 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #75 CHICAGO.OHARE.INTL.AP MARCH .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #76 CHICAGO.OHARE.INTL.AP MARCH .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #77 CHICAGO.OHARE.INTL.AP MARCH 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #78 CHICAGO.OHARE.INTL.AP MARCH 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #79 CHICAGO.OHARE.INTL.AP MARCH 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #80 CHICAGO.OHARE.INTL.AP MARCH 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #81 CHICAGO.OHARE.INTL.AP MARCH 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #82 CHICAGO.OHARE.INTL.AP MARCH 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #83 CHICAGO.OHARE.INTL.AP MAY .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #84 CHICAGO.OHARE.INTL.AP MAY .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #85 CHICAGO.OHARE.INTL.AP MAY 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #86 CHICAGO.OHARE.INTL.AP MAY 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #87 CHICAGO.OHARE.INTL.AP MAY 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #88 CHICAGO.OHARE.INTL.AP MAY 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #89 CHICAGO.OHARE.INTL.AP MAY 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #90 CHICAGO.OHARE.INTL.AP MAY 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #91 CHICAGO.OHARE.INTL.AP NOVEMBER .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #92 CHICAGO.OHARE.INTL.AP NOVEMBER .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #93 CHICAGO.OHARE.INTL.AP NOVEMBER 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #94 CHICAGO.OHARE.INTL.AP NOVEMBER 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #95 CHICAGO.OHARE.INTL.AP NOVEMBER 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #96 CHICAGO.OHARE.INTL.AP NOVEMBER 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #97 CHICAGO.OHARE.INTL.AP NOVEMBER 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #98 CHICAGO.OHARE.INTL.AP NOVEMBER 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #99 CHICAGO.OHARE.INTL.AP OCTOBER .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #100 CHICAGO.OHARE.INTL.AP OCTOBER .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #101 CHICAGO.OHARE.INTL.AP OCTOBER 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #102 CHICAGO.OHARE.INTL.AP OCTOBER 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #103 CHICAGO.OHARE.INTL.AP OCTOBER 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #104 CHICAGO.OHARE.INTL.AP OCTOBER 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #105 CHICAGO.OHARE.INTL.AP OCTOBER 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #106 CHICAGO.OHARE.INTL.AP OCTOBER 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #107 CHICAGO.OHARE.INTL.AP SEPTEMBER .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #108 CHICAGO.OHARE.INTL.AP SEPTEMBER .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #109 CHICAGO.OHARE.INTL.AP SEPTEMBER 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #110 CHICAGO.OHARE.INTL.AP SEPTEMBER 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #111 CHICAGO.OHARE.INTL.AP SEPTEMBER 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #112 CHICAGO.OHARE.INTL.AP SEPTEMBER 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #113 CHICAGO.OHARE.INTL.AP SEPTEMBER 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #114 CHICAGO.OHARE.INTL.AP SEPTEMBER 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #1 CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS DB=>MWB
+Calculating System sizing
+...for Sizing Period: #2 CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS DP=>MDB
+Calculating System sizing
+...for Sizing Period: #3 CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS ENTH=>MDB
+Calculating System sizing
+...for Sizing Period: #4 CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS WB=>MDB
+Calculating System sizing
+...for Sizing Period: #5 CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS DB=>MWB
+Calculating System sizing
+...for Sizing Period: #6 CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS DP=>MDB
+Calculating System sizing
+...for Sizing Period: #7 CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS ENTH=>MDB
+Calculating System sizing
+...for Sizing Period: #8 CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS WB=>MDB
+Calculating System sizing
+...for Sizing Period: #9 CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS DB=>MWB
+Calculating System sizing
+...for Sizing Period: #10 CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS DP=>MDB
+Calculating System sizing
+...for Sizing Period: #11 CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS ENTH=>MDB
+Calculating System sizing
+...for Sizing Period: #12 CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS WB=>MDB
+Calculating System sizing
+...for Sizing Period: #13 CHICAGO.OHARE.INTL.AP ANN HTG 99% CONDNS DB
+Calculating System sizing
+...for Sizing Period: #14 CHICAGO.OHARE.INTL.AP ANN HTG 99.6% CONDNS DB
+Calculating System sizing
+...for Sizing Period: #15 CHICAGO.OHARE.INTL.AP ANN HTG WIND 99% CONDNS WS=>MCDB
+Calculating System sizing
+...for Sizing Period: #16 CHICAGO.OHARE.INTL.AP ANN HTG WIND 99.6% CONDNS WS=>MCDB
+Calculating System sizing
+...for Sizing Period: #17 CHICAGO.OHARE.INTL.AP ANN HUM_N 99% CONDNS DP=>MCDB
+Calculating System sizing
+...for Sizing Period: #18 CHICAGO.OHARE.INTL.AP ANN HUM_N 99.6% CONDNS DP=>MCDB
+Calculating System sizing
+...for Sizing Period: #19 CHICAGO.OHARE.INTL.AP APRIL .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #20 CHICAGO.OHARE.INTL.AP APRIL .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #21 CHICAGO.OHARE.INTL.AP APRIL 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #22 CHICAGO.OHARE.INTL.AP APRIL 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #23 CHICAGO.OHARE.INTL.AP APRIL 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #24 CHICAGO.OHARE.INTL.AP APRIL 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #25 CHICAGO.OHARE.INTL.AP APRIL 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #26 CHICAGO.OHARE.INTL.AP APRIL 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #27 CHICAGO.OHARE.INTL.AP AUGUST .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #28 CHICAGO.OHARE.INTL.AP AUGUST .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #29 CHICAGO.OHARE.INTL.AP AUGUST 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #30 CHICAGO.OHARE.INTL.AP AUGUST 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #31 CHICAGO.OHARE.INTL.AP AUGUST 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #32 CHICAGO.OHARE.INTL.AP AUGUST 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #33 CHICAGO.OHARE.INTL.AP AUGUST 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #34 CHICAGO.OHARE.INTL.AP AUGUST 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #35 CHICAGO.OHARE.INTL.AP DECEMBER .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #36 CHICAGO.OHARE.INTL.AP DECEMBER .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #37 CHICAGO.OHARE.INTL.AP DECEMBER 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #38 CHICAGO.OHARE.INTL.AP DECEMBER 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #39 CHICAGO.OHARE.INTL.AP DECEMBER 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #40 CHICAGO.OHARE.INTL.AP DECEMBER 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #41 CHICAGO.OHARE.INTL.AP DECEMBER 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #42 CHICAGO.OHARE.INTL.AP DECEMBER 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #43 CHICAGO.OHARE.INTL.AP FEBRUARY .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #44 CHICAGO.OHARE.INTL.AP FEBRUARY .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #45 CHICAGO.OHARE.INTL.AP FEBRUARY 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #46 CHICAGO.OHARE.INTL.AP FEBRUARY 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #47 CHICAGO.OHARE.INTL.AP FEBRUARY 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #48 CHICAGO.OHARE.INTL.AP FEBRUARY 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #49 CHICAGO.OHARE.INTL.AP FEBRUARY 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #50 CHICAGO.OHARE.INTL.AP FEBRUARY 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #51 CHICAGO.OHARE.INTL.AP JANUARY .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #52 CHICAGO.OHARE.INTL.AP JANUARY .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #53 CHICAGO.OHARE.INTL.AP JANUARY 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #54 CHICAGO.OHARE.INTL.AP JANUARY 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #55 CHICAGO.OHARE.INTL.AP JANUARY 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #56 CHICAGO.OHARE.INTL.AP JANUARY 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #57 CHICAGO.OHARE.INTL.AP JANUARY 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #58 CHICAGO.OHARE.INTL.AP JANUARY 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #59 CHICAGO.OHARE.INTL.AP JULY .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #60 CHICAGO.OHARE.INTL.AP JULY .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #61 CHICAGO.OHARE.INTL.AP JULY 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #62 CHICAGO.OHARE.INTL.AP JULY 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #63 CHICAGO.OHARE.INTL.AP JULY 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #64 CHICAGO.OHARE.INTL.AP JULY 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #65 CHICAGO.OHARE.INTL.AP JULY 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #66 CHICAGO.OHARE.INTL.AP JULY 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #67 CHICAGO.OHARE.INTL.AP JUNE .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #68 CHICAGO.OHARE.INTL.AP JUNE .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #69 CHICAGO.OHARE.INTL.AP JUNE 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #70 CHICAGO.OHARE.INTL.AP JUNE 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #71 CHICAGO.OHARE.INTL.AP JUNE 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #72 CHICAGO.OHARE.INTL.AP JUNE 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #73 CHICAGO.OHARE.INTL.AP JUNE 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #74 CHICAGO.OHARE.INTL.AP JUNE 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #75 CHICAGO.OHARE.INTL.AP MARCH .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #76 CHICAGO.OHARE.INTL.AP MARCH .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #77 CHICAGO.OHARE.INTL.AP MARCH 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #78 CHICAGO.OHARE.INTL.AP MARCH 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #79 CHICAGO.OHARE.INTL.AP MARCH 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #80 CHICAGO.OHARE.INTL.AP MARCH 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #81 CHICAGO.OHARE.INTL.AP MARCH 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #82 CHICAGO.OHARE.INTL.AP MARCH 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #83 CHICAGO.OHARE.INTL.AP MAY .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #84 CHICAGO.OHARE.INTL.AP MAY .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #85 CHICAGO.OHARE.INTL.AP MAY 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #86 CHICAGO.OHARE.INTL.AP MAY 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #87 CHICAGO.OHARE.INTL.AP MAY 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #88 CHICAGO.OHARE.INTL.AP MAY 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #89 CHICAGO.OHARE.INTL.AP MAY 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #90 CHICAGO.OHARE.INTL.AP MAY 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #91 CHICAGO.OHARE.INTL.AP NOVEMBER .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #92 CHICAGO.OHARE.INTL.AP NOVEMBER .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #93 CHICAGO.OHARE.INTL.AP NOVEMBER 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #94 CHICAGO.OHARE.INTL.AP NOVEMBER 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #95 CHICAGO.OHARE.INTL.AP NOVEMBER 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #96 CHICAGO.OHARE.INTL.AP NOVEMBER 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #97 CHICAGO.OHARE.INTL.AP NOVEMBER 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #98 CHICAGO.OHARE.INTL.AP NOVEMBER 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #99 CHICAGO.OHARE.INTL.AP OCTOBER .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #100 CHICAGO.OHARE.INTL.AP OCTOBER .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #101 CHICAGO.OHARE.INTL.AP OCTOBER 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #102 CHICAGO.OHARE.INTL.AP OCTOBER 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #103 CHICAGO.OHARE.INTL.AP OCTOBER 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #104 CHICAGO.OHARE.INTL.AP OCTOBER 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #105 CHICAGO.OHARE.INTL.AP OCTOBER 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #106 CHICAGO.OHARE.INTL.AP OCTOBER 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #107 CHICAGO.OHARE.INTL.AP SEPTEMBER .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #108 CHICAGO.OHARE.INTL.AP SEPTEMBER .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #109 CHICAGO.OHARE.INTL.AP SEPTEMBER 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #110 CHICAGO.OHARE.INTL.AP SEPTEMBER 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #111 CHICAGO.OHARE.INTL.AP SEPTEMBER 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #112 CHICAGO.OHARE.INTL.AP SEPTEMBER 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #113 CHICAGO.OHARE.INTL.AP SEPTEMBER 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #114 CHICAGO.OHARE.INTL.AP SEPTEMBER 5% CONDNS WB=>MCDB
+Adjusting Air System Sizing
+Adjusting Standard 62.1 Ventilation Sizing
+Initializing Simulation
+Reporting Surfaces
+Beginning HVAC Sizing Simulation
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS DB=>MWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS DP=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS ENTH=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS WB=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS DB=>MWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS DP=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS ENTH=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS WB=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS DB=>MWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS DP=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS ENTH=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS WB=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HTG 99% CONDNS DB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HTG 99.6% CONDNS DB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HTG WIND 99% CONDNS WS=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HTG WIND 99.6% CONDNS WS=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HUM_N 99% CONDNS DP=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HUM_N 99.6% CONDNS DP=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Beginning Primary Simulation
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS DB=>MWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS DP=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS ENTH=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG .4% CONDNS WB=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS DB=>MWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS DP=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS ENTH=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 1% CONDNS WB=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS DB=>MWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS DP=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS ENTH=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP ANN CLG 2% CONDNS WB=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HTG 99% CONDNS DB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HTG 99.6% CONDNS DB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HTG WIND 99% CONDNS WS=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HTG WIND 99.6% CONDNS WS=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HUM_N 99% CONDNS DP=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP ANN HUM_N 99.6% CONDNS DP=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for CHICAGO.OHARE.INTL.AP APRIL 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for CHICAGO.OHARE.INTL.AP AUGUST 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for CHICAGO.OHARE.INTL.AP DECEMBER 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for CHICAGO.OHARE.INTL.AP FEBRUARY 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for CHICAGO.OHARE.INTL.AP JANUARY 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for CHICAGO.OHARE.INTL.AP JULY 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for CHICAGO.OHARE.INTL.AP JUNE 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for CHICAGO.OHARE.INTL.AP MARCH 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for CHICAGO.OHARE.INTL.AP MAY 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for CHICAGO.OHARE.INTL.AP NOVEMBER 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for CHICAGO.OHARE.INTL.AP OCTOBER 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for CHICAGO.OHARE.INTL.AP SEPTEMBER 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/01/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=01/21/2006
+Continuing Simulation at 01/21/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=02/10/2006
+Continuing Simulation at 02/10/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=03/02/2006
+Continuing Simulation at 03/02/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=03/22/2006
+Continuing Simulation at 03/22/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=04/11/2006
+Continuing Simulation at 04/11/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=05/01/2006
+Continuing Simulation at 05/01/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=05/21/2006
+Continuing Simulation at 05/21/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=06/10/2006
+Continuing Simulation at 06/10/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=06/30/2006
+Continuing Simulation at 06/30/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=07/20/2006
+Continuing Simulation at 07/20/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=08/09/2006
+Continuing Simulation at 08/09/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=08/29/2006
+Continuing Simulation at 08/29/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=09/18/2006
+Continuing Simulation at 09/18/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=10/08/2006
+Continuing Simulation at 10/08/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=10/28/2006
+Continuing Simulation at 10/28/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=11/17/2006
+Continuing Simulation at 11/17/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=12/07/2006
+Continuing Simulation at 12/07/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=12/27/2006
+Continuing Simulation at 12/27/2006 for RUN PERIOD 1
+Writing tabular output file results using HTML format.
+Computing Life Cycle Costs and Reporting
+Writing final SQL reports
+EnergyPlus Run Time=00hr 00min 17.85sec
+EnergyPlus Completed Successfully.

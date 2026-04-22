@@ -44,10 +44,17 @@ OS:Facility,
 
 OS:SimulationControl,
   {bbaf64ad-a210-4aa2-b0f1-8ad343ebea7b}, !- Handle
-  No,                                     !- Do Zone Sizing Calculation
+  Yes,                                    !- Do Zone Sizing Calculation
   ,                                       !- Do System Sizing Calculation
   ,                                       !- Do Plant Sizing Calculation
-  No;                                     !- Run Simulation for Sizing Periods
+  Yes,                                    !- Run Simulation for Sizing Periods
+  ,                                       !- Run Simulation for Weather File Run Periods
+  ,                                       !- Loads Convergence Tolerance Value {W}
+  ,                                       !- Temperature Convergence Tolerance Value {deltaC}
+  ,                                       !- Solar Distribution
+  ,                                       !- Maximum Number of Warmup Days
+  ,                                       !- Minimum Number of Warmup Days
+  Yes;                                    !- Do HVAC Sizing Simulation for Sizing Periods
 
 OS:Sizing:Parameters,
   {44bdc511-16fd-4a55-8bed-301566459306}, !- Handle
@@ -814,8 +821,8 @@ OS:ThermalZone,
   ,                                       !- Fraction of Zone Controlled by Secondary Daylighting Control
   ,                                       !- Illuminance Map Name
   {b18c7ba7-b994-4370-8358-be04310fd8ec}, !- Group Rendering Name
-  ,                                       !- Thermostat Name
-  Yes;                                    !- Use Ideal Air Loads
+  {35c725d2-db9e-4ee7-aef9-cd59b13e743c}, !- Thermostat Name
+  No;                                     !- Use Ideal Air Loads
 
 OS:Node,
   {50fe590a-1cce-4d5d-8654-175c57a6ae4c}, !- Handle
@@ -832,7 +839,8 @@ OS:Connection,
 
 OS:PortList,
   {bfe8bdc8-2b4b-4fdd-8c1c-f2210708739e}, !- Handle
-  {91d00148-8637-4704-a339-bf1532246fa9}; !- HVAC Component
+  {91d00148-8637-4704-a339-bf1532246fa9}, !- HVAC Component
+  {7031808d-7adb-4cb1-a83b-e7ae23ac3816}; !- Port 1
 
 OS:PortList,
   {c91ea8bd-3ae9-4042-b1b0-f448822b92cc}, !- Handle
@@ -840,7 +848,8 @@ OS:PortList,
 
 OS:PortList,
   {02f36994-3fc0-483f-a688-aaf512fc1c81}, !- Handle
-  {91d00148-8637-4704-a339-bf1532246fa9}; !- HVAC Component
+  {91d00148-8637-4704-a339-bf1532246fa9}, !- HVAC Component
+  {9ba8900d-9307-4b58-8e98-a56ae8cb2407}; !- Port 1
 
 OS:Sizing:Zone,
   {37125ecc-c504-4291-b3f5-4b78fbb929a0}, !- Handle
@@ -880,7 +889,13 @@ OS:Sizing:Zone,
 OS:ZoneHVAC:EquipmentList,
   {f9a59423-a933-49fc-94be-f6ccdb39e4bf}, !- Handle
   Zone HVAC Equipment List 1,             !- Name
-  {91d00148-8637-4704-a339-bf1532246fa9}; !- Thermal Zone
+  {91d00148-8637-4704-a339-bf1532246fa9}, !- Thermal Zone
+  ,                                       !- Load Distribution Scheme
+  {fdf415fb-c0c1-4fb0-8fb6-b67457d4673e}, !- Zone Equipment 1
+  1,                                      !- Zone Equipment Cooling Sequence 1
+  1,                                      !- Zone Equipment Heating or No-Load Sequence 1
+  ,                                       !- Zone Equipment Sequential Cooling Fraction Schedule Name 1
+  ;                                       !- Zone Equipment Sequential Heating Fraction Schedule Name 1
 
 OS:Rendering:Color,
   {b18c7ba7-b994-4370-8358-be04310fd8ec}, !- Handle
@@ -1089,7 +1104,7 @@ OS:People:Definition,
   189.1-2009 - Office - ClosedOffice - CZ1-3 People Definition, !- Name
   People/Area,                            !- Number of People Calculation Method
   ,                                       !- Number of People {people}
-  0,                                      !- People per Space Floor Area {person/m2}
+  0.05,                                   !- People per Space Floor Area {person/m2}
   ,                                       !- Space Floor Area per Person {m2/person}
   0.3,                                    !- Fraction Radiant
   ,                                       !- Sensible Heat Fraction
@@ -1110,7 +1125,7 @@ OS:Lights:Definition,
   189.1-2009 - Office - ClosedOffice - CZ1-3 Lights Definition, !- Name
   Watts/Area,                             !- Design Level Calculation Method
   ,                                       !- Lighting Level {W}
-  0,                                      !- Watts per Space Floor Area {W/m2}
+  10,                                     !- Watts per Space Floor Area {W/m2}
   ;                                       !- Watts per Person {W/person}
 
 OS:ElectricEquipment,
@@ -1127,7 +1142,7 @@ OS:ElectricEquipment:Definition,
   189.1-2009 - Office - ClosedOffice - CZ1-3 Electric Equipment Definition, !- Name
   Watts/Area,                             !- Design Level Calculation Method
   ,                                       !- Design Level {W}
-  0,                                      !- Watts per Space Floor Area {W/m2}
+  10,                                     !- Watts per Space Floor Area {W/m2}
   ;                                       !- Watts per Person {W/person}
 
 OS:SpaceInfiltration:DesignFlowRate,
@@ -2249,4 +2264,954 @@ OS:DefaultConstructionSet,
   ,                                       !- Building Shading Construction Name
   ,                                       !- Site Shading Construction Name
   ;                                       !- Adiabatic Surface Construction Name
+
+OS:Schedule:Constant,
+  {917cf037-e176-4200-9859-07d460793534}, !- Handle
+  Always On Discrete,                     !- Name
+  {82f80254-1186-40a2-846d-c0907f01abad}, !- Schedule Type Limits Name
+  1;                                      !- Value
+
+OS:ScheduleTypeLimits,
+  {82f80254-1186-40a2-846d-c0907f01abad}, !- Handle
+  OnOff,                                  !- Name
+  0,                                      !- Lower Limit Value
+  1,                                      !- Upper Limit Value
+  Discrete,                               !- Numeric Type
+  Availability;                           !- Unit Type
+
+OS:Schedule:Ruleset,
+  {aab3cb94-4230-411e-b853-67f6b42bf1e7}, !- Handle
+  Deck_Temperature,                       !- Name
+  {42d7c1b4-2a8c-43ba-8457-95209a4f1f56}, !- Schedule Type Limits Name
+  {1e45edf9-b678-4fd3-87f1-5f0549ea621a}, !- Default Day Schedule Name
+  {e9ff0788-11fc-40ea-8815-ca51fce05cd5}, !- Summer Design Day Schedule Name
+  {f7cdb828-c49e-4af5-9802-6f4d3d2ce7a4}; !- Winter Design Day Schedule Name
+
+OS:Schedule:Day,
+  {1e45edf9-b678-4fd3-87f1-5f0549ea621a}, !- Handle
+  Deck_Temperature_Default,               !- Name
+  {42d7c1b4-2a8c-43ba-8457-95209a4f1f56}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  12.8;                                   !- Value Until Time 1
+
+OS:Schedule:Day,
+  {e9ff0788-11fc-40ea-8815-ca51fce05cd5}, !- Handle
+  Deck_Temperature_Summer_Design_Day,     !- Name
+  {42d7c1b4-2a8c-43ba-8457-95209a4f1f56}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  12.8;                                   !- Value Until Time 1
+
+OS:Schedule:Day,
+  {f7cdb828-c49e-4af5-9802-6f4d3d2ce7a4}, !- Handle
+  Deck_Temperature_Winter_Design_Day,     !- Name
+  {42d7c1b4-2a8c-43ba-8457-95209a4f1f56}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  12.8;                                   !- Value Until Time 1
+
+OS:Schedule:Ruleset,
+  {d365b42a-d491-43f6-9ed4-1c71fb478f58}, !- Handle
+  Hot_Water_Temperature,                  !- Name
+  {42d7c1b4-2a8c-43ba-8457-95209a4f1f56}, !- Schedule Type Limits Name
+  {f8b3d496-ec90-4dad-a144-aca7f46b263e}, !- Default Day Schedule Name
+  {32137c8d-dbe1-491f-ad38-3087651daa0d}, !- Summer Design Day Schedule Name
+  {0d48236b-d74b-4be2-81d1-c4523abe1fa1}; !- Winter Design Day Schedule Name
+
+OS:Schedule:Day,
+  {f8b3d496-ec90-4dad-a144-aca7f46b263e}, !- Handle
+  Hot_Water_Temperature_Default,          !- Name
+  {42d7c1b4-2a8c-43ba-8457-95209a4f1f56}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  67;                                     !- Value Until Time 1
+
+OS:Schedule:Day,
+  {32137c8d-dbe1-491f-ad38-3087651daa0d}, !- Handle
+  Hot_Water_Temperature_Summer_Design_Day, !- Name
+  {42d7c1b4-2a8c-43ba-8457-95209a4f1f56}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  67;                                     !- Value Until Time 1
+
+OS:Schedule:Day,
+  {0d48236b-d74b-4be2-81d1-c4523abe1fa1}, !- Handle
+  Hot_Water_Temperature_Winter_Design_Day, !- Name
+  {42d7c1b4-2a8c-43ba-8457-95209a4f1f56}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  67;                                     !- Value Until Time 1
+
+OS:Schedule:Ruleset,
+  {6b9d6a9c-6670-4a04-99fd-f161099110cd}, !- Handle
+  Chilled_Water_Temperature,              !- Name
+  {42d7c1b4-2a8c-43ba-8457-95209a4f1f56}, !- Schedule Type Limits Name
+  {05eb89b2-be8e-4eb6-aa58-8b0ba9413705}, !- Default Day Schedule Name
+  {f3a24e3d-1597-4600-9de8-ebd82f98935d}, !- Summer Design Day Schedule Name
+  {a4823640-9d30-44b2-a8ff-d8409893c7dc}; !- Winter Design Day Schedule Name
+
+OS:Schedule:Day,
+  {05eb89b2-be8e-4eb6-aa58-8b0ba9413705}, !- Handle
+  Chilled_Water_Temperature_Default,      !- Name
+  {42d7c1b4-2a8c-43ba-8457-95209a4f1f56}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  6.7;                                    !- Value Until Time 1
+
+OS:Schedule:Day,
+  {f3a24e3d-1597-4600-9de8-ebd82f98935d}, !- Handle
+  Chilled_Water_Temperature_Summer_Design_Day, !- Name
+  {42d7c1b4-2a8c-43ba-8457-95209a4f1f56}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  6.7;                                    !- Value Until Time 1
+
+OS:Schedule:Day,
+  {a4823640-9d30-44b2-a8ff-d8409893c7dc}, !- Handle
+  Chilled_Water_Temperature_Winter_Design_Day, !- Name
+  {42d7c1b4-2a8c-43ba-8457-95209a4f1f56}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  6.7;                                    !- Value Until Time 1
+
+OS:ScheduleTypeLimits,
+  {42d7c1b4-2a8c-43ba-8457-95209a4f1f56}, !- Handle
+  Temperature,                            !- Name
+  ,                                       !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  Temperature;                            !- Unit Type
+
+! Always On Discrete
+OS:Schedule:Constant,
+  {973a8e3b-47c9-4a14-b28a-5262d421a64a}, !- Handle
+  Always On Discrete hvac_library,        !- Name
+  {03b02887-7f5c-4421-92d2-a0606961f8da}, !- Schedule Type Limits Name
+  1;                                      !- Value
+
+! Always OnOff Discrete Schedule Type Limits
+OS:ScheduleTypeLimits,
+  {03b02887-7f5c-4421-92d2-a0606961f8da}, !- Handle
+  OnOff hvac_library,                     !- Name
+  0,                                      !- Lower Limit Value
+  1,                                      !- Upper Limit Value
+  Discrete,                               !- Numeric Type
+  Availability;                           !- Unit Type
+
+OS:Connection,
+  {56f5c7a6-3cdf-43d2-adad-60a6288a15a0}, !- Handle
+  ,                                       !- Source Object
+  3,                                      !- Outlet Port
+  {bfe8bdc8-2b4b-4fdd-8c1c-f2210708739e}, !- Target Object
+  2;                                      !- Inlet Port
+
+OS:Connection,
+  {3cf73fd5-fefe-4a13-9b84-c15bd1636fd9}, !- Handle
+  {02f36994-3fc0-483f-a688-aaf512fc1c81}, !- Source Object
+  2,                                      !- Outlet Port
+  ,                                       !- Target Object
+  2;                                      !- Inlet Port
+
+OS:SizingPeriod:DesignDay,
+  {d11a86d1-4380-4beb-b264-d49a55711f7f}, !- Handle
+  Sizing Period Design Day 1,             !- Name
+  31,                                     !- Maximum Dry-Bulb Temperature {C}
+  14,                                     !- Daily Dry-Bulb Temperature Range {deltaC}
+  83700,                                  !- Barometric Pressure {Pa}
+  5.3,                                    !- Wind Speed {m/s}
+  67.5,                                   !- Wind Direction {deg}
+  1,                                      !- Sky Clearness
+  ,                                       !- Rain Indicator
+  ,                                       !- Snow Indicator
+  ,                                       !- Day of Month
+  ,                                       !- Month
+  ,                                       !- Day Type
+  Yes,                                    !- Daylight Saving Time Indicator
+  ,                                       !- Humidity Condition Type
+  ,                                       !- Humidity Condition Day Schedule Name
+  19,                                     !- Wetbulb or DewPoint at Maximum Dry-Bulb {C}
+  ,                                       !- Humidity Ratio at Maximum Dry-Bulb {kgWater/kgDryAir}
+  ,                                       !- Enthalpy at Maximum Dry-Bulb {J/kg}
+  ,                                       !- Dry-Bulb Temperature Range Modifier Type
+  ,                                       !- Dry-Bulb Temperature Range Modifier Day Schedule Name
+  ,                                       !- Solar Model Indicator
+  ,                                       !- Beam Solar Day Schedule Name
+  ,                                       !- Diffuse Solar Day Schedule Name
+  0.45,                                   !- ASHRAE Clear Sky Optical Depth for Beam Irradiance {dimensionless}
+  1.95,                                   !- ASHRAE Clear Sky Optical Depth for Diffuse Irradiance {dimensionless}
+  4;                                      !- Daily Wet-Bulb Temperature Range {deltaC}
+
+OS:SizingPeriod:DesignDay,
+  {8791ebf8-0455-4ff1-87f5-321a00070b6c}, !- Handle
+  Sizing Period Design Day 2,             !- Name
+  28,                                     !- Maximum Dry-Bulb Temperature {C}
+  16,                                     !- Daily Dry-Bulb Temperature Range {deltaC}
+  84000,                                  !- Barometric Pressure {Pa}
+  7.2,                                    !- Wind Speed {m/s}
+  90,                                     !- Wind Direction {deg}
+  1,                                      !- Sky Clearness
+  ,                                       !- Rain Indicator
+  ,                                       !- Snow Indicator
+  ,                                       !- Day of Month
+  ,                                       !- Month
+  WinterDesignDay,                        !- Day Type
+  ,                                       !- Daylight Saving Time Indicator
+  ,                                       !- Humidity Condition Type
+  ,                                       !- Humidity Condition Day Schedule Name
+  15,                                     !- Wetbulb or DewPoint at Maximum Dry-Bulb {C}
+  ,                                       !- Humidity Ratio at Maximum Dry-Bulb {kgWater/kgDryAir}
+  ,                                       !- Enthalpy at Maximum Dry-Bulb {J/kg}
+  ,                                       !- Dry-Bulb Temperature Range Modifier Type
+  ,                                       !- Dry-Bulb Temperature Range Modifier Day Schedule Name
+  ,                                       !- Solar Model Indicator
+  ,                                       !- Beam Solar Day Schedule Name
+  ,                                       !- Diffuse Solar Day Schedule Name
+  0.38,                                   !- ASHRAE Clear Sky Optical Depth for Beam Irradiance {dimensionless}
+  2.15,                                   !- ASHRAE Clear Sky Optical Depth for Diffuse Irradiance {dimensionless}
+  5;                                      !- Daily Wet-Bulb Temperature Range {deltaC}
+
+OS:Connection,
+  {5fd839ec-9372-4215-a6a3-5f9f193d6150}, !- Handle
+  ,                                       !- Source Object
+  3,                                      !- Outlet Port
+  {bfe8bdc8-2b4b-4fdd-8c1c-f2210708739e}, !- Target Object
+  2;                                      !- Inlet Port
+
+OS:Connection,
+  {7b583935-fb69-4237-b012-1b586b4b50fc}, !- Handle
+  {02f36994-3fc0-483f-a688-aaf512fc1c81}, !- Source Object
+  2,                                      !- Outlet Port
+  ,                                       !- Target Object
+  2;                                      !- Inlet Port
+
+OS:AirLoopHVAC,
+  {12e1f922-33dd-47a6-a8ac-8de2cb5ef593}, !- Handle
+  Packaged Rooftop Air Conditioner,       !- Name
+  ,                                       !- Controller List Name
+  {917cf037-e176-4200-9859-07d460793534}, !- Availability Schedule
+  {3617feb2-f897-4f2b-933d-5303db192769}, !- Availability Manager List Name
+  autosize,                               !- Design Supply Air Flow Rate {m3/s}
+  1,                                      !- Design Return Air Flow Fraction of Supply Air Flow
+  ,                                       !- Branch List Name
+  ,                                       !- Connector List Name
+  {edbbd1de-6a0e-40a1-b89d-32dc5be479d3}, !- Supply Side Inlet Node Name
+  {a213079f-6ca4-4a9f-ab6f-ad56d2c6dacf}, !- Demand Side Outlet Node Name
+  {7a866c83-7b26-4b40-a261-0e4edae5d42b}, !- Demand Side Inlet Node A
+  {35cd4bc1-52a9-4012-af92-b4202aa16f0e}, !- Supply Side Outlet Node A
+  ,                                       !- Demand Side Inlet Node B
+  ,                                       !- Supply Side Outlet Node B
+  ,                                       !- Return Air Bypass Flow Temperature Setpoint Schedule Name
+  {6c06c80c-6be3-4654-8a98-36c22462ebfb}, !- Demand Mixer Name
+  {e7db4bff-676c-4335-963c-97113a1345a5}, !- Demand Splitter A Name
+  ,                                       !- Demand Splitter B Name
+  ;                                       !- Supply Splitter Name
+
+OS:Node,
+  {4cd6fa0c-aaf0-4714-b036-271cc767b1ed}, !- Handle
+  Node 2,                                 !- Name
+  {edbbd1de-6a0e-40a1-b89d-32dc5be479d3}, !- Inlet Port
+  {b42acafe-96fc-49db-9e8c-9310b860f328}; !- Outlet Port
+
+OS:Node,
+  {6a86a71f-3bec-4f57-8f56-986ab7ccb514}, !- Handle
+  Node 3,                                 !- Name
+  {a56aac74-59be-4764-bf86-388305c601f7}, !- Inlet Port
+  {35cd4bc1-52a9-4012-af92-b4202aa16f0e}; !- Outlet Port
+
+OS:Connection,
+  {edbbd1de-6a0e-40a1-b89d-32dc5be479d3}, !- Handle
+  {12e1f922-33dd-47a6-a8ac-8de2cb5ef593}, !- Source Object
+  9,                                      !- Outlet Port
+  {4cd6fa0c-aaf0-4714-b036-271cc767b1ed}, !- Target Object
+  2;                                      !- Inlet Port
+
+OS:Connection,
+  {35cd4bc1-52a9-4012-af92-b4202aa16f0e}, !- Handle
+  {6a86a71f-3bec-4f57-8f56-986ab7ccb514}, !- Source Object
+  3,                                      !- Outlet Port
+  {12e1f922-33dd-47a6-a8ac-8de2cb5ef593}, !- Target Object
+  12;                                     !- Inlet Port
+
+OS:Node,
+  {f82520a4-cf7e-4055-9009-48d18d7b6db4}, !- Handle
+  Node 4,                                 !- Name
+  {7a866c83-7b26-4b40-a261-0e4edae5d42b}, !- Inlet Port
+  {1b9aab85-ddd9-40c0-b62e-17b86ead68ff}; !- Outlet Port
+
+OS:Node,
+  {3f085993-0909-42b9-ad9f-edc7096b8b8b}, !- Handle
+  Node 5,                                 !- Name
+  {d5edc4ce-3ee2-4653-bc6b-745a8ebdd0f2}, !- Inlet Port
+  {a213079f-6ca4-4a9f-ab6f-ad56d2c6dacf}; !- Outlet Port
+
+OS:Node,
+  {f6a87b98-e4fa-40d4-b534-52effe033cfa}, !- Handle
+  Node 6,                                 !- Name
+  {df7fd2a0-40e1-4dd3-a2d6-1fd97316ca45}, !- Inlet Port
+  {7031808d-7adb-4cb1-a83b-e7ae23ac3816}; !- Outlet Port
+
+OS:Connection,
+  {7a866c83-7b26-4b40-a261-0e4edae5d42b}, !- Handle
+  {12e1f922-33dd-47a6-a8ac-8de2cb5ef593}, !- Source Object
+  11,                                     !- Outlet Port
+  {f82520a4-cf7e-4055-9009-48d18d7b6db4}, !- Target Object
+  2;                                      !- Inlet Port
+
+OS:Connection,
+  {a213079f-6ca4-4a9f-ab6f-ad56d2c6dacf}, !- Handle
+  {3f085993-0909-42b9-ad9f-edc7096b8b8b}, !- Source Object
+  3,                                      !- Outlet Port
+  {12e1f922-33dd-47a6-a8ac-8de2cb5ef593}, !- Target Object
+  10;                                     !- Inlet Port
+
+OS:AirLoopHVAC:ZoneSplitter,
+  {e7db4bff-676c-4335-963c-97113a1345a5}, !- Handle
+  Air Loop HVAC Zone Splitter 1,          !- Name
+  {1b9aab85-ddd9-40c0-b62e-17b86ead68ff}, !- Inlet Node Name
+  {b4336839-202a-440f-9c10-4fecfc040efd}; !- Outlet Node Name 1
+
+OS:AirLoopHVAC:ZoneMixer,
+  {6c06c80c-6be3-4654-8a98-36c22462ebfb}, !- Handle
+  Air Loop HVAC Zone Mixer 1,             !- Name
+  {d5edc4ce-3ee2-4653-bc6b-745a8ebdd0f2}, !- Outlet Node Name
+  {f613378c-5b04-445f-aa38-05ffd5dc8474}; !- Inlet Node Name 1
+
+OS:Connection,
+  {1b9aab85-ddd9-40c0-b62e-17b86ead68ff}, !- Handle
+  {f82520a4-cf7e-4055-9009-48d18d7b6db4}, !- Source Object
+  3,                                      !- Outlet Port
+  {e7db4bff-676c-4335-963c-97113a1345a5}, !- Target Object
+  2;                                      !- Inlet Port
+
+OS:Connection,
+  {d5edc4ce-3ee2-4653-bc6b-745a8ebdd0f2}, !- Handle
+  {6c06c80c-6be3-4654-8a98-36c22462ebfb}, !- Source Object
+  2,                                      !- Outlet Port
+  {3f085993-0909-42b9-ad9f-edc7096b8b8b}, !- Target Object
+  2;                                      !- Inlet Port
+
+OS:Sizing:System,
+  {708817f9-4d51-45bd-9f09-07fc0c002179}, !- Handle
+  {12e1f922-33dd-47a6-a8ac-8de2cb5ef593}, !- AirLoop Name
+  Sensible,                               !- Type of Load to Size On
+  Autosize,                               !- Design Outdoor Air Flow Rate {m3/s}
+  1,                                      !- Central Heating Maximum System Air Flow Ratio
+  7,                                      !- Preheat Design Temperature {C}
+  0.008,                                  !- Preheat Design Humidity Ratio {kg-H2O/kg-Air}
+  12.8,                                   !- Precool Design Temperature {C}
+  0.008,                                  !- Precool Design Humidity Ratio {kg-H2O/kg-Air}
+  12.8,                                   !- Central Cooling Design Supply Air Temperature {C}
+  40,                                     !- Central Heating Design Supply Air Temperature {C}
+  NonCoincident,                          !- Sizing Option
+  No,                                     !- 100% Outdoor Air in Cooling
+  No,                                     !- 100% Outdoor Air in Heating
+  0.0085,                                 !- Central Cooling Design Supply Air Humidity Ratio {kg-H2O/kg-Air}
+  0.008,                                  !- Central Heating Design Supply Air Humidity Ratio {kg-H2O/kg-Air}
+  DesignDay,                              !- Cooling Design Air Flow Method
+  0,                                      !- Cooling Design Air Flow Rate {m3/s}
+  DesignDay,                              !- Heating Design Air Flow Method
+  0,                                      !- Heating Design Air Flow Rate {m3/s}
+  ZoneSum,                                !- System Outdoor Air Method
+  1,                                      !- Zone Maximum Outdoor Air Fraction {dimensionless}
+  0.0099676501,                           !- Cooling Supply Air Flow Rate Per Floor Area {m3/s-m2}
+  1,                                      !- Cooling Fraction of Autosized Cooling Supply Air Flow Rate
+  3.9475456e-05,                          !- Cooling Supply Air Flow Rate Per Unit Cooling Capacity {m3/s-W}
+  0.0099676501,                           !- Heating Supply Air Flow Rate Per Floor Area {m3/s-m2}
+  1,                                      !- Heating Fraction of Autosized Heating Supply Air Flow Rate
+  1,                                      !- Heating Fraction of Autosized Cooling Supply Air Flow Rate
+  3.1588213e-05,                          !- Heating Supply Air Flow Rate Per Unit Heating Capacity {m3/s-W}
+  CoolingDesignCapacity,                  !- Cooling Design Capacity Method
+  autosize,                               !- Cooling Design Capacity {W}
+  234.7,                                  !- Cooling Design Capacity Per Floor Area {W/m2}
+  1,                                      !- Fraction of Autosized Cooling Design Capacity
+  HeatingDesignCapacity,                  !- Heating Design Capacity Method
+  autosize,                               !- Heating Design Capacity {W}
+  157,                                    !- Heating Design Capacity Per Floor Area {W/m2}
+  1,                                      !- Fraction of Autosized Heating Design Capacity
+  OnOff,                                  !- Central Cooling Capacity Control Method
+  autosize;                               !- Occupant Diversity
+
+OS:AvailabilityManagerAssignmentList,
+  {3617feb2-f897-4f2b-933d-5303db192769}, !- Handle
+  Air Loop HVAC 1 AvailabilityManagerAssignmentList; !- Name
+
+OS:Fan:ConstantVolume,
+  {0bbb0946-e5e3-4a55-a791-9d3ff842ab31}, !- Handle
+  Fan Constant Volume 1,                  !- Name
+  {917cf037-e176-4200-9859-07d460793534}, !- Availability Schedule Name
+  ,                                       !- Fan Total Efficiency
+  500,                                    !- Pressure Rise {Pa}
+  AutoSize,                               !- Maximum Flow Rate {m3/s}
+  ,                                       !- Motor Efficiency
+  ,                                       !- Motor In Airstream Fraction
+  {6b374b6f-cf10-41d6-93e8-65de31311c49}, !- Air Inlet Node Name
+  {a56aac74-59be-4764-bf86-388305c601f7}, !- Air Outlet Node Name
+  ;                                       !- End-Use Subcategory
+
+OS:Coil:Heating:Gas,
+  {8033f342-17f5-4e71-b18b-9fcdfb76adf5}, !- Handle
+  Coil Heating Gas 1,                     !- Name
+  {917cf037-e176-4200-9859-07d460793534}, !- Availability Schedule Name
+  0.8,                                    !- Gas Burner Efficiency
+  AutoSize,                               !- Nominal Capacity {W}
+  {63b6ee00-4087-4fd6-8c55-dcd2d8077566}, !- Air Inlet Node Name
+  {31b55639-9444-4a61-9c76-47cdd8daf500}, !- Air Outlet Node Name
+  ,                                       !- Temperature Setpoint Node Name
+  0,                                      !- On Cycle Parasitic Electric Load {W}
+  ,                                       !- Part Load Fraction Correlation Curve Name
+  0,                                      !- Off Cycle Parasitic Gas Load {W}
+  NaturalGas;                             !- Fuel Type
+
+OS:Coil:Cooling:DX:SingleSpeed,
+  {36a15175-9c40-4255-b74b-9758c8c7ebf9}, !- Handle
+  Coil Cooling DX Single Speed 1,         !- Name
+  {917cf037-e176-4200-9859-07d460793534}, !- Availability Schedule Name
+  autosize,                               !- Rated Total Cooling Capacity {W}
+  autosize,                               !- Rated Sensible Heat Ratio
+  3,                                      !- Rated COP {W/W}
+  autosize,                               !- Rated Air Flow Rate {m3/s}
+  773.3,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
+  934.4,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
+  {79fabf81-f736-47e2-a482-3c13d0b4bedf}, !- Air Inlet Node Name
+  {01c19ea7-63d6-4831-a091-ba07bd793a0f}, !- Air Outlet Node Name
+  {f9183274-b910-4c0d-8ff6-db43a05f896d}, !- Total Cooling Capacity Function of Temperature Curve Name
+  {f460d57a-f6bd-40eb-befb-a9f63bbf7335}, !- Total Cooling Capacity Function of Flow Fraction Curve Name
+  {9a3031db-7ef6-4c47-a093-158adb690885}, !- Energy Input Ratio Function of Temperature Curve Name
+  {f1d71842-785f-46c3-8d9e-e8e7571f5603}, !- Energy Input Ratio Function of Flow Fraction Curve Name
+  {bde58c9e-06a3-427e-ac7e-08ba2ab0775a}, !- Part Load Fraction Correlation Curve Name
+  -25,                                    !- Minimum Outdoor Dry-Bulb Temperature for Compressor Operation {C}
+  0,                                      !- Nominal Time for Condensate Removal to Begin {s}
+  0,                                      !- Ratio of Initial Moisture Evaporation Rate and Steady State Latent Capacity {dimensionless}
+  0,                                      !- Maximum Cycling Rate {cycles/hr}
+  0,                                      !- Latent Capacity Time Constant {s}
+  ,                                       !- Condenser Air Inlet Node Name
+  AirCooled,                              !- Condenser Type
+  0.9,                                    !- Evaporative Condenser Effectiveness {dimensionless}
+  autosize,                               !- Evaporative Condenser Air Flow Rate {m3/s}
+  autosize,                               !- Evaporative Condenser Pump Rated Power Consumption {W}
+  0,                                      !- Crankcase Heater Capacity {W}
+  ,                                       !- Crankcase Heater Capacity Function of Temperature Curve Name
+  10,                                     !- Maximum Outdoor Dry-Bulb Temperature for Crankcase Heater Operation {C}
+  ,                                       !- Supply Water Storage Tank Name
+  ,                                       !- Condensate Collection Water Storage Tank Name
+  0,                                      !- Basin Heater Capacity {W/K}
+  2;                                      !- Basin Heater Setpoint Temperature {C}
+
+OS:Curve:Biquadratic,
+  {f9183274-b910-4c0d-8ff6-db43a05f896d}, !- Handle
+  Curve Biquadratic 1,                    !- Name
+  0.942587793,                            !- Coefficient1 Constant
+  0.009543347,                            !- Coefficient2 x
+  0.00068377,                             !- Coefficient3 x**2
+  -0.011042676,                           !- Coefficient4 y
+  5.249e-06,                              !- Coefficient5 y**2
+  -9.72e-06,                              !- Coefficient6 x*y
+  17,                                     !- Minimum Value of x
+  22,                                     !- Maximum Value of x
+  13,                                     !- Minimum Value of y
+  46;                                     !- Maximum Value of y
+
+OS:Curve:Quadratic,
+  {f460d57a-f6bd-40eb-befb-a9f63bbf7335}, !- Handle
+  Curve Quadratic 1,                      !- Name
+  0.8,                                    !- Coefficient1 Constant
+  0.2,                                    !- Coefficient2 x
+  0,                                      !- Coefficient3 x**2
+  0.5,                                    !- Minimum Value of x
+  1.5;                                    !- Maximum Value of x
+
+OS:Curve:Biquadratic,
+  {9a3031db-7ef6-4c47-a093-158adb690885}, !- Handle
+  Curve Biquadratic 2,                    !- Name
+  0.342414409,                            !- Coefficient1 Constant
+  0.034885008,                            !- Coefficient2 x
+  -0.0006237,                             !- Coefficient3 x**2
+  0.004977216,                            !- Coefficient4 y
+  0.000437951,                            !- Coefficient5 y**2
+  -0.000728028,                           !- Coefficient6 x*y
+  17,                                     !- Minimum Value of x
+  22,                                     !- Maximum Value of x
+  13,                                     !- Minimum Value of y
+  46;                                     !- Maximum Value of y
+
+OS:Curve:Quadratic,
+  {f1d71842-785f-46c3-8d9e-e8e7571f5603}, !- Handle
+  Curve Quadratic 2,                      !- Name
+  1.1552,                                 !- Coefficient1 Constant
+  -0.1808,                                !- Coefficient2 x
+  0.0256,                                 !- Coefficient3 x**2
+  0.5,                                    !- Minimum Value of x
+  1.5;                                    !- Maximum Value of x
+
+OS:Curve:Quadratic,
+  {bde58c9e-06a3-427e-ac7e-08ba2ab0775a}, !- Handle
+  Curve Quadratic 3,                      !- Name
+  0.85,                                   !- Coefficient1 Constant
+  0.15,                                   !- Coefficient2 x
+  0,                                      !- Coefficient3 x**2
+  0,                                      !- Minimum Value of x
+  1;                                      !- Maximum Value of x
+
+OS:SetpointManager:SingleZone:Reheat,
+  {7f9ecffe-8947-40ef-bfff-17bbdc266791}, !- Handle
+  Setpoint Manager Single Zone Reheat 1,  !- Name
+  12,                                     !- Minimum Supply Air Temperature {C}
+  15,                                     !- Maximum Supply Air Temperature {C}
+  {91d00148-8637-4704-a339-bf1532246fa9}, !- Control Zone Name
+  {6a86a71f-3bec-4f57-8f56-986ab7ccb514}, !- Setpoint Node or NodeList Name
+  Temperature;                            !- Control Variable
+
+OS:Controller:OutdoorAir,
+  {a5229c3d-47d9-434d-ae53-294175a1318c}, !- Handle
+  Controller Outdoor Air 1,               !- Name
+  ,                                       !- Relief Air Outlet Node Name
+  ,                                       !- Return Air Node Name
+  ,                                       !- Mixed Air Node Name
+  ,                                       !- Actuator Node Name
+  0,                                      !- Minimum Outdoor Air Flow Rate {m3/s}
+  Autosize,                               !- Maximum Outdoor Air Flow Rate {m3/s}
+  NoEconomizer,                           !- Economizer Control Type
+  ModulateFlow,                           !- Economizer Control Action Type
+  28,                                     !- Economizer Maximum Limit Dry-Bulb Temperature {C}
+  64000,                                  !- Economizer Maximum Limit Enthalpy {J/kg}
+  ,                                       !- Economizer Maximum Limit Dewpoint Temperature {C}
+  ,                                       !- Electronic Enthalpy Limit Curve Name
+  -100,                                   !- Economizer Minimum Limit Dry-Bulb Temperature {C}
+  NoLockout,                              !- Lockout Type
+  FixedMinimum,                           !- Minimum Limit Type
+  ,                                       !- Minimum Outdoor Air Schedule Name
+  ,                                       !- Minimum Fraction of Outdoor Air Schedule Name
+  ,                                       !- Maximum Fraction of Outdoor Air Schedule Name
+  {46f1e289-c676-4b05-bfb4-f8c7711de6b8}, !- Controller Mechanical Ventilation
+  ,                                       !- Time of Day Economizer Control Schedule Name
+  No,                                     !- High Humidity Control
+  ,                                       !- Humidistat Control Zone Name
+  ,                                       !- High Humidity Outdoor Air Flow Ratio
+  ,                                       !- Control High Indoor Humidity Based on Outdoor Humidity Ratio
+  BypassWhenWithinEconomizerLimits,       !- Heat Recovery Bypass Control Type
+  InterlockedWithMechanicalCooling;       !- Economizer Operation Staging
+
+OS:Controller:MechanicalVentilation,
+  {46f1e289-c676-4b05-bfb4-f8c7711de6b8}, !- Handle
+  Controller Mechanical Ventilation 1,    !- Name
+  {917cf037-e176-4200-9859-07d460793534}, !- Availability Schedule
+  ,                                       !- Demand Controlled Ventilation
+  ;                                       !- System Outdoor Air Method
+
+OS:AirLoopHVAC:OutdoorAirSystem,
+  {34f25639-3213-4d2e-882a-622a49ed7afc}, !- Handle
+  Air Loop HVAC Outdoor Air System 1,     !- Name
+  {a5229c3d-47d9-434d-ae53-294175a1318c}, !- Controller Name
+  ,                                       !- Outdoor Air Equipment List Name
+  ,                                       !- Availability Manager List Name
+  {6c6b373c-37f3-47f0-a170-d670eeae9571}, !- Mixed Air Node Name
+  {fc941f34-3d30-423a-9771-2444d5a15735}, !- Outdoor Air Stream Node Name
+  {20b2416e-9934-4b86-a8c6-7f8c3701d0dc}, !- Relief Air Stream Node Name
+  {b42acafe-96fc-49db-9e8c-9310b860f328}; !- Return Air Stream Node Name
+
+OS:Node,
+  {fd811516-768a-4a51-a178-1c55fcb6c274}, !- Handle
+  Outboard OA Node,                       !- Name
+  ,                                       !- Inlet Port
+  {fc941f34-3d30-423a-9771-2444d5a15735}; !- Outlet Port
+
+OS:Connection,
+  {fc941f34-3d30-423a-9771-2444d5a15735}, !- Handle
+  {fd811516-768a-4a51-a178-1c55fcb6c274}, !- Source Object
+  3,                                      !- Outlet Port
+  {34f25639-3213-4d2e-882a-622a49ed7afc}, !- Target Object
+  6;                                      !- Inlet Port
+
+OS:Node,
+  {fe378201-a6bc-4f39-9acf-2e90847fb2b3}, !- Handle
+  Relief Node,                            !- Name
+  {20b2416e-9934-4b86-a8c6-7f8c3701d0dc}, !- Inlet Port
+  ;                                       !- Outlet Port
+
+OS:Connection,
+  {20b2416e-9934-4b86-a8c6-7f8c3701d0dc}, !- Handle
+  {34f25639-3213-4d2e-882a-622a49ed7afc}, !- Source Object
+  7,                                      !- Outlet Port
+  {fe378201-a6bc-4f39-9acf-2e90847fb2b3}, !- Target Object
+  2;                                      !- Inlet Port
+
+OS:Connection,
+  {b42acafe-96fc-49db-9e8c-9310b860f328}, !- Handle
+  {4cd6fa0c-aaf0-4714-b036-271cc767b1ed}, !- Source Object
+  3,                                      !- Outlet Port
+  {34f25639-3213-4d2e-882a-622a49ed7afc}, !- Target Object
+  8;                                      !- Inlet Port
+
+OS:Node,
+  {83cd050c-182e-4a37-8a56-c7eb8f448048}, !- Handle
+  Node 7,                                 !- Name
+  {6c6b373c-37f3-47f0-a170-d670eeae9571}, !- Inlet Port
+  {79fabf81-f736-47e2-a482-3c13d0b4bedf}; !- Outlet Port
+
+OS:Connection,
+  {6c6b373c-37f3-47f0-a170-d670eeae9571}, !- Handle
+  {34f25639-3213-4d2e-882a-622a49ed7afc}, !- Source Object
+  5,                                      !- Outlet Port
+  {83cd050c-182e-4a37-8a56-c7eb8f448048}, !- Target Object
+  2;                                      !- Inlet Port
+
+OS:Connection,
+  {79fabf81-f736-47e2-a482-3c13d0b4bedf}, !- Handle
+  {83cd050c-182e-4a37-8a56-c7eb8f448048}, !- Source Object
+  3,                                      !- Outlet Port
+  {36a15175-9c40-4255-b74b-9758c8c7ebf9}, !- Target Object
+  9;                                      !- Inlet Port
+
+OS:Node,
+  {82877c04-e8d8-43e4-856f-b484bc016369}, !- Handle
+  Node 8,                                 !- Name
+  {01c19ea7-63d6-4831-a091-ba07bd793a0f}, !- Inlet Port
+  {63b6ee00-4087-4fd6-8c55-dcd2d8077566}; !- Outlet Port
+
+OS:Connection,
+  {01c19ea7-63d6-4831-a091-ba07bd793a0f}, !- Handle
+  {36a15175-9c40-4255-b74b-9758c8c7ebf9}, !- Source Object
+  10,                                     !- Outlet Port
+  {82877c04-e8d8-43e4-856f-b484bc016369}, !- Target Object
+  2;                                      !- Inlet Port
+
+OS:Connection,
+  {63b6ee00-4087-4fd6-8c55-dcd2d8077566}, !- Handle
+  {82877c04-e8d8-43e4-856f-b484bc016369}, !- Source Object
+  3,                                      !- Outlet Port
+  {8033f342-17f5-4e71-b18b-9fcdfb76adf5}, !- Target Object
+  5;                                      !- Inlet Port
+
+OS:Node,
+  {aeeba767-99ff-4c1d-901c-7606790d1618}, !- Handle
+  Node 9,                                 !- Name
+  {31b55639-9444-4a61-9c76-47cdd8daf500}, !- Inlet Port
+  {6b374b6f-cf10-41d6-93e8-65de31311c49}; !- Outlet Port
+
+OS:Connection,
+  {31b55639-9444-4a61-9c76-47cdd8daf500}, !- Handle
+  {8033f342-17f5-4e71-b18b-9fcdfb76adf5}, !- Source Object
+  6,                                      !- Outlet Port
+  {aeeba767-99ff-4c1d-901c-7606790d1618}, !- Target Object
+  2;                                      !- Inlet Port
+
+OS:Connection,
+  {6b374b6f-cf10-41d6-93e8-65de31311c49}, !- Handle
+  {aeeba767-99ff-4c1d-901c-7606790d1618}, !- Source Object
+  3,                                      !- Outlet Port
+  {0bbb0946-e5e3-4a55-a791-9d3ff842ab31}, !- Target Object
+  8;                                      !- Inlet Port
+
+OS:Connection,
+  {a56aac74-59be-4764-bf86-388305c601f7}, !- Handle
+  {0bbb0946-e5e3-4a55-a791-9d3ff842ab31}, !- Source Object
+  9,                                      !- Outlet Port
+  {6a86a71f-3bec-4f57-8f56-986ab7ccb514}, !- Target Object
+  2;                                      !- Inlet Port
+
+OS:AirTerminal:SingleDuct:ConstantVolume:NoReheat,
+  {fdf415fb-c0c1-4fb0-8fb6-b67457d4673e}, !- Handle
+  Air Terminal Single Duct Constant Volume No Reheat 1, !- Name
+  {917cf037-e176-4200-9859-07d460793534}, !- Availability Schedule Name
+  {caab61aa-583a-440f-a9c8-4c80e9ae6cda}, !- Air Inlet Node Name
+  {df7fd2a0-40e1-4dd3-a2d6-1fd97316ca45}, !- Air Outlet Node Name
+  AutoSize;                               !- Maximum Air Flow Rate {m3/s}
+
+OS:Node,
+  {4b33b8e7-967e-4ce7-95a0-9e35d021bc50}, !- Handle
+  Node 10,                                !- Name
+  {b4336839-202a-440f-9c10-4fecfc040efd}, !- Inlet Port
+  {caab61aa-583a-440f-a9c8-4c80e9ae6cda}; !- Outlet Port
+
+OS:Connection,
+  {b4336839-202a-440f-9c10-4fecfc040efd}, !- Handle
+  {e7db4bff-676c-4335-963c-97113a1345a5}, !- Source Object
+  3,                                      !- Outlet Port
+  {4b33b8e7-967e-4ce7-95a0-9e35d021bc50}, !- Target Object
+  2;                                      !- Inlet Port
+
+OS:Connection,
+  {caab61aa-583a-440f-a9c8-4c80e9ae6cda}, !- Handle
+  {4b33b8e7-967e-4ce7-95a0-9e35d021bc50}, !- Source Object
+  3,                                      !- Outlet Port
+  {fdf415fb-c0c1-4fb0-8fb6-b67457d4673e}, !- Target Object
+  3;                                      !- Inlet Port
+
+OS:Connection,
+  {df7fd2a0-40e1-4dd3-a2d6-1fd97316ca45}, !- Handle
+  {fdf415fb-c0c1-4fb0-8fb6-b67457d4673e}, !- Source Object
+  4,                                      !- Outlet Port
+  {f6a87b98-e4fa-40d4-b534-52effe033cfa}, !- Target Object
+  2;                                      !- Inlet Port
+
+OS:Node,
+  {a43fd0dc-9397-47b3-a98a-7fb4f8b7b2a1}, !- Handle
+  Node 11,                                !- Name
+  {9ba8900d-9307-4b58-8e98-a56ae8cb2407}, !- Inlet Port
+  {f613378c-5b04-445f-aa38-05ffd5dc8474}; !- Outlet Port
+
+OS:Connection,
+  {7031808d-7adb-4cb1-a83b-e7ae23ac3816}, !- Handle
+  {f6a87b98-e4fa-40d4-b534-52effe033cfa}, !- Source Object
+  3,                                      !- Outlet Port
+  {bfe8bdc8-2b4b-4fdd-8c1c-f2210708739e}, !- Target Object
+  2;                                      !- Inlet Port
+
+OS:Connection,
+  {9ba8900d-9307-4b58-8e98-a56ae8cb2407}, !- Handle
+  {02f36994-3fc0-483f-a688-aaf512fc1c81}, !- Source Object
+  2,                                      !- Outlet Port
+  {a43fd0dc-9397-47b3-a98a-7fb4f8b7b2a1}, !- Target Object
+  2;                                      !- Inlet Port
+
+OS:Connection,
+  {f613378c-5b04-445f-aa38-05ffd5dc8474}, !- Handle
+  {a43fd0dc-9397-47b3-a98a-7fb4f8b7b2a1}, !- Source Object
+  3,                                      !- Outlet Port
+  {6c06c80c-6be3-4654-8a98-36c22462ebfb}, !- Target Object
+  3;                                      !- Inlet Port
+
+OS:DefaultScheduleSet,
+  {c9718c50-11c5-4d48-9b33-69b74e122918}, !- Handle
+  Cooling Setpoint,                       !- Name
+  ,                                       !- Hours of Operation Schedule Name
+  ,                                       !- Number of People Schedule Name
+  ,                                       !- People Activity Level Schedule Name
+  ,                                       !- Lighting Schedule Name
+  ,                                       !- Electric Equipment Schedule Name
+  ,                                       !- Gas Equipment Schedule Name
+  ,                                       !- Hot Water Equipment Schedule Name
+  ,                                       !- Infiltration Schedule Name
+  ,                                       !- Steam Equipment Schedule Name
+  ;                                       !- Other Equipment Schedule Name
+
+OS:ScheduleTypeLimits,
+  {25803bf8-7b0f-453b-af84-d6c646c35c65}, !- Handle
+  Dimensionless,                          !- Name
+  ,                                       !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous;                             !- Numeric Type
+
+OS:ScheduleTypeLimits,
+  {b701323f-5523-41ad-883f-b84876c918b0}, !- Handle
+  Dimensionless 1,                        !- Name
+  -1,                                     !- Lower Limit Value
+  1,                                      !- Upper Limit Value
+  Continuous;                             !- Numeric Type
+
+OS:ScheduleTypeLimits,
+  {a4f3a55e-cf37-43d3-979e-502ac483892a}, !- Handle
+  Integer,                                !- Name
+  0,                                      !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Discrete;                               !- Numeric Type
+
+OS:ScheduleTypeLimits,
+  {e110a78a-7242-4929-a0ce-2c568ee877e2}, !- Handle
+  Dimensionless 2,                        !- Name
+  0,                                      !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous;                             !- Numeric Type
+
+OS:ScheduleTypeLimits,
+  {0dfe28a5-5f5f-4580-95ae-c70208c4510e}, !- Handle
+  Fractional,                             !- Name
+  0,                                      !- Lower Limit Value
+  1,                                      !- Upper Limit Value
+  Continuous;                             !- Numeric Type
+
+OS:ScheduleTypeLimits,
+  {6140c5bb-5fd0-490f-8a18-71568f7e4738}, !- Handle
+  Integer 1,                              !- Name
+  0,                                      !- Lower Limit Value
+  4,                                      !- Upper Limit Value
+  Discrete;                               !- Numeric Type
+
+OS:ScheduleTypeLimits,
+  {13ef6fe7-da22-42f4-ae66-f3604f05ae7d}, !- Handle
+  Dimensionless 3,                        !- Name
+  0.1,                                    !- Lower Limit Value
+  1000,                                   !- Upper Limit Value
+  Continuous;                             !- Numeric Type
+
+OS:ScheduleTypeLimits,
+  {31551332-7e94-4a7e-866c-584c1e106d3a}, !- Handle
+  Capacity,                               !- Name
+  0,                                      !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  Capacity;                               !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {fc88d7d3-b570-4efe-8a1c-586d625ad05e}, !- Handle
+  ClothingInsulation,                     !- Name
+  0,                                      !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  ClothingInsulation;                     !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {da2ec41e-f5a0-49da-b3a1-101626763427}, !- Handle
+  ControlMode,                            !- Name
+  0,                                      !- Lower Limit Value
+  1,                                      !- Upper Limit Value
+  Discrete,                               !- Numeric Type
+  ControlMode;                            !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {fb16dfd3-9593-400d-a0f4-cc318ca571e0}, !- Handle
+  DeltaTemperature,                       !- Name
+  ,                                       !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  DeltaTemperature;                       !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {854815b3-2f9a-477f-af76-38f257909ca5}, !- Handle
+  Dimensionless 4,                        !- Name
+  0,                                      !- Lower Limit Value
+  1,                                      !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  Dimensionless;                          !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {40f15686-e079-48ab-a379-c690e48c0012}, !- Handle
+  LinearPowerDensity,                     !- Name
+  0,                                      !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  LinearPowerDensity;                     !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {fdc8a272-a82c-4a94-9c98-edb5d5fc9bcd}, !- Handle
+  MassFlowRate,                           !- Name
+  ,                                       !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  MassFlowRate;                           !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {136d0744-0370-453a-a3ca-f410e41a8836}, !- Handle
+  Percent,                                !- Name
+  0,                                      !- Lower Limit Value
+  100,                                    !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  Percent;                                !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {be44510e-d68d-40e9-aa1c-404532b391a8}, !- Handle
+  Pressure,                               !- Name
+  ,                                       !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  Pressure;                               !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {99105563-2011-404b-967d-a5fce5bcb347}, !- Handle
+  RotationsPerMinute,                     !- Name
+  ,                                       !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  RotationsPerMinute;                     !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {d18167c4-8cb4-4d94-82ba-ef52d17908cd}, !- Handle
+  Temperature 1,                          !- Name
+  ,                                       !- Lower Limit Value
+  0,                                      !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  Temperature;                            !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {b4455b0d-f283-4543-841e-b0d2f6e3f9e1}, !- Handle
+  Temperature 2,                          !- Name
+  0,                                      !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  Temperature;                            !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {b379af5a-c658-4863-965c-5d523d02c150}, !- Handle
+  Temperature 3,                          !- Name
+  0,                                      !- Lower Limit Value
+  100,                                    !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  Temperature;                            !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {f7b8e83e-3578-4c70-98b0-8aef1a2100f2}, !- Handle
+  Velocity,                               !- Name
+  0,                                      !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  Velocity;                               !- Unit Type
+
+OS:ScheduleTypeLimits,
+  {0aaec51e-19d0-43e0-948f-fe659543d461}, !- Handle
+  VolumetricFlowRate,                     !- Name
+  0,                                      !- Lower Limit Value
+  ,                                       !- Upper Limit Value
+  Continuous,                             !- Numeric Type
+  VolumetricFlowRate;                     !- Unit Type
+
+OS:Schedule:Ruleset,
+  {87088077-6263-430e-942d-5fa00f24c719}, !- Handle
+  Schedule Ruleset 1,                     !- Name
+  {25803bf8-7b0f-453b-af84-d6c646c35c65}, !- Schedule Type Limits Name
+  {a6ff3e83-14ca-4a9a-bd83-f8e716aee133}; !- Default Day Schedule Name
+
+OS:Schedule:Day,
+  {a6ff3e83-14ca-4a9a-bd83-f8e716aee133}, !- Handle
+  Schedule Day 1,                         !- Name
+  {25803bf8-7b0f-453b-af84-d6c646c35c65}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  0.3;                                    !- Value Until Time 1
+
+OS:Schedule:Ruleset,
+  {e0bcaa35-1089-4f1a-8593-12d0640c82ac}, !- Handle
+  Cooling Setpoint,                       !- Name
+  {b379af5a-c658-4863-965c-5d523d02c150}, !- Schedule Type Limits Name
+  {e4525d12-79e6-4ebd-8f36-529f6b17d6d7}; !- Default Day Schedule Name
+
+OS:Schedule:Day,
+  {e4525d12-79e6-4ebd-8f36-529f6b17d6d7}, !- Handle
+  Cooling Setpoint,                       !- Name
+  {b379af5a-c658-4863-965c-5d523d02c150}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  24.0957327560241;                       !- Value Until Time 1
+
+OS:Schedule:Ruleset,
+  {58bcafa7-0277-454b-9369-19329174e94c}, !- Handle
+  Heating Setpoint,                       !- Name
+  {b379af5a-c658-4863-965c-5d523d02c150}, !- Schedule Type Limits Name
+  {7adb065e-bd3f-477d-b4f8-5c52233a7f24}; !- Default Day Schedule Name
+
+OS:Schedule:Day,
+  {7adb065e-bd3f-477d-b4f8-5c52233a7f24}, !- Handle
+  Heating Setpoint,                       !- Name
+  {b379af5a-c658-4863-965c-5d523d02c150}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  19.9998516666667;                       !- Value Until Time 1
+
+OS:ThermostatSetpoint:DualSetpoint,
+  {35c725d2-db9e-4ee7-aef9-cd59b13e743c}, !- Handle
+  Thermostat Setpoint Dual Setpoint 1,    !- Name
+  {58bcafa7-0277-454b-9369-19329174e94c}, !- Heating Setpoint Temperature Schedule Name
+  {e0bcaa35-1089-4f1a-8593-12d0640c82ac}; !- Cooling Setpoint Temperature Schedule Name
 

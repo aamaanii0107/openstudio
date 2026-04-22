@@ -1,17 +1,81 @@
 ExpandObjects Started.
- Begin reading Energy+.idd file.
- Done reading Energy+.idd file.
-ExpandObjects Finished. Time:     0.125
+No expanded file generated.
+ExpandObjects Finished. Time:     0.016
 EnergyPlus Starting
-EnergyPlus, Version 24.1.0-9d7789a3ac, YMD=2026.04.21 15:28
+EnergyPlus, Version 24.1.0-9d7789a3ac, YMD=2026.04.22 13:12
+Initializing Response Factors
+Calculating CTFs for "ASHRAE 189.1-2009 EXTROOF IEAD CLIMATEZONE 2-5"
+Calculating CTFs for "ASHRAE 189.1-2009 EXTROOF IEAD CLIMATEZONE 2-5"
+Calculating CTFs for "ASHRAE 189.1-2009 EXTWALL MASS CLIMATEZONE 3"
+Calculating CTFs for "EXTSLABCARPET 4IN CLIMATEZONE 1-8"
+Initializing Window Optical Properties
+Initializing Solar Calculations
+Allocate Solar Module Arrays
+Initializing Zone and Enclosure Report Variables
+Initializing Surface (Shading) Report Variables
+Computing Interior Solar Absorption Factors
+Determining Shadowing Combinations
+Computing Window Shade Absorption Factors
+Proceeding with Initializing Solar Calculations
+Initializing Surfaces
+Initializing Outdoor environment for Surfaces
+Setting up Surface Reporting Variables
+Initializing Temperature and Flux Histories
+Initializing Window Shading
+Computing Interior Absorption Factors
+Computing Interior Diffuse Solar Absorption Factors
+Initializing Solar Heat Gains
+Initializing Internal Heat Gains
+Initializing Interior Solar Distribution
+Initializing Interior Convection Coefficients
+Gathering Information for Predefined Reporting
+Completed Initializing Surface Heat Balance
+Calculate Outside Surface Heat Balance
+Calculate Inside Surface Heat Balance
+Calculate Air Heat Balance
+Initializing HVAC
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #1 SIZING PERIOD DESIGN DAY 1
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #2 SIZING PERIOD DESIGN DAY 2
+Calculating System sizing
+...for Sizing Period: #1 SIZING PERIOD DESIGN DAY 1
+Calculating System sizing
+...for Sizing Period: #2 SIZING PERIOD DESIGN DAY 2
 Adjusting Air System Sizing
 Adjusting Standard 62.1 Ventilation Sizing
 Initializing Simulation
 Reporting Surfaces
+Beginning HVAC Sizing Simulation
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Starting HVAC Sizing Simulation at 01/01 for SIZING PERIOD DESIGN DAY 1 HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/01 for SIZING PERIOD DESIGN DAY 2 HVAC Sizing Pass 1
 Beginning Primary Simulation
 Initializing New Environment Parameters
 Warming up {1}
 Warming up {2}
+Starting Simulation at 01/01 for SIZING PERIOD DESIGN DAY 1
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/01 for SIZING PERIOD DESIGN DAY 2
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
 Starting Simulation at 01/01/2006 for RUN PERIOD 1
 Updating Shadowing Calculations, Start Date=01/21/2006
 Continuing Simulation at 01/21/2006 for RUN PERIOD 1
@@ -52,5 +116,5 @@ Continuing Simulation at 12/27/2006 for RUN PERIOD 1
 Writing tabular output file results using HTML format.
 Computing Life Cycle Costs and Reporting
 Writing final SQL reports
-EnergyPlus Run Time=00hr 00min  4.67sec
+EnergyPlus Run Time=00hr 00min  7.65sec
 EnergyPlus Completed Successfully.

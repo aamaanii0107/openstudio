@@ -1,0 +1,2022 @@
+ExpandObjects Started.
+No expanded file generated.
+ExpandObjects Finished. Time:     0.062
+EnergyPlus Starting
+EnergyPlus, Version 24.1.0-9d7789a3ac, YMD=2026.04.22 12:40
+Initializing Response Factors
+Calculating CTFs for "ASHRAE 189.1-2009 EXTROOF IEAD CLIMATEZONE 2-5"
+Calculating CTFs for "ASHRAE 189.1-2009 EXTROOF IEAD CLIMATEZONE 2-5"
+Calculating CTFs for "ASHRAE 189.1-2009 EXTWALL MASS CLIMATEZONE 3"
+Calculating CTFs for "EXTSLABCARPET 4IN CLIMATEZONE 1-8"
+Initializing Window Optical Properties
+Initializing Solar Calculations
+Allocate Solar Module Arrays
+Initializing Zone and Enclosure Report Variables
+Initializing Surface (Shading) Report Variables
+Computing Interior Solar Absorption Factors
+Determining Shadowing Combinations
+Computing Window Shade Absorption Factors
+Proceeding with Initializing Solar Calculations
+Initializing Surfaces
+Initializing Outdoor environment for Surfaces
+Setting up Surface Reporting Variables
+Initializing Temperature and Flux Histories
+Initializing Window Shading
+Computing Interior Absorption Factors
+Computing Interior Diffuse Solar Absorption Factors
+Initializing Solar Heat Gains
+Initializing Internal Heat Gains
+Initializing Interior Solar Distribution
+Initializing Interior Convection Coefficients
+Gathering Information for Predefined Reporting
+Completed Initializing Surface Heat Balance
+Calculate Outside Surface Heat Balance
+Calculate Inside Surface Heat Balance
+Calculate Air Heat Balance
+Initializing HVAC
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #1 ADDIS.ABABA-BOLE.INTL.AP ANN CLG .4% CONDNS DB=>MWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #2 ADDIS.ABABA-BOLE.INTL.AP ANN CLG .4% CONDNS DP=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #3 ADDIS.ABABA-BOLE.INTL.AP ANN CLG .4% CONDNS ENTH=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #4 ADDIS.ABABA-BOLE.INTL.AP ANN CLG .4% CONDNS WB=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #5 ADDIS.ABABA-BOLE.INTL.AP ANN CLG 1% CONDNS DB=>MWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #6 ADDIS.ABABA-BOLE.INTL.AP ANN CLG 1% CONDNS DP=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #7 ADDIS.ABABA-BOLE.INTL.AP ANN CLG 1% CONDNS ENTH=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #8 ADDIS.ABABA-BOLE.INTL.AP ANN CLG 1% CONDNS WB=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #9 ADDIS.ABABA-BOLE.INTL.AP ANN CLG 2% CONDNS DB=>MWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #10 ADDIS.ABABA-BOLE.INTL.AP ANN CLG 2% CONDNS DP=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #11 ADDIS.ABABA-BOLE.INTL.AP ANN CLG 2% CONDNS ENTH=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #12 ADDIS.ABABA-BOLE.INTL.AP ANN CLG 2% CONDNS WB=>MDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #13 ADDIS.ABABA-BOLE.INTL.AP ANN HTG 99% CONDNS DB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #14 ADDIS.ABABA-BOLE.INTL.AP ANN HTG 99.6% CONDNS DB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #15 ADDIS.ABABA-BOLE.INTL.AP ANN HTG WIND 99% CONDNS WS=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #16 ADDIS.ABABA-BOLE.INTL.AP ANN HTG WIND 99.6% CONDNS WS=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #17 ADDIS.ABABA-BOLE.INTL.AP ANN HUM_N 99% CONDNS DP=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #18 ADDIS.ABABA-BOLE.INTL.AP ANN HUM_N 99.6% CONDNS DP=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #19 ADDIS.ABABA-BOLE.INTL.AP APRIL .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #20 ADDIS.ABABA-BOLE.INTL.AP APRIL .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #21 ADDIS.ABABA-BOLE.INTL.AP APRIL 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #22 ADDIS.ABABA-BOLE.INTL.AP APRIL 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #23 ADDIS.ABABA-BOLE.INTL.AP APRIL 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #24 ADDIS.ABABA-BOLE.INTL.AP APRIL 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #25 ADDIS.ABABA-BOLE.INTL.AP APRIL 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #26 ADDIS.ABABA-BOLE.INTL.AP APRIL 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #27 ADDIS.ABABA-BOLE.INTL.AP AUGUST .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #28 ADDIS.ABABA-BOLE.INTL.AP AUGUST .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #29 ADDIS.ABABA-BOLE.INTL.AP AUGUST 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #30 ADDIS.ABABA-BOLE.INTL.AP AUGUST 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #31 ADDIS.ABABA-BOLE.INTL.AP AUGUST 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #32 ADDIS.ABABA-BOLE.INTL.AP AUGUST 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #33 ADDIS.ABABA-BOLE.INTL.AP AUGUST 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #34 ADDIS.ABABA-BOLE.INTL.AP AUGUST 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #35 ADDIS.ABABA-BOLE.INTL.AP DECEMBER .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #36 ADDIS.ABABA-BOLE.INTL.AP DECEMBER .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #37 ADDIS.ABABA-BOLE.INTL.AP DECEMBER 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #38 ADDIS.ABABA-BOLE.INTL.AP DECEMBER 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #39 ADDIS.ABABA-BOLE.INTL.AP DECEMBER 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #40 ADDIS.ABABA-BOLE.INTL.AP DECEMBER 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #41 ADDIS.ABABA-BOLE.INTL.AP DECEMBER 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #42 ADDIS.ABABA-BOLE.INTL.AP DECEMBER 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #43 ADDIS.ABABA-BOLE.INTL.AP FEBRUARY .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #44 ADDIS.ABABA-BOLE.INTL.AP FEBRUARY .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #45 ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #46 ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #47 ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #48 ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #49 ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #50 ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #51 ADDIS.ABABA-BOLE.INTL.AP JANUARY .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #52 ADDIS.ABABA-BOLE.INTL.AP JANUARY .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #53 ADDIS.ABABA-BOLE.INTL.AP JANUARY 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #54 ADDIS.ABABA-BOLE.INTL.AP JANUARY 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #55 ADDIS.ABABA-BOLE.INTL.AP JANUARY 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #56 ADDIS.ABABA-BOLE.INTL.AP JANUARY 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #57 ADDIS.ABABA-BOLE.INTL.AP JANUARY 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #58 ADDIS.ABABA-BOLE.INTL.AP JANUARY 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #59 ADDIS.ABABA-BOLE.INTL.AP JULY .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #60 ADDIS.ABABA-BOLE.INTL.AP JULY .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #61 ADDIS.ABABA-BOLE.INTL.AP JULY 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #62 ADDIS.ABABA-BOLE.INTL.AP JULY 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #63 ADDIS.ABABA-BOLE.INTL.AP JULY 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #64 ADDIS.ABABA-BOLE.INTL.AP JULY 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #65 ADDIS.ABABA-BOLE.INTL.AP JULY 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #66 ADDIS.ABABA-BOLE.INTL.AP JULY 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #67 ADDIS.ABABA-BOLE.INTL.AP JUNE .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #68 ADDIS.ABABA-BOLE.INTL.AP JUNE .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #69 ADDIS.ABABA-BOLE.INTL.AP JUNE 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #70 ADDIS.ABABA-BOLE.INTL.AP JUNE 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #71 ADDIS.ABABA-BOLE.INTL.AP JUNE 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #72 ADDIS.ABABA-BOLE.INTL.AP JUNE 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #73 ADDIS.ABABA-BOLE.INTL.AP JUNE 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #74 ADDIS.ABABA-BOLE.INTL.AP JUNE 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #75 ADDIS.ABABA-BOLE.INTL.AP MARCH .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #76 ADDIS.ABABA-BOLE.INTL.AP MARCH .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #77 ADDIS.ABABA-BOLE.INTL.AP MARCH 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #78 ADDIS.ABABA-BOLE.INTL.AP MARCH 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #79 ADDIS.ABABA-BOLE.INTL.AP MARCH 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #80 ADDIS.ABABA-BOLE.INTL.AP MARCH 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #81 ADDIS.ABABA-BOLE.INTL.AP MARCH 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #82 ADDIS.ABABA-BOLE.INTL.AP MARCH 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #83 ADDIS.ABABA-BOLE.INTL.AP MAY .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #84 ADDIS.ABABA-BOLE.INTL.AP MAY .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #85 ADDIS.ABABA-BOLE.INTL.AP MAY 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #86 ADDIS.ABABA-BOLE.INTL.AP MAY 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #87 ADDIS.ABABA-BOLE.INTL.AP MAY 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #88 ADDIS.ABABA-BOLE.INTL.AP MAY 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #89 ADDIS.ABABA-BOLE.INTL.AP MAY 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #90 ADDIS.ABABA-BOLE.INTL.AP MAY 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #91 ADDIS.ABABA-BOLE.INTL.AP NOVEMBER .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #92 ADDIS.ABABA-BOLE.INTL.AP NOVEMBER .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #93 ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #94 ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #95 ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #96 ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #97 ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #98 ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #99 ADDIS.ABABA-BOLE.INTL.AP OCTOBER .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #100 ADDIS.ABABA-BOLE.INTL.AP OCTOBER .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #101 ADDIS.ABABA-BOLE.INTL.AP OCTOBER 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #102 ADDIS.ABABA-BOLE.INTL.AP OCTOBER 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #103 ADDIS.ABABA-BOLE.INTL.AP OCTOBER 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #104 ADDIS.ABABA-BOLE.INTL.AP OCTOBER 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #105 ADDIS.ABABA-BOLE.INTL.AP OCTOBER 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #106 ADDIS.ABABA-BOLE.INTL.AP OCTOBER 5% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #107 ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER .4% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #108 ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER .4% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #109 ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 10% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #110 ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 10% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #111 ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 2% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #112 ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 2% CONDNS WB=>MCDB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #113 ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 5% CONDNS DB=>MCWB
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #114 ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #1 ADDIS.ABABA-BOLE.INTL.AP ANN CLG .4% CONDNS DB=>MWB
+Calculating System sizing
+...for Sizing Period: #2 ADDIS.ABABA-BOLE.INTL.AP ANN CLG .4% CONDNS DP=>MDB
+Calculating System sizing
+...for Sizing Period: #3 ADDIS.ABABA-BOLE.INTL.AP ANN CLG .4% CONDNS ENTH=>MDB
+Calculating System sizing
+...for Sizing Period: #4 ADDIS.ABABA-BOLE.INTL.AP ANN CLG .4% CONDNS WB=>MDB
+Calculating System sizing
+...for Sizing Period: #5 ADDIS.ABABA-BOLE.INTL.AP ANN CLG 1% CONDNS DB=>MWB
+Calculating System sizing
+...for Sizing Period: #6 ADDIS.ABABA-BOLE.INTL.AP ANN CLG 1% CONDNS DP=>MDB
+Calculating System sizing
+...for Sizing Period: #7 ADDIS.ABABA-BOLE.INTL.AP ANN CLG 1% CONDNS ENTH=>MDB
+Calculating System sizing
+...for Sizing Period: #8 ADDIS.ABABA-BOLE.INTL.AP ANN CLG 1% CONDNS WB=>MDB
+Calculating System sizing
+...for Sizing Period: #9 ADDIS.ABABA-BOLE.INTL.AP ANN CLG 2% CONDNS DB=>MWB
+Calculating System sizing
+...for Sizing Period: #10 ADDIS.ABABA-BOLE.INTL.AP ANN CLG 2% CONDNS DP=>MDB
+Calculating System sizing
+...for Sizing Period: #11 ADDIS.ABABA-BOLE.INTL.AP ANN CLG 2% CONDNS ENTH=>MDB
+Calculating System sizing
+...for Sizing Period: #12 ADDIS.ABABA-BOLE.INTL.AP ANN CLG 2% CONDNS WB=>MDB
+Calculating System sizing
+...for Sizing Period: #13 ADDIS.ABABA-BOLE.INTL.AP ANN HTG 99% CONDNS DB
+Calculating System sizing
+...for Sizing Period: #14 ADDIS.ABABA-BOLE.INTL.AP ANN HTG 99.6% CONDNS DB
+Calculating System sizing
+...for Sizing Period: #15 ADDIS.ABABA-BOLE.INTL.AP ANN HTG WIND 99% CONDNS WS=>MCDB
+Calculating System sizing
+...for Sizing Period: #16 ADDIS.ABABA-BOLE.INTL.AP ANN HTG WIND 99.6% CONDNS WS=>MCDB
+Calculating System sizing
+...for Sizing Period: #17 ADDIS.ABABA-BOLE.INTL.AP ANN HUM_N 99% CONDNS DP=>MCDB
+Calculating System sizing
+...for Sizing Period: #18 ADDIS.ABABA-BOLE.INTL.AP ANN HUM_N 99.6% CONDNS DP=>MCDB
+Calculating System sizing
+...for Sizing Period: #19 ADDIS.ABABA-BOLE.INTL.AP APRIL .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #20 ADDIS.ABABA-BOLE.INTL.AP APRIL .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #21 ADDIS.ABABA-BOLE.INTL.AP APRIL 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #22 ADDIS.ABABA-BOLE.INTL.AP APRIL 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #23 ADDIS.ABABA-BOLE.INTL.AP APRIL 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #24 ADDIS.ABABA-BOLE.INTL.AP APRIL 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #25 ADDIS.ABABA-BOLE.INTL.AP APRIL 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #26 ADDIS.ABABA-BOLE.INTL.AP APRIL 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #27 ADDIS.ABABA-BOLE.INTL.AP AUGUST .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #28 ADDIS.ABABA-BOLE.INTL.AP AUGUST .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #29 ADDIS.ABABA-BOLE.INTL.AP AUGUST 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #30 ADDIS.ABABA-BOLE.INTL.AP AUGUST 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #31 ADDIS.ABABA-BOLE.INTL.AP AUGUST 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #32 ADDIS.ABABA-BOLE.INTL.AP AUGUST 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #33 ADDIS.ABABA-BOLE.INTL.AP AUGUST 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #34 ADDIS.ABABA-BOLE.INTL.AP AUGUST 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #35 ADDIS.ABABA-BOLE.INTL.AP DECEMBER .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #36 ADDIS.ABABA-BOLE.INTL.AP DECEMBER .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #37 ADDIS.ABABA-BOLE.INTL.AP DECEMBER 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #38 ADDIS.ABABA-BOLE.INTL.AP DECEMBER 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #39 ADDIS.ABABA-BOLE.INTL.AP DECEMBER 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #40 ADDIS.ABABA-BOLE.INTL.AP DECEMBER 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #41 ADDIS.ABABA-BOLE.INTL.AP DECEMBER 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #42 ADDIS.ABABA-BOLE.INTL.AP DECEMBER 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #43 ADDIS.ABABA-BOLE.INTL.AP FEBRUARY .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #44 ADDIS.ABABA-BOLE.INTL.AP FEBRUARY .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #45 ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #46 ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #47 ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #48 ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #49 ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #50 ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #51 ADDIS.ABABA-BOLE.INTL.AP JANUARY .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #52 ADDIS.ABABA-BOLE.INTL.AP JANUARY .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #53 ADDIS.ABABA-BOLE.INTL.AP JANUARY 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #54 ADDIS.ABABA-BOLE.INTL.AP JANUARY 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #55 ADDIS.ABABA-BOLE.INTL.AP JANUARY 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #56 ADDIS.ABABA-BOLE.INTL.AP JANUARY 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #57 ADDIS.ABABA-BOLE.INTL.AP JANUARY 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #58 ADDIS.ABABA-BOLE.INTL.AP JANUARY 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #59 ADDIS.ABABA-BOLE.INTL.AP JULY .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #60 ADDIS.ABABA-BOLE.INTL.AP JULY .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #61 ADDIS.ABABA-BOLE.INTL.AP JULY 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #62 ADDIS.ABABA-BOLE.INTL.AP JULY 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #63 ADDIS.ABABA-BOLE.INTL.AP JULY 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #64 ADDIS.ABABA-BOLE.INTL.AP JULY 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #65 ADDIS.ABABA-BOLE.INTL.AP JULY 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #66 ADDIS.ABABA-BOLE.INTL.AP JULY 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #67 ADDIS.ABABA-BOLE.INTL.AP JUNE .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #68 ADDIS.ABABA-BOLE.INTL.AP JUNE .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #69 ADDIS.ABABA-BOLE.INTL.AP JUNE 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #70 ADDIS.ABABA-BOLE.INTL.AP JUNE 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #71 ADDIS.ABABA-BOLE.INTL.AP JUNE 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #72 ADDIS.ABABA-BOLE.INTL.AP JUNE 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #73 ADDIS.ABABA-BOLE.INTL.AP JUNE 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #74 ADDIS.ABABA-BOLE.INTL.AP JUNE 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #75 ADDIS.ABABA-BOLE.INTL.AP MARCH .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #76 ADDIS.ABABA-BOLE.INTL.AP MARCH .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #77 ADDIS.ABABA-BOLE.INTL.AP MARCH 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #78 ADDIS.ABABA-BOLE.INTL.AP MARCH 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #79 ADDIS.ABABA-BOLE.INTL.AP MARCH 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #80 ADDIS.ABABA-BOLE.INTL.AP MARCH 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #81 ADDIS.ABABA-BOLE.INTL.AP MARCH 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #82 ADDIS.ABABA-BOLE.INTL.AP MARCH 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #83 ADDIS.ABABA-BOLE.INTL.AP MAY .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #84 ADDIS.ABABA-BOLE.INTL.AP MAY .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #85 ADDIS.ABABA-BOLE.INTL.AP MAY 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #86 ADDIS.ABABA-BOLE.INTL.AP MAY 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #87 ADDIS.ABABA-BOLE.INTL.AP MAY 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #88 ADDIS.ABABA-BOLE.INTL.AP MAY 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #89 ADDIS.ABABA-BOLE.INTL.AP MAY 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #90 ADDIS.ABABA-BOLE.INTL.AP MAY 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #91 ADDIS.ABABA-BOLE.INTL.AP NOVEMBER .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #92 ADDIS.ABABA-BOLE.INTL.AP NOVEMBER .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #93 ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #94 ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #95 ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #96 ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #97 ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #98 ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #99 ADDIS.ABABA-BOLE.INTL.AP OCTOBER .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #100 ADDIS.ABABA-BOLE.INTL.AP OCTOBER .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #101 ADDIS.ABABA-BOLE.INTL.AP OCTOBER 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #102 ADDIS.ABABA-BOLE.INTL.AP OCTOBER 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #103 ADDIS.ABABA-BOLE.INTL.AP OCTOBER 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #104 ADDIS.ABABA-BOLE.INTL.AP OCTOBER 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #105 ADDIS.ABABA-BOLE.INTL.AP OCTOBER 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #106 ADDIS.ABABA-BOLE.INTL.AP OCTOBER 5% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #107 ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER .4% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #108 ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER .4% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #109 ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 10% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #110 ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 10% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #111 ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 2% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #112 ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 2% CONDNS WB=>MCDB
+Calculating System sizing
+...for Sizing Period: #113 ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 5% CONDNS DB=>MCWB
+Calculating System sizing
+...for Sizing Period: #114 ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 5% CONDNS WB=>MCDB
+Adjusting Air System Sizing
+Adjusting Standard 62.1 Ventilation Sizing
+Initializing Simulation
+Reporting Surfaces
+Beginning HVAC Sizing Simulation
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Starting HVAC Sizing Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG .4% CONDNS DB=>MWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG .4% CONDNS DP=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG .4% CONDNS ENTH=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG .4% CONDNS WB=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Starting HVAC Sizing Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG 1% CONDNS DB=>MWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG 1% CONDNS DP=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG 1% CONDNS ENTH=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG 1% CONDNS WB=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Starting HVAC Sizing Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG 2% CONDNS DB=>MWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG 2% CONDNS DP=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG 2% CONDNS ENTH=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG 2% CONDNS WB=>MDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP ANN HTG 99% CONDNS DB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP ANN HTG 99.6% CONDNS DB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP ANN HTG WIND 99% CONDNS WS=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP ANN HTG WIND 99.6% CONDNS WS=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Warming up {4}
+Starting HVAC Sizing Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP ANN HUM_N 99% CONDNS DP=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Warming up {4}
+Starting HVAC Sizing Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP ANN HUM_N 99.6% CONDNS DP=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for ADDIS.ABABA-BOLE.INTL.AP APRIL .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for ADDIS.ABABA-BOLE.INTL.AP APRIL .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for ADDIS.ABABA-BOLE.INTL.AP APRIL 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for ADDIS.ABABA-BOLE.INTL.AP APRIL 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for ADDIS.ABABA-BOLE.INTL.AP APRIL 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for ADDIS.ABABA-BOLE.INTL.AP APRIL 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for ADDIS.ABABA-BOLE.INTL.AP APRIL 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 04/21 for ADDIS.ABABA-BOLE.INTL.AP APRIL 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP AUGUST .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP AUGUST .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP AUGUST 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP AUGUST 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP AUGUST 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP AUGUST 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP AUGUST 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP AUGUST 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for ADDIS.ABABA-BOLE.INTL.AP DECEMBER .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for ADDIS.ABABA-BOLE.INTL.AP DECEMBER .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for ADDIS.ABABA-BOLE.INTL.AP DECEMBER 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for ADDIS.ABABA-BOLE.INTL.AP DECEMBER 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for ADDIS.ABABA-BOLE.INTL.AP DECEMBER 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for ADDIS.ABABA-BOLE.INTL.AP DECEMBER 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for ADDIS.ABABA-BOLE.INTL.AP DECEMBER 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 12/21 for ADDIS.ABABA-BOLE.INTL.AP DECEMBER 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Starting HVAC Sizing Simulation at 02/21 for ADDIS.ABABA-BOLE.INTL.AP FEBRUARY .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for ADDIS.ABABA-BOLE.INTL.AP FEBRUARY .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 02/21 for ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for ADDIS.ABABA-BOLE.INTL.AP JANUARY .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for ADDIS.ABABA-BOLE.INTL.AP JANUARY .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for ADDIS.ABABA-BOLE.INTL.AP JANUARY 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for ADDIS.ABABA-BOLE.INTL.AP JANUARY 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for ADDIS.ABABA-BOLE.INTL.AP JANUARY 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for ADDIS.ABABA-BOLE.INTL.AP JANUARY 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for ADDIS.ABABA-BOLE.INTL.AP JANUARY 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 01/21 for ADDIS.ABABA-BOLE.INTL.AP JANUARY 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for ADDIS.ABABA-BOLE.INTL.AP JULY .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for ADDIS.ABABA-BOLE.INTL.AP JULY .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for ADDIS.ABABA-BOLE.INTL.AP JULY 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for ADDIS.ABABA-BOLE.INTL.AP JULY 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for ADDIS.ABABA-BOLE.INTL.AP JULY 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for ADDIS.ABABA-BOLE.INTL.AP JULY 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for ADDIS.ABABA-BOLE.INTL.AP JULY 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 07/21 for ADDIS.ABABA-BOLE.INTL.AP JULY 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for ADDIS.ABABA-BOLE.INTL.AP JUNE .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for ADDIS.ABABA-BOLE.INTL.AP JUNE .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for ADDIS.ABABA-BOLE.INTL.AP JUNE 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for ADDIS.ABABA-BOLE.INTL.AP JUNE 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for ADDIS.ABABA-BOLE.INTL.AP JUNE 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for ADDIS.ABABA-BOLE.INTL.AP JUNE 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for ADDIS.ABABA-BOLE.INTL.AP JUNE 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 06/21 for ADDIS.ABABA-BOLE.INTL.AP JUNE 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP MARCH .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP MARCH .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP MARCH 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP MARCH 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP MARCH 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP MARCH 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP MARCH 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP MARCH 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for ADDIS.ABABA-BOLE.INTL.AP MAY .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for ADDIS.ABABA-BOLE.INTL.AP MAY .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for ADDIS.ABABA-BOLE.INTL.AP MAY 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for ADDIS.ABABA-BOLE.INTL.AP MAY 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for ADDIS.ABABA-BOLE.INTL.AP MAY 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for ADDIS.ABABA-BOLE.INTL.AP MAY 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for ADDIS.ABABA-BOLE.INTL.AP MAY 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 05/21 for ADDIS.ABABA-BOLE.INTL.AP MAY 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for ADDIS.ABABA-BOLE.INTL.AP NOVEMBER .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for ADDIS.ABABA-BOLE.INTL.AP NOVEMBER .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 11/21 for ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for ADDIS.ABABA-BOLE.INTL.AP OCTOBER .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for ADDIS.ABABA-BOLE.INTL.AP OCTOBER .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for ADDIS.ABABA-BOLE.INTL.AP OCTOBER 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for ADDIS.ABABA-BOLE.INTL.AP OCTOBER 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for ADDIS.ABABA-BOLE.INTL.AP OCTOBER 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for ADDIS.ABABA-BOLE.INTL.AP OCTOBER 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for ADDIS.ABABA-BOLE.INTL.AP OCTOBER 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 10/21 for ADDIS.ABABA-BOLE.INTL.AP OCTOBER 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER .4% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER .4% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 10% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 10% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 2% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 2% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 5% CONDNS DB=>MCWB HVAC Sizing Pass 1
+Initializing New Environment Parameters, HVAC Sizing Simulation
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting HVAC Sizing Simulation at 09/21 for ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 5% CONDNS WB=>MCDB HVAC Sizing Pass 1
+Beginning Primary Simulation
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Starting Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG .4% CONDNS DB=>MWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG .4% CONDNS DP=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG .4% CONDNS ENTH=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG .4% CONDNS WB=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Starting Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG 1% CONDNS DB=>MWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG 1% CONDNS DP=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG 1% CONDNS ENTH=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG 1% CONDNS WB=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Starting Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG 2% CONDNS DB=>MWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG 2% CONDNS DP=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG 2% CONDNS ENTH=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP ANN CLG 2% CONDNS WB=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP ANN HTG 99% CONDNS DB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP ANN HTG 99.6% CONDNS DB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP ANN HTG WIND 99% CONDNS WS=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP ANN HTG WIND 99.6% CONDNS WS=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Warming up {4}
+Starting Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP ANN HUM_N 99% CONDNS DP=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Warming up {4}
+Starting Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP ANN HUM_N 99.6% CONDNS DP=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for ADDIS.ABABA-BOLE.INTL.AP APRIL .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for ADDIS.ABABA-BOLE.INTL.AP APRIL .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for ADDIS.ABABA-BOLE.INTL.AP APRIL 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for ADDIS.ABABA-BOLE.INTL.AP APRIL 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for ADDIS.ABABA-BOLE.INTL.AP APRIL 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for ADDIS.ABABA-BOLE.INTL.AP APRIL 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for ADDIS.ABABA-BOLE.INTL.AP APRIL 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 04/21 for ADDIS.ABABA-BOLE.INTL.AP APRIL 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP AUGUST .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP AUGUST .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP AUGUST 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP AUGUST 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP AUGUST 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP AUGUST 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP AUGUST 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 08/21 for ADDIS.ABABA-BOLE.INTL.AP AUGUST 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for ADDIS.ABABA-BOLE.INTL.AP DECEMBER .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for ADDIS.ABABA-BOLE.INTL.AP DECEMBER .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for ADDIS.ABABA-BOLE.INTL.AP DECEMBER 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for ADDIS.ABABA-BOLE.INTL.AP DECEMBER 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for ADDIS.ABABA-BOLE.INTL.AP DECEMBER 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for ADDIS.ABABA-BOLE.INTL.AP DECEMBER 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for ADDIS.ABABA-BOLE.INTL.AP DECEMBER 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 12/21 for ADDIS.ABABA-BOLE.INTL.AP DECEMBER 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Starting Simulation at 02/21 for ADDIS.ABABA-BOLE.INTL.AP FEBRUARY .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for ADDIS.ABABA-BOLE.INTL.AP FEBRUARY .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 02/21 for ADDIS.ABABA-BOLE.INTL.AP FEBRUARY 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for ADDIS.ABABA-BOLE.INTL.AP JANUARY .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for ADDIS.ABABA-BOLE.INTL.AP JANUARY .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for ADDIS.ABABA-BOLE.INTL.AP JANUARY 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for ADDIS.ABABA-BOLE.INTL.AP JANUARY 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for ADDIS.ABABA-BOLE.INTL.AP JANUARY 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for ADDIS.ABABA-BOLE.INTL.AP JANUARY 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for ADDIS.ABABA-BOLE.INTL.AP JANUARY 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/21 for ADDIS.ABABA-BOLE.INTL.AP JANUARY 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for ADDIS.ABABA-BOLE.INTL.AP JULY .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for ADDIS.ABABA-BOLE.INTL.AP JULY .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for ADDIS.ABABA-BOLE.INTL.AP JULY 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for ADDIS.ABABA-BOLE.INTL.AP JULY 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for ADDIS.ABABA-BOLE.INTL.AP JULY 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for ADDIS.ABABA-BOLE.INTL.AP JULY 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for ADDIS.ABABA-BOLE.INTL.AP JULY 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 07/21 for ADDIS.ABABA-BOLE.INTL.AP JULY 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for ADDIS.ABABA-BOLE.INTL.AP JUNE .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for ADDIS.ABABA-BOLE.INTL.AP JUNE .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for ADDIS.ABABA-BOLE.INTL.AP JUNE 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for ADDIS.ABABA-BOLE.INTL.AP JUNE 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for ADDIS.ABABA-BOLE.INTL.AP JUNE 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for ADDIS.ABABA-BOLE.INTL.AP JUNE 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for ADDIS.ABABA-BOLE.INTL.AP JUNE 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 06/21 for ADDIS.ABABA-BOLE.INTL.AP JUNE 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP MARCH .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP MARCH .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP MARCH 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP MARCH 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP MARCH 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP MARCH 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP MARCH 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 03/21 for ADDIS.ABABA-BOLE.INTL.AP MARCH 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for ADDIS.ABABA-BOLE.INTL.AP MAY .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for ADDIS.ABABA-BOLE.INTL.AP MAY .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for ADDIS.ABABA-BOLE.INTL.AP MAY 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for ADDIS.ABABA-BOLE.INTL.AP MAY 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for ADDIS.ABABA-BOLE.INTL.AP MAY 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for ADDIS.ABABA-BOLE.INTL.AP MAY 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for ADDIS.ABABA-BOLE.INTL.AP MAY 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 05/21 for ADDIS.ABABA-BOLE.INTL.AP MAY 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for ADDIS.ABABA-BOLE.INTL.AP NOVEMBER .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for ADDIS.ABABA-BOLE.INTL.AP NOVEMBER .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 11/21 for ADDIS.ABABA-BOLE.INTL.AP NOVEMBER 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for ADDIS.ABABA-BOLE.INTL.AP OCTOBER .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for ADDIS.ABABA-BOLE.INTL.AP OCTOBER .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for ADDIS.ABABA-BOLE.INTL.AP OCTOBER 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for ADDIS.ABABA-BOLE.INTL.AP OCTOBER 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for ADDIS.ABABA-BOLE.INTL.AP OCTOBER 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for ADDIS.ABABA-BOLE.INTL.AP OCTOBER 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for ADDIS.ABABA-BOLE.INTL.AP OCTOBER 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 10/21 for ADDIS.ABABA-BOLE.INTL.AP OCTOBER 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER .4% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER .4% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 10% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 10% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 2% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 2% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 5% CONDNS DB=>MCWB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 09/21 for ADDIS.ABABA-BOLE.INTL.AP SEPTEMBER 5% CONDNS WB=>MCDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Starting Simulation at 01/01/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=01/21/2006
+Continuing Simulation at 01/21/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=02/10/2006
+Continuing Simulation at 02/10/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=03/02/2006
+Continuing Simulation at 03/02/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=03/22/2006
+Continuing Simulation at 03/22/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=04/11/2006
+Continuing Simulation at 04/11/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=05/01/2006
+Continuing Simulation at 05/01/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=05/21/2006
+Continuing Simulation at 05/21/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=06/10/2006
+Continuing Simulation at 06/10/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=06/30/2006
+Continuing Simulation at 06/30/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=07/20/2006
+Continuing Simulation at 07/20/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=08/09/2006
+Continuing Simulation at 08/09/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=08/29/2006
+Continuing Simulation at 08/29/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=09/18/2006
+Continuing Simulation at 09/18/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=10/08/2006
+Continuing Simulation at 10/08/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=10/28/2006
+Continuing Simulation at 10/28/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=11/17/2006
+Continuing Simulation at 11/17/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=12/07/2006
+Continuing Simulation at 12/07/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=12/27/2006
+Continuing Simulation at 12/27/2006 for RUN PERIOD 1
+Writing tabular output file results using HTML format.
+Computing Life Cycle Costs and Reporting
+Writing final SQL reports
+EnergyPlus Run Time=00hr 00min 17.32sec
+EnergyPlus Completed Successfully.
